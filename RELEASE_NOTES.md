@@ -1,25 +1,25 @@
-# Platinum for Xfce · 1.0.0-rc.6
+# Platinum for Xfce · 1.0.0-rc.7
 
 27 December 2026
 
 ## Changes
 
-Open Thunar to see the lavender folders and illustrated shortcuts from NineIcons. The new set also covers Xfce Settings Manager, application menus, documents and toolbar actions. It includes 855 icon names and a new 24-pixel size for compact toolbars.
+**Choose a menu symbol.** With the classic layout active, open **Platinum → Customize… → Menu**. Keep the original computer or select the Apple in rainbow or black. SUSE, Ubuntu, Red Hat, Debian, Arch Linux, Fedora, Linux Mint and Gentoo each have color and black variants.
 
-**Platinum** now has its own Settings Manager entry. An old **Platinum Appearance** shortcut can no longer hide it. The app can switch from a verified inactive Setup installation, including one with the optional GTK 4 and Qt files.
+**Sharper menus and titles.** Open **Platinum → Customize… → Fonts** to choose Classic or Smooth text rendering. Classic gives Charcoal crisp edges at 12 pixels. Smooth follows your system settings. Geneva labels and double-size text keep their existing rendering.
 
-Portable Setup now summarizes large upgrades so the confirmation fits on screen.
+**Wallpapers in Xfce.** The native packages add all three desktop pictures and six patterns to the Xfce wallpaper folder. Open **Settings → Desktop → Background** to browse them. First activation selects **Mac OS Background** on the primary display and pauses cycling for that backdrop. Restoring your settings brings back the previous picture and cycling preference.
 
 ## Upgrading
 
-Install the package for your distribution. On Ubuntu, right-click the .deb and choose **Open With → App Center**. If you already use the packaged theme, sign out and back in if icons stay unchanged.
+Install the new package for your distribution. On Ubuntu, open the .deb with **App Center**. For a fresh desktop, open **Platinum**, choose whether to include the classic layout and click **Apply Platinum**.
 
-Coming from Platinum Setup? Open **Platinum** and choose **Switch to Platinum** if prompted. This removes the inactive copy and keeps your saved profiles. Choose **Apply Platinum** to finish. For the classic layout, select **Include classic menu and Control Strip** before applying.
+New activations use Classic. Existing desktops keep their preferences. To switch, choose **Classic** under **Text rendering**, click **Apply** and sign out and back in. Reopen Desktop Settings to refresh the wallpaper list.
 
 ## Known limitations
 
-Platinum targets Xfce on X11. Some apps supply their own icons. The desktop still supplies symbolic status icons. Active or interrupted portable installations need recovery in the original Setup before switching. Restore your previous settings before removing Platinum.
+Platinum targets Xfce on X11. Some applications manage their own font rendering. Text rendering is a per-account setting, independent of saved appearance profiles. The portable edition keeps pictures in its own Platinum folder. Restore your settings before uninstalling.
 
 ## Verification
 
-Signed checksums are available for both editions. See [Download verification](VERIFY.md).
+Signed checksums accompany both editions. See [Download verification](VERIFY.md).

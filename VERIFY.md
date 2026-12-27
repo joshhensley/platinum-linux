@@ -27,6 +27,6 @@ APT's download account may be unable to read a local file in a private Downloads
 
 ```sh
 dir=$(mktemp -d) && chmod 755 "$dir" &&
-install -m 644 platinum_1.0.0-rc.6-1_all.deb "$dir/platinum.deb" &&
+install -m 644 platinum_1.0.0-rc.7-1_all.deb "$dir/platinum.deb" &&
 sudo apt install "$dir/platinum.deb"
 ```
