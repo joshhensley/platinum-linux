@@ -3,7 +3,7 @@
 For one native package, save the matching checksum list beside it and run
 
 ```sh
-sha256sum --ignore-missing -c PACKAGES-2.sha256
+sha256sum --ignore-missing -c PACKAGES-1.sha256
 ```
 
 Look for your filename followed by **OK**. For the portable archive, use its matching `.sha256` file instead.
@@ -16,10 +16,10 @@ This optional check requires OpenSSH and an independently trusted release public
 
 ```sh
 printf 'platinum %s\n' "$(cat release-key.pub)" > platinum.allowed
-ssh-keygen -Y verify -f platinum.allowed -I platinum -n file -s PACKAGES-2.sha256.sig < PACKAGES-2.sha256
+ssh-keygen -Y verify -f platinum.allowed -I platinum -n file -s PACKAGES-1.sha256.sig < PACKAGES-1.sha256
 ```
 
-For the portable edition, substitute `SHA256SUMS` for `PACKAGES-2.sha256` in both commands.
+For the portable edition, substitute `SHA256SUMS` for `PACKAGES-1.sha256` in both commands.
 
 ## APT warns about an unsandboxed download
 
@@ -27,6 +27,6 @@ APT's download account may be unable to read a local file in a private Downloads
 
 ```sh
 dir=$(mktemp -d) && chmod 755 "$dir" &&
-install -m 644 platinum_1.0.0-rc.4-2_all.deb "$dir/platinum.deb" &&
+install -m 644 platinum_1.0.0-rc.5-1_all.deb "$dir/platinum.deb" &&
 sudo apt install "$dir/platinum.deb"
 ```
