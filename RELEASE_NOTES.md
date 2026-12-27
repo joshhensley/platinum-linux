@@ -1,13 +1,25 @@
-# Platinum for Xfce · 1.0 RC5
+# Platinum for Xfce · 1.0.0-rc.6
 
-The classic menu and folding Control Strip now come with the regular Linux packages. No separate setup is needed.
+27 December 2026
 
-**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.5/platinum_1.0.0-rc.5-1_all.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.5/platinum-1.0.0-rc.5-1.noarch.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.5/platinum-1.0.0rc5-1-any.pkg.tar.zst)
+## Changes
 
-**New installation** — Open Platinum, check **Include classic menu and Control Strip** and click **Apply Platinum**.
+Open Thunar to see the lavender folders and illustrated shortcuts from NineIcons. The new set also covers Xfce Settings Manager, application menus, documents and toolbar actions. It includes 855 icon names and a new 24-pixel size for compact toolbars.
 
-**Already using RC4** — Install the update and choose **Classic Desktop… → Switch Layout**.
+**Platinum** now has its own Settings Manager entry. An old **Platinum Appearance** shortcut can no longer hide it. The app can switch from a verified inactive Setup installation, including one with the optional GTK 4 and Qt files.
 
-**Change your mind?** Choose **Restore My Panels** to keep your colors and fonts, or **Restore Previous Settings** to undo everything before uninstalling.
+Portable Setup now summarizes large upgrades so the confirmation fits on screen.
 
-This release candidate targets Xfce on X11. Virtual desktop tests cover x86-64. Physical display and ARM64 testing are pending.
+## Upgrading
+
+Install the package for your distribution. On Ubuntu, right-click the .deb and choose **Open With → App Center**. If you already use the packaged theme, sign out and back in if icons stay unchanged.
+
+Coming from Platinum Setup? Open **Platinum** and choose **Switch to Platinum** if prompted. This removes the inactive copy and keeps your saved profiles. Choose **Apply Platinum** to finish. For the classic layout, select **Include classic menu and Control Strip** before applying.
+
+## Known limitations
+
+Platinum targets Xfce on X11. Some apps supply their own icons. The desktop still supplies symbolic status icons. Active or interrupted portable installations need recovery in the original Setup before switching. Restore your previous settings before removing Platinum.
+
+## Verification
+
+Signed checksums are available for both editions. See [Download verification](VERIFY.md).
