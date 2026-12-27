@@ -1,22 +1,18 @@
-# Platinum for Xfce · 1.0.0-rc.10
+# Platinum for Xfce · 1.0.0-rc.11
 
 27 December 2026
 
 ## Changes
 
-**Crisp icons at higher densities.** Platinum includes 1×, 2×, 3× and 4× icon assets for four logical sizes. The cursor set adds 72px and 96px artwork. Empty files use a document icon in Thunar.
-
-**A more consistent file view.** The common document and file action icons share a clearer outline and consistent shading. The folder and disk artwork keeps its familiar shape.
-
-**Continuous menu bar.** Fixed a native panel gap that could show wallpaper through the center of the top bar at 2× while a Thunar menu was open.
+**Optional startup artwork.** Add a matching patterned LightDM login and a Platinum welcome card during Plymouth boot. The two extras can be enabled and restored separately. The desktop installer leaves system login and boot settings alone.
 
 ## Upgrading
 
-Install the update for your distribution. Sign out and back in to refresh cached icons. Your saved layout and appearance choices stay in place.
+Install the update and reopen Platinum after signing in. Your existing appearance and panel settings stay in place. Startup instructions are in /usr/share/doc/platinum/startup for native packages and extras/startup in the portable archive.
 
 ## Known limitations
 
-Platinum targets Xfce on X11. The full desktop layout supports 1× and 2×. Applications can select higher-density artwork independently. Native panel and Thunar modules are verified in the x86-64 packages. Restore your settings before uninstalling.
+Platinum targets Xfce on X11. The startup extras require LightDM GTK Greeter or a Plymouth setup with the spinner theme and update-initramfs. Confirm the VM verification and prerequisites before enabling either feature. Restore an extra before removing its files.
 
 ## Verification
 
