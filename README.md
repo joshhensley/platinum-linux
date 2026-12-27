@@ -4,16 +4,16 @@
 
 Classic Mac OS window borders, icons, fonts and desktop pictures for **Xfce on X11**. Add the classic menu and folding Control Strip, or keep your own panels.
 
-## Download Platinum · 1.0 RC9
+## Download Platinum · 1.0 RC10
 
-**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.9/platinum_1.0.0-rc.9-1_amd64.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.9/platinum-1.0.0-rc.9-1.x86_64.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.9/platinum-1.0.0rc9-1-x86_64.pkg.tar.zst)
+**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.10/platinum_1.0.0-rc.10-1_amd64.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.10/platinum-1.0.0-rc.10-1.x86_64.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.10/platinum-1.0.0rc10-1-x86_64.pkg.tar.zst)
 
 1. **Install** — On Ubuntu, right-click the .deb and select **Open With → App Center**. On other distributions, use your software installer. Click **Install** and wait for it to finish.
 2. **Open Platinum** — Open the Xfce Applications menu and search for **Platinum**. You can also open **Settings Manager → Personal → Platinum**.
 3. **Choose your layout** — Check **Include classic menu and Control Strip** for the desktop pictured below. Leave it unchecked to keep your panels.
 4. **Apply** — Click **Apply Platinum**, then **Done**.
 
-**Upgrading from RC8?** Install the update and sign out and back in to refresh cached artwork. The optional menu bar starts off.
+**Upgrading from RC9?** Install the update and sign out and back in to refresh cached artwork. The optional menu bar starts off.
 
 ![Platinum desktop with classic menu and Control Strip](desktop.png)
 
@@ -23,9 +23,13 @@ The classic layout saves your panels and launchers before switching. To bring th
 
 Open **Platinum → Customize… → Menu** in the classic layout. Check **Show application menus in the top bar** and click **Apply**. Click the desktop to get File, Edit, View, Special, Window and Help. Use Window to switch apps.
 
-![The classic desktop with the File menu open](finder.png)
+![Thunar’s Go menu open beneath the continuous 2× panel](finder.png)
 
 The x86-64 packages connect File, Edit, View and Go to the active Thunar window. Sign out and back in after upgrading so Thunar loads the extension. Choose **Use a classic file manager layout** on the same page for an icon view with fewer controls. Open a new Thunar window to see the layout. Local menus are available during a panel restart.
+
+### Higher-density artwork
+
+Document and file action icons use clearer shapes at small sizes. Platinum includes four icon densities through 4×, plus 72px and 96px cursor images. The desktop layout supports 1× and 2×.
 
 ### Make it yours
 
@@ -39,9 +43,9 @@ The x86-64 packages connect File, Edit, View and Go to the active Thunar window.
 
 ### Icons
 
-Platinum uses [NineIcons from grassmunk’s Platinum9](https://github.com/grassmunk/Platinum9/tree/d3d2080c1a2d5772714d089d1dc1daeeb41db008/NineIcons). The theme covers 855 icon names, including Xfce Settings Manager, Thunar and common file types. The 24px size fits compact toolbars. Each size supports 1× and 2× displays.
+Platinum uses [NineIcons from grassmunk’s Platinum9](https://github.com/grassmunk/Platinum9/tree/d3d2080c1a2d5772714d089d1dc1daeeb41db008/NineIcons). The theme covers 902 icon names, including Xfce Settings Manager, Thunar and common file types. The 24px size fits compact toolbars. The icon theme provides 1× through 4× artwork.
 
-![A selection of the Platinum icons for folders, settings, apps, documents, devices and actions](icons.png)
+![Documents and common file actions at 1× and 4×](icons.png)
 
 ### Need help?
 
@@ -55,7 +59,7 @@ Platinum uses [NineIcons from grassmunk’s Platinum9](https://github.com/grassm
 
 ### Portable edition
 
-The [portable archive](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.9/Platinum-1.0.0-rc.9.tar.gz) is available for manual installations and existing portable users. The regular packages include the classic layout. Use one edition per account.
+The [portable archive](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.10/Platinum-1.0.0-rc.10.tar.gz) is available for manual installations and existing portable users. The regular packages include the classic layout. Use one edition per account.
 
 [Release notes](RELEASE_NOTES.md) · [Verify a download](VERIFY.md) · [Report an issue](https://github.com/joshhensley/platinum-linux/issues)
 

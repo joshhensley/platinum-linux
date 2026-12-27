@@ -1,18 +1,22 @@
-# Platinum for Xfce · 1.0.0-rc.9
+# Platinum for Xfce · 1.0.0-rc.10
+
+27 December 2026
 
 ## Changes
 
-**Thunar menus in the top bar.** With the classic layout active, open **Platinum → Customize… → Menu**, select **Show application menus in the top bar** and click **Apply**. The native package connects the top bar to the active Thunar window and builds File, Edit, View and Go from its actual commands.
+**Crisp icons at higher densities.** Platinum includes 1×, 2×, 3× and 4× icon assets for four logical sizes. The cursor set adds 72px and 96px artwork. Empty files use a document icon in Thunar.
 
-**Classic file manager layout.** On the same page, choose **Use a classic file manager layout**. Open a new Thunar window for the simplified icon view and folder title. Clear the option to restore your previous settings.
+**A more consistent file view.** The common document and file action icons share a clearer outline and consistent shading. The folder and disk artwork keeps its familiar shape.
+
+**Continuous menu bar.** Fixed a native panel gap that could show wallpaper through the center of the top bar at 2× while a Thunar menu was open.
 
 ## Upgrading
 
-Install the update for your distribution and sign out and back in so Thunar loads the new extension. You can keep an existing classic panel layout or restore your panels and apply **Classic Desktop…** again to add the native menu slot and app-name switcher.
+Install the update for your distribution. Sign out and back in to refresh cached icons. Your saved layout and appearance choices stay in place.
 
 ## Known limitations
 
-The Thunar bridge and native panel modules are included in the x86-64 packages for Xfce on X11. The portable edition retains the accessibility-based menu mirror. App coverage depends on the commands each app exposes. Restore your settings before uninstalling.
+Platinum targets Xfce on X11. The full desktop layout supports 1× and 2×. Applications can select higher-density artwork independently. Native panel and Thunar modules are verified in the x86-64 packages. Restore your settings before uninstalling.
 
 ## Verification
 
