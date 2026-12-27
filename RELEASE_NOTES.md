@@ -1,22 +1,18 @@
-# Platinum for Xfce · 1.0.0-rc.8
-
-27 December 2026
+# Platinum for Xfce · 1.0.0-rc.9
 
 ## Changes
 
-**Try a Mac-style menu bar.** With the classic layout active, open **Platinum → Customize… → Menu**, select **Show application menus in the top bar** and click **Apply**. Click the desktop for File, Edit, View, Special, Window and Help. Use Window to switch between open windows.
+**Thunar menus in the top bar.** With the classic layout active, open **Platinum → Customize… → Menu**, select **Show application menus in the top bar** and click **Apply**. The native package connects the top bar to the active Thunar window and builds File, Edit, View and Go from its actual commands.
 
-**Sharper at 1× and 2×.** The top bar has a black lower edge, and its symbols now fill the same space at both scales. Window titles, selected menu rows, scrollbars and default buttons follow measurements from Mac OS 9. The icon set covers 900 names. Native 48px folder and document artwork now serves 156 of them.
+**Classic file manager layout.** On the same page, choose **Use a classic file manager layout**. Open a new Thunar window for the simplified icon view and folder title. Clear the option to restore your previous settings.
 
 ## Upgrading
 
-Install the update for your distribution. Your current layout stays in place. Sign out and back in to refresh cached artwork. The menu bar is optional and starts off. Uncheck the same box to turn it off.
+Install the update for your distribution and sign out and back in so Thunar loads the new extension. You can keep an existing classic panel layout or restore your panels and apply **Classic Desktop…** again to add the native menu slot and app-name switcher.
 
 ## Known limitations
 
-Application menus are experimental on Xfce with X11. Platinum uses the desktop accessibility interface to mirror exposed commands and leaves local menus available. Xournal++ supports this. Thunar builds its menus on demand, so use File and Edit inside its window. Apps without accessible commands show a window switcher instead. The mirror only runs when enabled and needs AT-SPI and libwnck.
-
-The tested scales are 1× and 2×. Mixed-density displays and physical hardware still need testing. Restore your settings before uninstalling.
+The Thunar bridge and native panel modules are included in the x86-64 packages for Xfce on X11. The portable edition retains the accessibility-based menu mirror. App coverage depends on the commands each app exposes. Restore your settings before uninstalling.
 
 ## Verification
 
