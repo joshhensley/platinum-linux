@@ -2,73 +2,71 @@
 
 # Platinum for Xfce
 
-Classic Mac OS window borders, icons, fonts and desktop pictures for **Xfce on X11**. Add the classic menu and folding Control Strip, or keep your own panels.
+A **Mac OS 9-inspired desktop for Linux** with striped title bars, beveled controls, classic icons, and a folding Control Strip.
 
-## Download Platinum · 1.0 RC11
+**Xfce on X11** · **x86-64 packages** · **1× and 2× desktop layouts**
 
-**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum_1.0.0-rc.11-1_amd64.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum-1.0.0-rc.11-1.x86_64.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum-1.0.0rc11-1-x86_64.pkg.tar.zst)
+[Install](#install-platinum) · [Activate](#activate-platinum) · [Restore](#restore-your-desktop) · [Screenshots](#screenshots) · [Help](#help)
 
-1. **Install** — On Ubuntu, right-click the .deb and select **Open With → App Center**. On other distributions, use your software installer. Click **Install** and wait for it to finish.
-2. **Open Platinum** — Open the Xfce Applications menu and search for **Platinum**. You can also open **Settings Manager → Personal → Platinum**.
-3. **Choose your layout** — Check **Include classic menu and Control Strip** for the desktop pictured below. Leave it unchecked to keep your panels.
-4. **Apply** — Click **Apply Platinum**, then **Done**.
+## Install Platinum
 
-**Upgrading from RC10?** Install the update and sign out and back in to refresh cached artwork. The optional menu bar starts off.
+**Current prerelease · [1.0.0-rc.11](https://github.com/joshhensley/platinum-linux/releases/tag/v1.0.0-rc.11)**
 
-![Platinum desktop with classic menu and Control Strip](desktop.png)
+| Your distribution | Download |
+| --- | --- |
+| Debian, Ubuntu, or Xubuntu | [DEB for x86-64](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum_1.0.0-rc.11-1_amd64.deb) |
+| Fedora | [RPM for x86-64](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum-1.0.0-rc.11-1.x86_64.rpm) |
+| Arch Linux | [Arch package for x86-64](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/platinum-1.0.0rc11-1-x86_64.pkg.tar.zst) |
 
-The classic layout saves your panels and launchers before switching. To bring them back and keep the theme, choose **Restore My Panels**. Choose **Restore Previous Settings** before uninstalling to bring back the whole desktop.
+Open the downloaded file in your software installer and choose **Install**. On Ubuntu, right-click the DEB and choose **Open With → App Center**. On Arch, use your package manager’s local install option or run `sudo pacman -U ./platinum-1.0.0rc11-1-x86_64.pkg.tar.zst` from the download folder.
 
-### Bring menus to the top bar
+[Portable edition](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/Platinum-1.0.0-rc.11.tar.gz) · [Signed checksums and verification](VERIFY.md) · [Release notes](RELEASE_NOTES.md)
 
-Open **Platinum → Customize… → Menu** in the classic layout. Check **Show application menus in the top bar** and click **Apply**. Click the desktop to get File, Edit, View, Special, Window and Help. Use Window to switch apps.
+## Activate Platinum
 
-![Thunar’s Go menu open beneath the continuous 2× panel](finder.png)
+1. Open **Settings Manager → Personal → Platinum**, or search for **Platinum** in the Xfce Applications menu.
+2. Choose **Include classic menu and Control Strip** for the layout pictured below. Leave it unchecked to keep your panels.
+3. Click **Apply Platinum**, then **Done**.
 
-The x86-64 packages connect File, Edit, View and Go to the active Thunar window. Sign out and back in after upgrading so Thunar loads the extension. Choose **Use a classic file manager layout** on the same page for an icon view with fewer controls. Open a new Thunar window to see the layout. Local menus are available during a panel restart.
+If you already use Platinum, open it again and choose **Classic Desktop…** to try the classic layout. After upgrading, sign out and back in so Thunar loads the updated extension.
 
-### Higher-density artwork
+## Restore your desktop
 
-Document and file action icons use clearer shapes at small sizes. Platinum includes four icon densities through 4×, plus 72px and 96px cursor images. The desktop layout supports 1× and 2×.
+Open **Platinum** and choose **Restore Previous Settings** to bring back your previous appearance and panels. Choose **Restore My Panels** to bring back your panels and launchers while keeping the theme. Restore your settings before removing the package.
 
-### Optional login and boot artwork
+## Screenshots
 
-RC11 adds a Platinum backdrop for LightDM GTK Greeter and a welcome card for Plymouth. Enable each extra separately on a compatible setup. The desktop package leaves both disabled by default. [Test and roll back startup artwork](STARTUP-CHECKLIST.md)
+![Platinum RC11 on Xfce with two Thunar windows, Mac OS Background, and the Control Strip](desktop.png)
 
-![Platinum LightDM greeter in a Debian Xfce VM](login.png)
+Turn on **Show application menus in the top bar** from **Platinum → Customize… → Menu** in the classic layout. The bar follows the active Thunar window and mirrors its File, Edit, View, and Go menus. From the same page, **Use a classic file manager layout** gives new Thunar windows a simpler icon view. [Thunar’s Go menu at 2×](finder.png)
 
-### Make it yours
+<details>
+<summary>More screenshots</summary>
 
-**Menu symbol** · With the classic layout enabled, open **Platinum → Customize… → Menu**. Keep the computer, choose the rainbow or black Apple, or pick a color or black emblem for SUSE, Ubuntu, Red Hat, Debian, Arch Linux, Fedora, Linux Mint or Gentoo. Click **Apply** to see it in your panel.
+![Thunar's File menu and striped title bars at 800 by 600 in RC11](thunar-menu.png)
 
-![The Menu tab with all 18 optional symbols and the original computer](menu.png)
+![Classic file action and document icons at 1× and 4×](icons.png)
 
-**Text rendering** · In **Customize… → Fonts**, Classic sharpens Charcoal at 12 pixels. Smooth uses your system settings. New activations default to Classic. Click **Apply**, then sign out and back in to refresh all apps. Other fonts and larger sizes keep their existing rendering.
+![Platinum’s top-left menu symbol picker](menu.png)
 
-**Wallpapers** · In **Settings → Desktop → Background**, select the Xfce folder for the three pictures and six patterns. Mac OS Background is the default on first activation.
+</details>
 
-### Icons
+**Make it yours.** In **Customize…**, choose a top-left menu symbol or switch between **Classic** and **Smooth** text rendering. On first activation, Platinum selects **Mac OS Background**. Find the rest of the wallpapers and patterns under **Settings → Desktop → Background**.
 
-Platinum uses [NineIcons from grassmunk’s Platinum9](https://github.com/grassmunk/Platinum9/tree/d3d2080c1a2d5772714d089d1dc1daeeb41db008/NineIcons). The theme covers 902 icon names, including Xfce Settings Manager, Thunar and common file types. The 24px size fits compact toolbars. The icon theme provides 1× through 4× artwork.
+### Optional startup screens
 
-![Documents and common file actions at 1× and 4×](icons.png)
+RC11 includes a Platinum LightDM GTK Greeter and Plymouth splash. Both start disabled. Each can be enabled and restored separately on a compatible system. [Startup setup and rollback](STARTUP-CHECKLIST.md) · [Login preview](login.png) · [Boot preview](boot.png)
 
-### Need help?
+## Help
 
-**Seeing Platinum Appearance?** Open **Platinum** instead. Choose **Switch to Platinum** to remove a verified inactive Setup copy and its old shortcut. Your saved profiles stay in place. If Setup is still managing your desktop, restore it in Setup first.
+- **Can’t find Platinum?** Press **Alt+F3** and search for **Platinum** in Application Finder. If the downloaded package opens as an archive, use **Open With** to choose a local package installer.
+- **See an old Platinum Appearance shortcut?** Open **Platinum** and choose **Switch to Platinum** if offered. If an earlier portable setup still manages your desktop, restore and remove it with its original setup before using the native package.
+- **APT says the local file is unsandboxed?** If the install succeeded, you can continue. [Fix an APT permissions warning](VERIFY.md#apt-warns-about-an-unsandboxed-download)
 
-**Installed the old RC3 package?** If you installed `platinum-setup` and nothing appeared, install the new package above. On Debian and Ubuntu, you can remove the old setup tool afterward. If you already applied a portable installation, restore and remove it first.
+[Report a problem](https://github.com/joshhensley/platinum-linux/issues) · [All releases](https://github.com/joshhensley/platinum-linux/releases)
 
-**Can’t find Platinum?** Press **Alt+F3** to open Xfce’s Application Finder and search for **Platinum**. If your package installer opened an archive instead, right-click the downloaded file and select **Open With** to choose a software installer that supports local packages. Some distributions require a separate package installer.
+### Credits
 
-**Prefer to choose individual parts?** Use **Settings → Appearance → Style** for the theme, **Appearance → Icons** for icons and **Window Manager → Style** for borders. Select **Platinum** in each.
+Made by **not joshing.** · Independent of Apple and Xfce. Full credits and notices are included in the downloads. [not joshing.](https://notjoshing.com/)
 
-### Portable edition
-
-The [portable archive](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.11/Platinum-1.0.0-rc.11.tar.gz) is available for manual installations and existing portable users. The regular packages include the classic layout. Use one edition per account.
-
-[Release notes](RELEASE_NOTES.md) · [Verify a download](VERIFY.md) · [Report an issue](https://github.com/joshhensley/platinum-linux/issues)
-
-Menu artwork uses [Platinum9’s Apple bitmap](https://github.com/timnetworks/Platinum9/blob/f0b7214e00a72ca8c0b71a949f1268db90dc216a/NineIcons/menu/apple.png) and custom pixel adaptations of [Simple Icons](https://github.com/simple-icons/simple-icons/tree/13.21.0/icons). All marks belong to their respective owners.
-
-Made by [**not joshing.**](https://notjoshing.com/) · Independent of Apple and Xfce. Credits and notices are included in the downloads.
+Icon artwork draws on [grassmunk’s NineIcons](https://github.com/grassmunk/Platinum9/tree/d3d2080c1a2d5772714d089d1dc1daeeb41db008/NineIcons), [Platinum9’s Apple bitmap](https://github.com/timnetworks/Platinum9/blob/f0b7214e00a72ca8c0b71a949f1268db90dc216a/NineIcons/menu/apple.png), and [Simple Icons](https://github.com/simple-icons/simple-icons/tree/13.21.0/icons).
