@@ -4,20 +4,28 @@
 
 Classic Mac OS window borders, icons, fonts and desktop pictures for **Xfce on X11**. Add the classic menu and folding Control Strip, or keep your own panels.
 
-## Download Platinum · 1.0 RC7
+## Download Platinum · 1.0 RC8
 
-**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.7/platinum_1.0.0-rc.7-1_all.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.7/platinum-1.0.0-rc.7-1.noarch.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.7/platinum-1.0.0rc7-1-any.pkg.tar.zst)
+**[Debian, Ubuntu or Xubuntu (.deb)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.8/platinum_1.0.0-rc.8-1_all.deb)**  ·  [Fedora (.rpm)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.8/platinum-1.0.0-rc.8-1.noarch.rpm)  ·  [Arch Linux (.pkg.tar.zst)](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.8/platinum-1.0.0rc8-1-any.pkg.tar.zst)
 
 1. **Install** — On Ubuntu, right-click the .deb and select **Open With → App Center**. On other distributions, use your software installer. Click **Install** and wait for it to finish.
 2. **Open Platinum** — Open the Xfce Applications menu and search for **Platinum**. You can also open **Settings Manager → Personal → Platinum**.
 3. **Choose your layout** — Check **Include classic menu and Control Strip** for the desktop pictured below. Leave it unchecked to keep your panels.
 4. **Apply** — Click **Apply Platinum**, then **Done**.
 
-**Upgrading from RC6?** Install the update and reopen **Platinum → Customize…**. Your existing desktop stays in place. Choose **Fonts → Text rendering → Classic** to try the sharper menus.
+**Upgrading from RC7?** Install the update and sign out and back in to refresh cached artwork. The optional menu bar starts off.
 
 ![Platinum desktop with classic menu and Control Strip](desktop.png)
 
 The classic layout saves your panels and launchers before switching. To bring them back and keep the theme, choose **Restore My Panels**. Choose **Restore Previous Settings** before uninstalling to bring back the whole desktop.
+
+### Bring menus to the top bar
+
+Open **Platinum → Customize… → Menu** in the classic layout. Check **Show application menus in the top bar** and click **Apply**. Click the desktop to get File, Edit, View, Special, Window and Help. Use Window to switch apps.
+
+![The classic desktop with the File menu open](finder.png)
+
+This experimental feature uses the Xfce session’s accessibility service. Xournal++ can show its commands in both places. For apps with custom or dynamic menus, including Thunar, use the commands in the window. Clear the checkbox to stop the menu helper.
 
 ### Make it yours
 
@@ -47,7 +55,7 @@ Platinum uses [NineIcons from grassmunk’s Platinum9](https://github.com/grassm
 
 ### Portable edition
 
-The [portable archive](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.7/Platinum-1.0.0-rc.7.tar.gz) is available for manual installations and existing portable users. The regular packages include the classic layout. Use one edition per account.
+The [portable archive](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.8/Platinum-1.0.0-rc.8.tar.gz) is available for manual installations and existing portable users. The regular packages include the classic layout. Use one edition per account.
 
 [Release notes](RELEASE_NOTES.md) · [Verify a download](VERIFY.md) · [Report an issue](https://github.com/joshhensley/platinum-linux/issues)
 
