@@ -9,10 +9,10 @@ Choose the package for **Xfce on X11** on an x86-64 computer. If it opens as an 
 **Arch Linux** users can choose the local package in a graphical package manager or run this in the download folder.
 
 ```sh
-sudo pacman -U ./platinum-1.0.0rc13-1-x86_64.pkg.tar.zst
+sudo pacman -U ./platinum-1.0.0rc14-1-x86_64.pkg.tar.zst
 ```
 
-The [portable edition](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/Platinum-1.0.0-rc.13.tar.gz) installs for one account. Extract it and open the included README before running **Platinum Setup**. Activating it from Xfce requires signing out and using a text console. Use one edition at a time.
+The [portable edition](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.14/Platinum-1.0.0-rc.14.tar.gz) installs for one account. Extract it and open the included README before running **Platinum Setup**. Activating it from Xfce requires signing out and using a text console. Use one edition at a time.
 
 [APT warns about an unsandboxed download](VERIFY.md#apt-warns-about-an-unsandboxed-download)
 
@@ -32,7 +32,7 @@ Close Panel Preferences and make sure Xfce Panel is running with a saved layout.
 
 ## Upgrading or removing Platinum
 
-Install the new package over the old one, then sign out and back in to reload the panel and Thunar. If you already use an Apple symbol on a 2× display, [select it again](TOUR.md#menu-symbols) to use the new artwork.
+Install the new package over the old one, then sign out and back in to reload the panel, icons and Thunar. Your settings stay in place. If you change display scale, [select your Apple symbol again](TOUR.md#menu-symbols) and click **Apply**.
 
 If you interrupted a restore, reopen Platinum and follow the recovery prompt.
 

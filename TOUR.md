@@ -2,6 +2,16 @@
 
 [Back to Platinum](README.md) · [Help](HELP.md)
 
+## Remastered icons
+
+RC14 keeps the original icons at their native sizes and redraws the high-density versions from scalable artwork. Compare the lavender folders, folded paper and toolbar controls at 3× below.
+
+![RC13 above RC14 at 3×, showing smoother folder edges, paper folds, scissors and arrows](comparison.png)
+
+[Icon gallery](icons.png) · [Cursors](cursors.png)
+
+The desktop supports 1× and 2× scaling. Apps can also request 3× and 4× icons.
+
 ## Menu symbols
 
 If you kept your panels during activation, open **Platinum** and choose **Classic Desktop…**. Then open **Customize… → Menu**, pick a symbol and click **Apply**.
@@ -12,13 +22,13 @@ All eight Linux logos use scalable artwork. The Apple symbols keep their origina
 
 ## Thunar in the menu bar
 
-Open **Platinum → Customize… → Menu** and enable **Show application menus in the top bar**. Click **Apply**, then switch between two Thunar windows. File, Edit, View and Go follow the active window.
+Open **Platinum → Customize… → Menu** and enable **Show application menus in the top bar**. Click **Apply**, then switch between two Thunar windows. File, Edit, View and Go follow the active window. An open menu stays open when the panel clock updates.
 
 ![Thunar’s File menu in the Platinum menu bar](thunar-menu.png)
 
 For a simpler icon view, enable **Use a classic file manager layout** and open a new Thunar window. Some applications keep their menus inside their own windows.
 
-[Thunar at 2×](finder.png) · [Document and file action icons](icons.png)
+[Thunar’s Go menu at 2×](finder.png)
 
 ## Make it yours
 

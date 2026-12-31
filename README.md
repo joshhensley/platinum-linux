@@ -8,15 +8,17 @@ Bring the look of **Mac OS 9** to Linux, from the striped title bars and classic
 
 ## Install Platinum
 
-For **Xfce on X11** · x86-64 · [1.0 release candidate 13](https://github.com/joshhensley/platinum-linux/releases/tag/v1.0.0-rc.13)
+For **Xfce on X11** · x86-64 · [1.0 release candidate 14](https://github.com/joshhensley/platinum-linux/releases/tag/v1.0.0-rc.14)
 
 | Distribution | Download |
 | --- | --- |
-| Debian, Ubuntu, Xubuntu | [DEB](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum_1.0.0-rc.13-1_amd64.deb) |
-| Fedora | [RPM](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum-1.0.0-rc.13-1.x86_64.rpm) |
-| Arch Linux | [Arch package](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum-1.0.0rc13-1-x86_64.pkg.tar.zst) |
+| Debian, Ubuntu, Xubuntu | [DEB](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.14/platinum_1.0.0-rc.14-1_amd64.deb) |
+| Fedora | [RPM](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.14/platinum-1.0.0-rc.14-1.x86_64.rpm) |
+| Arch Linux | [Arch package](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.14/platinum-1.0.0rc14-1-x86_64.pkg.tar.zst) |
 
 Open the download in your software installer and choose **Install**. On Ubuntu, right-click the DEB and choose **Open With → App Center**. [Arch and other install options](HELP.md#installation)
+
+**Upgrading?** Install over your current package, then sign out and back in. Your choices stay in place.
 
 ## Activate Platinum
 
@@ -36,6 +38,8 @@ Open **Platinum → Restore Previous Settings** before uninstalling. To keep the
 
 To put Thunar’s menus in the classic menu bar, open **Platinum → Customize… → Menu**, check **Show application menus in the top bar** and click **Apply**.
 
-[More screenshots](TOUR.md) · [Login and boot screens](STARTUP-CHECKLIST.md) · [Verify a download](VERIFY.md) · [Release notes](RELEASE_NOTES.md)
+[Icon gallery and desktop tour](TOUR.md) · [Login and boot screens](STARTUP-CHECKLIST.md) · [Verify a download](VERIFY.md) · [Release notes](RELEASE_NOTES.md)
+
+RC14 is the final planned candidate before 1.0. [Help test it on your Xfce desktop](TESTING.md).
 
 Made by [not joshing.](https://notjoshing.com/) · [Credits](TOUR.md#credits) · [Report a problem](https://github.com/joshhensley/platinum-linux/issues)
