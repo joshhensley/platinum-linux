@@ -1,0 +1,34 @@
+#!/bin/bash
+# Local database and disposable root. No system pacman transaction.
+set -euo pipefail
+files=$(realpath "$1")
+xfce=$(realpath "$2")
+checks=$(dirname "$(realpath "$0")")
+stage=$(mktemp -d)
+trap 'rm -rf -- "$stage"' EXIT
+mkdir -p "$stage/var/lib/pacman" "$stage/var/log"
+printf '[options]\nArchitecture = auto\nSigLevel = Never\n' > "$stage/test.conf"
+package() {
+    fakeroot pacman --config "$stage/test.conf" --root "$stage" \
+      --dbpath "$stage/var/lib/pacman" --logfile "$stage/var/log/pacman.log" \
+      --noconfirm --noscriptlet -dd "$@"
+}
+package -U "$files"/*.pkg.tar.zst
+if [[ -n ${3:-} ]]; then
+    package -U "$3"/*.pkg.tar.zst
+    echo "PASS Arch native upgrade"
+fi
+bwrap --unshare-all --uid 1001 --gid 1001 --die-with-parent --new-session \
+ --overlay-src /usr --overlay-src "$xfce/usr" --overlay-src "$stage/usr" --ro-overlay /usr \
+ --symlink usr/lib /lib64 --symlink usr/lib /lib --symlink usr/bin /bin \
+ --ro-bind "$xfce/etc" /etc --dev /dev --proc /proc --tmpfs /tmp \
+ --dir /home/test --dir /run/test --dir /var/cache --dir /var/tmp \
+ --ro-bind /etc/fonts /etc/fonts --ro-bind /etc/ld.so.cache /etc/ld.so.cache \
+ --ro-bind "$checks/../appmenu" /checks-menus \
+ --ro-bind "$checks/../xfce/input_x11.py" /checks-input/input_x11.py --ro-bind "$checks" /checks --clearenv --setenv HOME /home/test --setenv PATH /usr/bin \
+ --setenv PLATINUM_VERIFY_THUNAR "${PLATINUM_VERIFY_THUNAR:-0}" \
+ --setenv USER test --setenv XDG_RUNTIME_DIR /run/test --setenv LANG C.UTF-8 \
+ --setenv NO_AT_BRIDGE 1 --chdir /home/test /bin/bash /checks/user
+package -R platinum
+test ! -e "$stage/usr/share/platinum"
+echo 'PASS isolated Arch package install, user profile and removal'

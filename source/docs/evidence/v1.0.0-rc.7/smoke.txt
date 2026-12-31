@@ -1,0 +1,6 @@
+PASS previous 0.7.0 installation, restore, upgrade and removal
+PASS post-login artwork appeared and closed
+PASS active desktop blocked restoration without losing its backup
+PASS live Xfce and GTK settings, installed folder icon, panels and Thunar launcher
+PASS byte-identical settings restoration and removal of 7120 managed files
+PASS extracted release preview, install, activation, Xfce login, launcher, Thunar, restore and uninstall

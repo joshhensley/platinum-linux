@@ -1,0 +1,12 @@
+Package: platinum
+Version: @VERSION@-@REV@
+Architecture: @DEB_ARCH@
+Section: non-free/x11
+Priority: optional
+Maintainer: not joshing. <1185292+joshhensley@users.noreply.github.com>
+Homepage: https://github.com/joshhensley/platinum-linux
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, gir1.2-gtk-3.0, gir1.2-wnck-3.0, gir1.2-atspi-2.0, at-spi2-core, librsvg2-common, xfconf, xfce4-panel, thunar, libwnck-3-0, libxfce4util7, libxext6
+Description: Mac OS 9 desktop theme for Xfce on X11
+ Open Platinum in Settings Manager and choose Apply Platinum.
+ Keep your panels or add the classic menu bar and folding Control Strip.
+ Reopen Platinum to customize the theme or restore your previous settings.

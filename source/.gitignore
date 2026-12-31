@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+.env
+
+/local-kits/
+/dist/*
+!/dist/*.sha256
+!/dist/*.json
+/brand.lock.json
+/docs/BRAND.md
+/tools/check_brand.py

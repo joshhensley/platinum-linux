@@ -1,0 +1,4 @@
+PASS 19 menu previews at 3× display density with fixed logical sizes
+PASS preview coverage with no interpolated edges at 3
+PASS 19 menu previews at 4× display density with fixed logical sizes
+PASS preview coverage with no interpolated edges at 4

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.notjoshing.Platinum</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-Platinum</project_license>
+  <name>Platinum</name>
+  <developer id="com.notjoshing"><name>not joshing.</name></developer>
+  <content_rating type="oars-1.1"/>
+  <summary>Give Xfce the look of Mac OS 9</summary>
+  <description>
+    <p>Bring striped title bars, classic icons and the Mac OS 9 desktop to Xfce on X11.
+    Keep your panels or switch to the classic menu bar and folding Control Strip.</p>
+    <p>Open Platinum in Settings Manager and choose Apply Platinum. Return here
+    to change the wallpaper, menu symbol or text style. Restore Previous Settings
+    brings back your original desktop.</p>
+  </description>
+  <launchable type="desktop-id">com.notjoshing.Platinum.desktop</launchable>
+  <url type="homepage">https://github.com/joshhensley/platinum-linux</url>
+  <provides><binary>platinum</binary></provides>
+</component>

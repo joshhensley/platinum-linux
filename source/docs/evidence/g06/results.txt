@@ -1,0 +1,5 @@
+GTK 3.24.52
+PASS Platinum loaded with zero CSS parsing errors
+PASS Default action, Tab from entry to Save As, focus visible
+PASS Press and release, selection moved from row 0 to row 2
+PASS Wheel changed vertical offset from 0.0 to 50.3

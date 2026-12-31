@@ -1,0 +1,17 @@
+{
+  "archives": [
+    {
+      "bytes": 25083069,
+      "filename": "Platinum-1.0.0-rc.7.tar.gz",
+      "optional": false,
+      "sha256": "f04debfbec0cb0e7ef9a5cffce355550c6cc0b96b134013d6822a1635400269d"
+    },
+    {
+      "bytes": 18327,
+      "filename": "Platinum-Session-1.0.0-rc.7.tar.gz",
+      "optional": true,
+      "sha256": "5d1dd781e2fe51a0c1b8e86f61fa9435baaca9137584edf3db5518d9ddf5e4bd"
+    }
+  ],
+  "version": "1.0.0-rc.7"
+}

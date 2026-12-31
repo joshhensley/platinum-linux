@@ -1,0 +1,22 @@
+PASS 2×–4× artwork: 862 upstream originals, 9962 exact integer enlargements
+PASS matching forward and back bounds at all sizes and densities
+PASS 28 native 48px masters, 157 names, partial alpha confined to shadow bounds
+PASS original file action palette, distinct silhouettes and Undo/Redo reflection
+PASS empty file resolves to the Platinum document at all four densities
+16x16 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/16x16/legacy/dialog-information.png
+16x16@2 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+16x16@3 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+16x16@4 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/24x24/legacy/dialog-information.png
+24x24@2 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24@3 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24@4 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32@2 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32@3 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32@4 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@2 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@3 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@4 902 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+Rejected missing file, dangling link, circular link and unlisted directory

@@ -1,0 +1,5 @@
+16x16 159 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/16x16/legacy/dialog-information.png
+16x16@2 159 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32 159 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32@2 159 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+Rejected missing file, dangling link, circular link and unlisted directory

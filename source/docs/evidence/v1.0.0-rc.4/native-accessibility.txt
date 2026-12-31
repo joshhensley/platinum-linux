@@ -1,0 +1,13 @@
+PASS Platinum in xfce-applications
+PASS Platinum in xfce-settings-manager
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS isolated Arch package install, user profile and removal

@@ -1,0 +1,222 @@
+/* Platinum, GTK 3.24. Leave font family and size to the desktop's XSettings. */
+@define-color theme_fg_color @pt_ink;
+@define-color theme_bg_color @pt_surface;
+@define-color theme_text_color @pt_ink;
+@define-color theme_base_color @pt_paper;
+@define-color theme_selected_fg_color @pt_paper;
+@define-color theme_selected_bg_color @pt_select;
+@define-color insensitive_fg_color @pt_ridge;
+@define-color insensitive_bg_color @pt_surface;
+
+* {
+  outline-color: @pt_focus;
+  outline-style: dashed;
+  outline-width: 1px;
+  outline-offset: -3px;
+}
+.background {
+  color: @pt_ink;
+  background-color: @pt_surface;
+}
+*:disabled { color: @pt_ridge; }
+button, spinbutton button, switch slider {
+  background-color: @pt_surface;
+  color: @pt_ink;
+  min-height: 18px;
+  padding: 0 8px;
+  font-weight: bold;
+  border: 1px solid @pt_ink;
+  border-radius: 4px;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_ridge, inset -2px -2px @pt_track;
+}
+button.text-button { min-width: 41px; }
+button.image-button, spinbutton button, combobox button { padding: 0 3px; }
+button.flat { background-color: transparent; border-color: transparent; box-shadow: none; }
+button:hover {
+  background-color: @pt_surface;
+  border-color: @pt_ink;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_ridge, inset -2px -2px @pt_track;
+}
+button.default {
+  /* Paint the narrow bevel after the wider one. Keep a one-pixel gap to the light edge. */
+  box-shadow: inset 2px 2px @pt_paper, inset 1px 1px @pt_surface,
+              inset -2px -2px @pt_track, inset -1px -1px @pt_ridge,
+              0 0 0 3px @pt_ink, 0 0 0 2px @pt_ridge,
+              -1px -1px 0 1px @pt_surface, 0 0 0 1px @pt_track;
+}
+button:active, button:checked {
+  color: @pt_paper;
+  background-color: @pt_outline;
+  box-shadow: inset 1px 1px @pt_ink, inset -1px -1px @pt_track;
+  outline-color: @pt_paper;
+}
+button:disabled {
+  border-color: @pt_shadow;
+  background-color: @pt_surface;
+  color: @pt_ridge;
+  box-shadow: none;
+}
+button.flat:disabled { border-color: transparent; background-color: transparent; }
+button.link, link { color: @pt_select; }
+button.link { border: none; background-color: transparent; box-shadow: none; }
+
+entry, spinbutton:not(.vertical), scrolledwindow.frame, frame > border {
+  border: 1px solid @pt_ink;
+  box-shadow: -1px -1px @pt_shadow, 1px 1px @pt_paper;
+}
+entry, spinbutton {
+  color: @pt_ink;
+  caret-color: @pt_ink;
+  background-color: @pt_paper;
+}
+entry { min-height: 18px; padding: 0 3px; }
+spinbutton:not(.vertical) entry { box-shadow: none; border: none; }
+entry:focus { box-shadow: 0 0 0 2px @pt_focus; }
+entry:disabled { color: @pt_ridge; background-color: @pt_surface; border-color: @pt_shadow; }
+
+checkbutton, radiobutton { min-height: 18px; padding: 0 3px; }
+checkbutton:focus, radiobutton:focus { outline-offset: -1px; }
+check, radio {
+  min-width: 10px;
+  min-height: 10px;
+  border: 1px solid @pt_ink;
+  background-color: @pt_paper;
+  color: @pt_ink;
+  box-shadow: inset 1px 1px @pt_track, 1px 1px @pt_paper;
+}
+check:dir(ltr), radio:dir(ltr) { margin-right: 5px; }
+check:dir(rtl), radio:dir(rtl) { margin-left: 5px; }
+radio { border-radius: 50%; }
+check:checked {
+  background-image:
+    linear-gradient(45deg, transparent 43%, currentColor 43%, currentColor 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, currentColor 43%, currentColor 57%, transparent 57%);
+}
+radio:checked {
+  background-image: radial-gradient(circle, currentColor 2px, transparent 3px);
+}
+check:indeterminate, radio:indeterminate {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 7px 2px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+check:active, radio:active { background-color: @pt_shadow; }
+check:disabled, radio:disabled { color: @pt_ridge; border-color: @pt_shadow; background-color: @pt_surface; }
+
+.view, textview text, list, flowbox {
+  background-color: @pt_paper;
+  color: @pt_ink;
+}
+row { padding: 2px 5px; }
+row:focus, treeview.view:focus { outline-offset: -1px; }
+selection, .view:selected, row:selected, flowboxchild:selected, textview text selection {
+  background-color: @pt_select;
+  color: @pt_paper;
+  outline-color: @pt_paper;
+}
+selection:backdrop, .view:selected:backdrop, row:selected:backdrop, flowboxchild:selected:backdrop {
+  background-color: @pt_glint;
+  color: @pt_ink;
+}
+rubberband { background-color: alpha(@pt_thumb,0.4); border: 1px solid @pt_select; }
+treeview.view { -GtkTreeView-vertical-separator: 3; }
+treeview header button {
+  border-radius: 0;
+  padding: 0 3px;
+}
+separator.horizontal { min-height: 2px; background-image: linear-gradient(to bottom,@pt_shadow 50%,@pt_paper 50%); }
+separator.vertical { min-width: 2px; background-image: linear-gradient(to right,@pt_shadow 50%,@pt_paper 50%); }
+notebook > stack {
+  background-color: @pt_surface;
+  border: 1px solid @pt_ridge;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_shadow;
+}
+notebook > header tab {
+  padding: 2px 10px;
+  background-color: @pt_frame;
+  border: 1px solid @pt_ridge;
+  box-shadow: inset 1px 1px @pt_surface, inset -1px -1px @pt_shadow;
+}
+notebook > header.top tab { margin-top: 3px; border-bottom-width: 0; }
+notebook > header tab:checked {
+  background-color: @pt_surface;
+  color: @pt_ink;
+  box-shadow: inset 1px 1px @pt_paper;
+}
+notebook > header.top tab:checked { margin-top: 0; font-weight: bold; }
+
+scale { padding: 8px; }
+scale trough, progressbar trough, switch {
+  background-color: @pt_track;
+  border: 1px solid @pt_ink;
+  box-shadow: inset 1px 1px @pt_ridge, inset -1px -1px @pt_frame, 1px 1px @pt_paper;
+  min-width: 4px;
+  min-height: 4px;
+}
+scale:focus trough { outline-offset: 5px; }
+scale slider, progressbar progress, scrollbar slider {
+  background-color: @pt_thumb;
+  box-shadow: inset 1px 1px @pt_glint, inset -1px -1px @pt_focus;
+}
+scale slider { min-width: 12px; min-height: 16px; margin: -7px 0; border: 1px solid @pt_ink; }
+scale.vertical slider { min-width: 16px; min-height: 12px; margin: 0 -7px; }
+scale slider:active, scrollbar slider:active { background-color: @pt_focus; }
+scale slider:disabled, scrollbar slider:disabled { background-color: @pt_frame; box-shadow: none; }
+progressbar.horizontal trough, progressbar.horizontal progress { min-height: 10px; }
+progressbar.vertical trough, progressbar.vertical progress { min-width: 10px; }
+progressbar progress { background-image: linear-gradient(to bottom, @pt_glint, @pt_thumb 45%, @pt_select); }
+switch slider { padding: 0; border-radius: 0; min-height: 14px; min-width: 16px; }
+switch:checked { background-color: @pt_select; color: @pt_paper; }
+
+scrollbar {
+  -GtkScrollbar-has-backward-stepper: false;
+  -GtkScrollbar-has-forward-stepper: true;
+  -GtkScrollbar-has-secondary-backward-stepper: true;
+  border: 1px solid @pt_ink;
+  background-color: @pt_track;
+}
+scrollbar.vertical trough {
+  min-width: 14px;
+  box-shadow: inset 2px 0 #888, inset 1px 0 @pt_ridge, inset -2px 0 #bbb, inset -1px 0 @pt_frame;
+}
+scrollbar.horizontal trough {
+  min-height: 14px;
+  box-shadow: inset 0 2px #888, inset 0 1px @pt_ridge, inset 0 -2px #bbb, inset 0 -1px @pt_frame;
+}
+scrollbar slider { background-repeat: no-repeat; }
+scrollbar.vertical slider {
+  box-shadow: inset 1px 0 @pt_glint, inset -1px -1px @pt_focus, 0 2px #888, 0 1px @pt_ridge;
+  min-height: 14px;
+  min-width: 14px;
+  background-size: 8px 8px;
+  background-position: center calc(50% - 1px);
+  background-image: repeating-linear-gradient(to bottom, @pt_glint 0px, @pt_glint 1px, @pt_select 1px, @pt_select 2px);
+  border-top: 1px solid @pt_glint;
+  border-bottom: 1px solid @pt_ink;
+}
+scrollbar.horizontal slider {
+  box-shadow: inset 0 1px @pt_glint, inset -1px -1px @pt_focus, 2px 0 #888, 1px 0 @pt_ridge;
+  min-width: 14px;
+  min-height: 14px;
+  background-size: 8px 8px;
+  background-position: calc(50% - 1px) center;
+  background-image: repeating-linear-gradient(to right, @pt_glint 0px, @pt_glint 1px, @pt_select 1px, @pt_select 2px);
+  border-left: 1px solid @pt_glint;
+  border-right: 1px solid @pt_ink;
+}
+scrollbar button, scrollbar button:hover, scrollbar button:disabled {
+  min-width: 14px;
+  min-height: 14px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  background-color: @pt_surface;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_shadow;
+}
+scrollbar.vertical button { border-top: 1px solid @pt_ink; }
+scrollbar.horizontal button { border-left: 1px solid @pt_ink; }
+scrollbar button:active { background-color: @pt_outline; color: @pt_paper; }
+scrollbar.vertical button.up { -gtk-icon-source: -gtk-icontheme("pan-up-symbolic"); }
+scrollbar.vertical button.down { -gtk-icon-source: -gtk-icontheme("pan-down-symbolic"); }

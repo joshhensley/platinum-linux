@@ -1,0 +1,34 @@
+#!/bin/bash
+# Run against the actual native package in the disposable X11 environment.
+set -euo pipefail
+export PYTHONPATH=/checks-input PLATINUM_NATIVE_TEST=1
+export ATSPI_DBUS_IMPLEMENTATION=dbus-daemon
+unset NO_AT_BRIDGE
+dbus-update-activation-environment ATSPI_DBUS_IMPLEMENTATION
+xfwm4 --compositor=off &
+wm=$!
+xfsettingsd --no-daemon &
+settings=$!
+setprop() { xfconf-query -c xfce4-panel -p "$1" -n "${@:2}"; }
+setprop /configver -t int -s 2
+setprop /panels -a -t int -s 1
+setprop /panels/panel-1/position -t string -s 'p=8;x=0;y=0'
+setprop /panels/panel-1/plugin-ids -a -t int -s 2
+setprop /plugins/plugin-2 -t string -s clock
+xfce4-panel --disable-wm-check &
+sleep 1.5
+set_layout() {
+  python3 -B -c "import sys;sys.path.insert(0, '/usr/share/platinum');import native;native.update(sys.argv[1])" "$1"
+}
+cleanup() {
+    set_layout restore
+    xfce4-panel --quit || true
+    kill "$wm" "$settings" 2>/dev/null || true
+    wait "$wm" "$settings" 2>/dev/null || true
+}
+trap cleanup EXIT
+set_layout classic
+test "$(xfconf-query -c xfce4-panel -p /plugins/plugin-2)" = platinum-menubar
+test "$(xfconf-query -c xfce4-panel -p /plugins/plugin-5)" = platinum-switcher
+thunar --version | head -1
+python3 -B /checks-menus/thunar-panel.py

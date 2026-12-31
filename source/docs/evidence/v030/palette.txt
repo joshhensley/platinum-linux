@@ -1,0 +1,7 @@
+Platinum 333399 white contrast 10.12
+Platinum-Berry 92294E white contrast 7.93
+Platinum-Fern 315D29 white contrast 7.7
+Platinum-Lagoon 006361 white contrast 7.1
+Platinum-Ochre 854600 white contrast 7.31
+Platinum-Plum 683488 white contrast 8.62
+PASS six distinct tiles and six high-contrast highlights

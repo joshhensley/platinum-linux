@@ -1,0 +1,22 @@
+#!/bin/bash
+set -euo pipefail
+test "$(id -u)" != 0
+export HOME=/home/test XDG_SESSION_TYPE=x11 XDG_CURRENT_DESKTOP=XFCE
+cd "$HOME"
+mkdir -p /tmp/.X11-unix /tmp/.ICE-unix
+Xvfb :79 -screen 0 1024x768x24 -extension GLX -extension Composite -nolisten tcp &
+server=$!
+sleep 1
+export DISPLAY=:79
+if test "${PLATINUM_VERIFY_THUNAR:-0}" = 1; then
+    timeout 85 dbus-run-session -- bash /checks/thunar-gate
+fi
+dbus-run-session -- bash /checks/session
+if test -e /checks-input/input_x11.py; then
+    env -u NO_AT_BRIDGE ATSPI_DBUS_IMPLEMENTATION=dbus-daemon dbus-run-session -- timeout 75 python3 -B /checks/accessibility.py
+fi
+kill "$server"
+wait "$server" || true
+sleep 1
+test ! -e .local/state/platinum-theme/installed.json
+test ! -e .local/share/applications/platinum-appearance.desktop

@@ -1,0 +1,4 @@
+PASS 18 paired menu marks, binary alpha, exact 2x–4x and upstream Apple pixels
+PASS Platinum computer and launcher mark at 1x–4x
+PASS live 1× rainbow symbol matches 123 reference pixels
+PASS live 2× rainbow symbol matches 492 reference pixels

@@ -1,0 +1,16 @@
+Logical geometry 1280 800 scale 1
+GTK font Geneva 10px,Geneva,Barlow 7.5 resolved Geneva 10px 7.5
+PASS compact Thunar preferences
+Six critical GTK icons resolved and decoded
+Panel plugins 1–5, 25, 20–24, 26 and top bar verified
+Infinite HD (120, 66, 600, 288) title physical pixels 22
+Developer (426, 231, 600, 288) title physical pixels 22
+Selection dark / light 559 767
+Selection dark / light 417 771
+Selection dark / light 1219 111
+PASS shade and restore
+Rename _NET_WM_NAME(UTF8_STRING) = "Rename \"Quarterly overview — Montréal résumés and production drawings, revision 014.txt\"" (390, 337, 500, 126)
+PASS complete long filename, keyboard navigation and alert default
+Panel plugins 1–5, 25, 20–24, 26 and top bar verified
+PASS clickable 18x24 tab and restored controls
+PASS panel restart, strip reveal and collapse

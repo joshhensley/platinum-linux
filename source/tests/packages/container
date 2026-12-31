@@ -1,0 +1,40 @@
+#!/bin/bash
+set -euo pipefail
+test "$(id -u)" = 0
+test -f /run/.containerenv
+case "$1" in
+    ubuntu|debian)
+        if [ -d /rc3 ]; then
+            dpkg -i /rc3/*.deb
+            test ! -e /usr/share/applications/platinum-appearance.desktop
+            echo "PASS $1 reproduced missing RC3 launcher"
+        fi
+        dir=$(mktemp -d)
+        chmod 755 "$dir"
+        install -m 644 /packages/*.deb "$dir/platinum.deb"
+        apt-get install -y --no-install-recommends "$dir/platinum.deb" 2> /tmp/apt.log || { cat /tmp/apt.log; exit 1; }
+        if grep -i unsandboxed /tmp/apt.log; then exit 1; fi
+        if [ -d /rc3 ]; then dpkg -r platinum-setup; fi
+        echo "PASS $1 APT local installation without sandbox warning" ;;
+    fedora) rpm -i /packages/*.rpm ;;
+    *) exit 1 ;;
+esac
+if [ -d /upgrade ]; then
+    case "$1" in
+        ubuntu|debian) dpkg -i /upgrade/*.deb ;;
+        fedora) rpm -U /upgrade/*.rpm ;;
+    esac
+    echo "PASS $1 native upgrade"
+fi
+if platinum apply; then exit 1; fi
+test -e /usr/share/applications/com.notjoshing.Platinum.desktop
+mkdir -p /home/test
+chown nobody /home/test
+runuser -u nobody -- bash /checks/user
+case "$1" in
+    ubuntu|debian) dpkg -r platinum ;;
+    fedora) rpm -e platinum ;;
+esac
+test ! -e /usr/bin/platinum
+test ! -e /usr/share/platinum
+echo "PASS $1 package install, user profile and removal"

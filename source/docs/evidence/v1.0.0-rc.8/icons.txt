@@ -1,0 +1,13 @@
+PASS 2× artwork: 858 upstream originals, 2742 exact pixel doubles
+PASS matching forward and back bounds at all sizes and densities
+PASS 28 native 48px masters, 156 names, partial alpha confined to shadow bounds
+24x24 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/24x24/legacy/dialog-information.png
+24x24@2 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+16x16 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/16x16/legacy/dialog-information.png
+16x16@2 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32@2 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@2 900 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+PASS 7200 GTK decodes at requested physical dimensions
+Rejected missing file, dangling link, circular link and unlisted directory

@@ -1,0 +1,23 @@
+Verified signed files for 1.0.0-rc.4
+PASS platinum_1.0.0-rc.4-1_all.deb 1605 matching files and one Settings entry
+PASS platinum-1.0.0-rc.4-1.noarch.rpm 1605 matching files and one Settings entry
+PASS platinum-1.0.0rc4-1-any.pkg.tar.zst 1605 matching files and one Settings entry
+PASS debian APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS debian package install, user profile and removal
+PASS ubuntu APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS ubuntu package install, user profile and removal
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS fedora package install, user profile and removal
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS isolated Arch package install, user profile and removal
+Verified 1.0.0-rc.4 package revision 1

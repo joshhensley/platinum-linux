@@ -1,0 +1,4 @@
+Verified signed files for 1.0.0-rc.6
+PASS platinum_1.0.0-rc.6-1_all.deb 7493 matching files and one Settings entry
+PASS platinum-1.0.0-rc.6-1.noarch.rpm 7493 matching files and one Settings entry
+PASS platinum-1.0.0rc6-1-any.pkg.tar.zst 7493 matching files and one Settings entry

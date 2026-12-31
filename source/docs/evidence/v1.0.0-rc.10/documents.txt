@@ -1,0 +1,2 @@
+PASS 9 distinguishable paper variants at four logical sizes
+PASS 63 document icon names, common silhouette, crisp alpha and contained badges

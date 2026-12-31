@@ -1,0 +1,30 @@
+1
+thunar 4.20.10 (Xfce 4.20)
+PASS rollback after a partial update
+PASS actual Thunar with folder title, local menu and Ctrl+L address entry
+PASS original preferences restored and manual view change preserved
+PASS interrupted profile restored on retry
+2
+thunar 4.20.10 (Xfce 4.20)
+PASS rollback after a partial update
+PASS actual Thunar with folder title, local menu and Ctrl+L address entry
+PASS original preferences restored and manual view change preserved
+PASS interrupted profile restored on retry
+ubuntu
+thunar 4.18.8 (Xfce 4.18)
+PASS rollback after a partial update
+PASS actual Thunar with folder title, local menu and Ctrl+L address entry
+PASS original preferences restored and manual view change preserved
+PASS interrupted profile restored on retry
+debian
+thunar 4.20.2 (Xfce 4.20)
+PASS rollback after a partial update
+PASS actual Thunar with folder title, local menu and Ctrl+L address entry
+PASS original preferences restored and manual view change preserved
+PASS interrupted profile restored on retry
+fedora
+thunar 4.20.9 (Xfce 4.20)
+PASS rollback after a partial update
+PASS actual Thunar with folder title, local menu and Ctrl+L address entry
+PASS original preferences restored and manual view change preserved
+PASS interrupted profile restored on retry

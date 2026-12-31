@@ -1,0 +1,8 @@
+#!/bin/sh
+# Launch from the unpacked directory, including paths containing spaces.
+set -eu
+cd -- "$(dirname -- "$0")"
+if [ "$#" -eq 0 ] && [ -z "${DISPLAY:-}" ] && [ -z "${WAYLAND_DISPLAY:-}" ]; then
+    set -- --check
+fi
+exec python3 ./setup.py "$@"

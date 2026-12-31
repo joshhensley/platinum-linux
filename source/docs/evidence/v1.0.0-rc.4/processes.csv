@@ -1,0 +1,17 @@
+process,clean_count,installed_count,clean_kib,installed_kib,delta_kib
+xfdesktop,1,1,21631,21960,329
+xfwm4,1,1,17371,15146,-2225
+xfce4-session,1,1,14259,12306,-1953
+xfce4-panel,1,1,15017,12102,-2915
+xfsettingsd,1,1,8512,8294,-218
+wrapper-2.0,2,1,17597,6499,-11098
+Thunar,1,1,8422,6306,-2116
+gvfsd-trash,1,1,3117,3071,-46
+gvfs-udisks2-vo,1,1,2641,2740,99
+gvfsd,1,1,2653,2593,-60
+xfconfd,1,1,946,952,6
+gvfsd-metadata,1,1,874,854,-20
+dbus-daemon,1,1,797,794,-3
+gvfs-mtp-volume,1,1,762,790,28
+dconf-service,1,1,662,670,8
+dbus-run-sessio,1,1,210,200,-10

@@ -1,0 +1,9 @@
+PRETTY_NAME="Fedora Linux 44 (Container Image)"
+Python 3.14.11
+xfce4-panel 4.20.7 (Xfce 4.20)
+PASS GUI preview, dependency selection, cancellation, install, activate, restore and removal
+PASS graphical status, upgrade cancellation, upgrade and removal
+PASS graphical install detected primary output for offline activation
+PASS Mac OS Background on primary display and no pending startup entry
+PASS live Xfce processes, 20 px panel, GTK and icon themes, active restore guard
+PASS Xfce sign-in, restore and uninstall

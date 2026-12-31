@@ -1,0 +1,80 @@
+PASS 14674 generated files match the checkout in two clean builds
+PASS OK: staged files match the manifest
+PASS FAIL: unlisted file: unknown.css
+PASS OK: staged files match the manifest
+PASS FAIL: hash mismatch: unknown.css
+PASS FAIL: missing file: unknown.css
+PASS FAIL: symlink: stage/unknown.css
+PASS FAIL: unapproved file or unknown category: unknown.css
+PASS 60 credit records and source coverage in project Markdown
+PASS all RGB probes and bounded text metrics at 1× and 2×
+PASS 84 Xcursor names, original masks, hotspots and native contours at 2×–4×
+PASS native 2× Xfwm button gradients and resize notches, preserved frame dimensions and edges
+PASS six distinct tiles and six high-contrast highlights
+PASS Charcoal 12 Classic changed and Smooth restored
+PASS Charcoal 24 Classic unchanged and Smooth restored
+PASS Geneva 10px 10 Classic unchanged and Smooth restored
+PASS Geneva 10px 20 Classic unchanged and Smooth restored
+PASS Charcoal 12px Charcoal.ttf tone levels 2
+PASS Charcoal 24px Charcoal.ttf tone levels 250
+PASS Chicago 12px Chicago v0.5.5.ttf tone levels 111
+PASS Chicago 24px Chicago v0.5.5.ttf tone levels 155
+PASS Geneva 10px 10px geneva-10px.ttf tone levels 4
+PASS Geneva 10px 20px geneva-10px.ttf tone levels 7
+PASS Barlow Medium 12px Barlow-Medium.ttf tone levels 234
+PASS Barlow Medium 24px Barlow-Medium.ttf tone levels 249
+PASS Barlow Medium 16px Barlow-Medium.ttf tone levels 245
+PASS Barlow Medium 32px Barlow-Medium.ttf tone levels 256
+PASS Fira Sans Bold 13px FiraSans-Bold.ttf tone levels 241
+PASS Fira Sans Bold 26px FiraSans-Bold.ttf tone levels 252
+PASS Fira Sans Bold 16px FiraSans-Bold.ttf tone levels 246
+PASS Fira Sans Bold 32px FiraSans-Bold.ttf tone levels 256
+PASS Monaco 12px MONACO.TTF tone levels 236
+PASS Monaco 24px MONACO.TTF tone levels 255
+PASS 14671 static files, two prefixes, modes, no activation and unsafe roots rejected
+PASS immutable tag, missing evidence and optimized interpreter rejected
+PASS Thunar clock resize and focus checks required on every target
+PASS first stable tag rejects open gates, stale evidence and omitted upgrades
+PASS missing and substituted historical fixtures refused
+PASS active guard, read-only status and preview, edits, conflict, final-write rollback and idempotence
+PASS wallpaper opt-out, autostart conflict, three explicit choices and saved profiles
+PASS component selection retained for four partial installations
+PASS Geneva 10px,Geneva,Barlow 7.5 -> Geneva 10px 7.5
+PASS Charcoal,Fira Sans 9 -> Charcoal 9
+PASS released 0.8 font upgrade, activation, restore and removal
+PASS missing desktop and GTK, bundled fonts, Wayland notice, no writes
+PASS XDG fallback, interrupted install, recovery conflict, repair and edit preservation
+PASS portable Classic default, Smooth opt-out, restore, custom rule and edited rule protection
+PASS portable opt-in startup cleanup and preservation of custom entries
+PASS repeated --monitor, deduplication, two output paths and restoration
+PASS first-login refresh never disables the desktop picture
+PASS retry on timeout and stale readback, bounded failure, edited entry preserved
+PASS preview, invalid dependency and partial copy rollback
+PASS idempotent copy and activation failure after multiple config writes
+PASS named pattern and accent, invalid values and absent monitor
+PASS 2x, named monitor, partial restore and partial uninstall rollback
+PASS active guards, restore and uninstall, byte and mode comparison
+PASS icons-only installation and rollback
+PASS isolated Qt install and removal without desktop activation
+PASS optional GTK 4 isolation, cursor-only activation at both scales and restoration
+PASS existing assets and symlinks refused
+PASS changed settings archived, modified icon preserved, unrelated data intact
+PASS 10824 high-density icons from 271 drawings, physical detail at 2×–4×
+PASS matching forward and back bounds at all sizes and densities
+PASS 28 native 48px masters, 157 names, partial alpha confined to shadow bounds
+PASS original file action palette, distinct silhouettes and Undo/Redo reflection
+PASS empty file resolves to the Platinum document at all four densities
+PASS 9 distinguishable paper variants at four logical sizes
+PASS 63 document icon names, common silhouette, crisp alpha and contained badges
+PASS folded edges and monochrome badge silhouettes at 8 HiDPI sizes
+PASS original 123 Apple pixels and black silhouette on the 16px grid
+PASS all 18 vectors resolve new detail at 32, 48, 64, 96 and 128 pixels
+PASS original Platinum computer at 1× through 4×
+PASS all 19 live Xfce panel symbols at 1×
+PASS all 19 live Xfce panel symbols at 2×
+PASS offline top, combined, XML and URI paths, overwrite and duplicate refusal
+PASS silent default, tamper and conflict rejection, artwork only and opt-out
+PASS welcome 320 ms peak -13.31 dBFS RMS -28.69 dBFS
+PASS leave 210 ms peak -13.45 dBFS RMS -28.85 dBFS
+PASS separate sound opt-in, event dispatch and rollback
+PASS startup INI edits, ambiguity refusal, conflict protection and exact rollback

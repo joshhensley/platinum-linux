@@ -1,0 +1,7 @@
+PASS keyboard selection, live apply and large-text geometry (width=541, height=443)
+PASS Platinum Geneva 10px,Geneva,Barlow 7.5 Charcoal,Fira Sans 9 7.5
+PASS Chicago Geneva 10px,Geneva,Barlow 7.5 Chicago,Charcoal 9 7.5
+PASS Smooth Barlow Medium 9 Fira Sans Bold 9.75 9
+PASS Large Text Barlow Medium 12 Fira Sans Bold 12 12
+PASS JSON import/export, duplicate, oversized and invalid file rejection
+PASS defaults, preserved saved profiles and Escape

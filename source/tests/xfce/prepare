@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# Populate a fresh test root from the locked downloads. No pacman install or hooks.
+set -euo pipefail
+lock="$(dirname "$0")/pkgs.lock"
+root="$1/root"
+cache="$1/pkgs"
+mkdir -p "$cache"
+mkdir "$root"
+while read -r hash url; do
+    pkg="${url##*/}"
+    file="$cache/$pkg"
+    if [[ ! -f "$file" ]]; then
+        curl --fail --silent --show-error --location "$url" -o "$file" ||
+            curl --fail --silent --show-error --location \
+                "https://archive.archlinux.org/packages/${pkg:0:1}/${pkg%-*-*-*}/$pkg" -o "$file"
+    fi
+    printf '%s  %s\n' "$hash" "$file" | sha256sum --check --quiet -
+    bsdtar -xf "$file" -C "$root"
+done < "$lock"
+mkdir -p "$root/etc/fonts"
+touch "$root/etc/ld.so.cache"
+echo 'test:x:1001:1001:test:/home/test:/bin/bash' > "$root/etc/passwd"
+echo 'test:x:1001:' > "$root/etc/group"
+echo '127.0.0.1 localhost platinum-test' > "$root/etc/hosts"
+dbus-uuidgen > "$root/etc/machine-id"

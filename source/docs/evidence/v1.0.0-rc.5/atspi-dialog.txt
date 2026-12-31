@@ -1,0 +1,5 @@
+PASS AT-SPI setup.py ['Dependency checks', 'Display', 'Highlight', 'Recover', 'Restore', 'Scale', 'Session pack', 'Setup status', 'Wallpaper']
+PASS AT-SPI appearance.py ['Appearance profile', 'Apply', 'Save As…', 'Typography preset']
+PASS AT-SPI Save As, editable Profile name and Cancel via keyboard
+PASS Save As action returned
+PASS AT-SPI Save As, editable Profile name and Cancel via direct action

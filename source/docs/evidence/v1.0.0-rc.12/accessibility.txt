@@ -1,0 +1,2 @@
+PASS Setup and Recovery keyboard status and active-session restore guard
+PASS Appearance keyboard large text, Apply and Escape

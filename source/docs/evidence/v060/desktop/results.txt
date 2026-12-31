@@ -1,0 +1,2 @@
+PASS rename, drag, open Archive, trash, back
+Restored 23 properties

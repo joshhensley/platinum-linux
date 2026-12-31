@@ -1,0 +1,55 @@
+#!/usr/bin/env bash
+# Exercise the desktop checklist and both startup extras in prepared test environments.
+set -euo pipefail
+
+desktop_only=0
+if [[ ${1:-} == --desktop-only ]]; then
+    desktop_only=1
+    shift
+fi
+if (( (desktop_only && $# != 2) || (!desktop_only && $# != 8) )); then
+    echo "Usage: $0 XFCE_ROOT OUTPUT SSH_KEY LOGIN_PASSWORD LOGIN_PORT LOGIN_QMP BOOT_PORT BOOT_QMP" >&2
+    echo "       $0 --desktop-only XFCE_ROOT OUTPUT" >&2
+    exit 2
+fi
+
+root=$(realpath "$1")
+out=$(realpath -m "$2")
+if (( !desktop_only )); then
+    key=$(realpath "$3")
+    password=$(realpath "$4")
+    login_qmp=$(realpath "$6")
+    boot_qmp=$(realpath "$8")
+    if [[ "$login_qmp" == "$boot_qmp" || "$5" == "$7" ]]; then
+        echo 'Use separate disposable VM overlays for login and boot.' >&2
+        exit 2
+    fi
+fi
+
+cd "$(dirname "$0")/.."
+mkdir -p "$out"
+
+run() {
+    local name=$1
+    shift
+    if "$@" >"$out/$name.txt" 2>&1; then
+        printf 'PASS %s\n' "$name"
+    else
+        printf 'FAIL %s (see %s)\n' "$name" "$out/$name.txt" >&2
+        return 1
+    fi
+}
+
+# Run the guests in sequence so the boot capture gets a responsive monitor.
+result=0
+if (( !desktop_only )); then
+    run startup-login python3 -B tests/startup/vm.py login --port "$5" --key "$key" \
+        --password "$password" --qmp "$login_qmp" --output "$out/login" || result=1
+    run startup-boot python3 -B tests/startup/vm.py boot --port "$7" --key "$key" \
+        --qmp "$boot_qmp" --output "$out/boot" || result=1
+fi
+# The offline installer consults /proc. Keep host Xfce processes outside the fixture.
+run desktop-checks bwrap --unshare-user --unshare-pid --die-with-parent \
+    --bind / / --dev /dev --proc /proc -- make test || result=1
+run desktop-ui make test-ui XFCE_ROOT="$root" OUT="$out/desktop" || result=1
+exit "$result"

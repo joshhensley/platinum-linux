@@ -1,0 +1,83 @@
+fix-test
+PASS platinum_1.0.0-rc.5-2_all.deb 1607 matching files and one Settings entry
+PASS platinum-1.0.0-rc.5-2.noarch.rpm 1607 matching files and one Settings entry
+PASS platinum-1.0.0rc5-2-any.pkg.tar.zst 1607 matching files and one Settings entry
+fix-arch
+PASS Platinum in xfce-applications
+PASS Platinum in xfce-settings-manager
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS launched About This Computer from the classic menu
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS AT-SPI button and keyboard activation Include classic menu and Control Strip
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore My Panels
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Classic Desktop…
+PASS AT-SPI button and keyboard activation Switch Layout
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS keyboard classic layout, panel-only undo and full restore
+PASS isolated Arch package install, user profile and removal
+fix-debian
+PASS debian APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS debian package install, user profile and removal
+fix-ubuntu
+PASS ubuntu APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS ubuntu package install, user profile and removal
+fix-fedora
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS fedora package install, user profile and removal
+fix-upgrade
+PASS debian APT local installation without sandbox warning
+PASS debian native upgrade
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS debian package install, user profile and removal
+signed-shadow-debian
+PASS rc3 separate launcher, cancel, active and edit guards, switch, profile preservation and manual theme restore
+PASS rc5 separate launcher, cancel, active and edit guards, switch, profile preservation and manual theme restore
+signed-shadow-ubuntu
+PASS rc3 separate launcher, cancel, active and edit guards, switch, profile preservation and manual theme restore
+PASS rc5 separate launcher, cancel, active and edit guards, switch, profile preservation and manual theme restore

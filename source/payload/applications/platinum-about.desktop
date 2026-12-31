@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=About This Computer
+Icon=computer
+Categories=System;
+Terminal=false
+Exec=sh -c "exec python3 \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/system.py\\" about"

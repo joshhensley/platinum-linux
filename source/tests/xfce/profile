@@ -1,0 +1,24 @@
+#!/bin/bash
+set -eu
+put() {
+  xfconf-query -c "$1" -p "$2" -n -t "$3" -s "$4"
+}
+put xfce4-session /startup/ssh-agent/enabled bool false
+put xfce4-session /startup/gpg-agent/enabled bool false
+if [[ "$1" != tests/regression/* && "$1" != tests/integration/run.py ]]; then
+put xsettings /Net/ThemeName string Platinum
+put xsettings /Net/IconThemeName string Platinum
+put xsettings /Gtk/FontName string "Geneva 10px,Geneva,Barlow 7.5"
+put xsettings /Gtk/MenuImages bool false
+put xfwm4 /general/theme string Platinum
+put xfwm4 /general/title_font string "Charcoal,Fira Sans 9"
+put xfwm4 /general/button_layout string 'C|MS'
+put xfwm4 /general/borderless_maximize bool false
+put xfwm4 /general/title_alignment string center
+put xfwm4 /general/double_click_action string shade
+fi
+put xfwm4 /general/use_compositing bool false
+xfce4-session >/tmp/session.log 2>&1 &
+sleep 4
+export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=/repo/tests/xfce
+exec python "$1"

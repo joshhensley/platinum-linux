@@ -1,0 +1,17 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+root=$(realpath "$1")
+out=$(realpath "$2")
+exec bwrap --unshare-net --unshare-user --unshare-pid --unshare-ipc --unshare-uts \
+ --uid 1001 --gid 1001 --die-with-parent --hostname platinum-test --new-session \
+ --overlay-src /usr --overlay-src "$root/usr" --ro-overlay /usr \
+ --symlink usr/lib /lib64 --symlink usr/lib /lib --symlink usr/bin /bin \
+ --ro-bind "$root/etc" /etc --dev /dev --proc /proc --tmpfs /tmp \
+ --dir /home/test --dir /run/test --dir /var/cache --dir /var/tmp \
+ --ro-bind /etc/fonts /etc/fonts --ro-bind /etc/ld.so.cache /etc/ld.so.cache \
+ --ro-bind "$PWD" /harness --bind "$out" /out --clearenv \
+ --setenv PATH /usr/bin --setenv LANG C.UTF-8 --setenv USER test --setenv HOME /home/test \
+ --setenv XDG_RUNTIME_DIR /run/test --setenv DISPLAY :79 --setenv XDG_SESSION_TYPE x11 \
+ --setenv XDG_CURRENT_DESKTOP XFCE --setenv GDK_SCALE 1 --setenv NO_AT_BRIDGE 1 \
+ --chdir /home/test /usr/bin/python /harness/collect.py

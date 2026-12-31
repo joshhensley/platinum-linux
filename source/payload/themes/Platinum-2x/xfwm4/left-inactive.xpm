@@ -1,0 +1,8 @@
+/* XPM */
+static char * tile[] = {
+"12 2 2 1",
+"a c #555555",
+"b c #DDDDDD",
+"aabbbbbbbbaa",
+"aabbbbbbbbaa"
+};

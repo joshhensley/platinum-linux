@@ -1,0 +1,5 @@
+PASS original 123 Apple pixels and black silhouette on the 16px grid
+PASS all 18 vectors resolve new detail at 32, 48, 64, 96 and 128 pixels
+PASS original Platinum computer at 1× through 4×
+PASS all 19 live Xfce panel symbols at 1×
+PASS all 19 live Xfce panel symbols at 2×

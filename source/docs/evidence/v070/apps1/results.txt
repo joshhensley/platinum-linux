@@ -1,0 +1,16 @@
+PASS qt5-stock open Qt 5.15.19 style QFusionStyle sheet=0 plugins Windows,Fusion result 1
+PASS qt5 open Qt 5.15.19 style QStyleSheetStyle sheet=1 plugins Windows,Fusion result 1
+PASS qt5 cancel Qt 5.15.19 style QStyleSheetStyle sheet=1 plugins Windows,Fusion result 0
+PASS qt5-kv open Qt 5.15.19 style QStyleSheetStyle sheet=1 plugins kvantum-dark,kvantum,Windows,Fusion result 1
+PASS qt5-missing cancel Qt 5.15.19 style QStyleSheetStyle sheet=1 plugins Windows,Fusion result 0
+PASS qt5-after cancel Qt 5.15.19 style QFusionStyle sheet=0 plugins Windows,Fusion result 0
+PASS qt6-stock open Qt 6.12.1 style QFusionStyle sheet=0 plugins qtengine,Windows,Fusion result 1
+PASS qt6 open Qt 6.12.1 style QStyleSheetStyle sheet=1 plugins qtengine,Windows,Fusion result 1
+PASS qt6 cancel Qt 6.12.1 style QStyleSheetStyle sheet=1 plugins qtengine,Windows,Fusion result 0
+PASS qt6-kv open Qt 6.12.1 style QStyleSheetStyle sheet=1 plugins kvantum-dark,kvantum,qtengine,Windows,Fusion result 1
+PASS qt6-missing cancel Qt 6.12.1 style QStyleSheetStyle sheet=1 plugins qtengine,Windows,Fusion result 0
+PASS qt6-after cancel Qt 6.12.1 style QFusionStyle sheet=0 plugins qtengine,Windows,Fusion result 0
+PASS gtk3 open
+PASS gtk3 cancel
+PASS gtk4 open
+PASS gtk4 cancel

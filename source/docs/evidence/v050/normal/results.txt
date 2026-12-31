@@ -1,0 +1,11 @@
+PASS presets, private save, reload, custom pair, apply, rejected duplicates and invalid names, delete cancel and delete
+PASS Classic Weave rgb(51,51,153)
+PASS Lagoon Graph rgb(0,99,97)
+PASS Fern Tartan rgb(49,93,41)
+PASS Ochre Dunes rgb(133,70,0)
+PASS Berry Confetti rgb(146,41,78)
+PASS Plum Slate rgb(104,52,136)
+PASS rollback after simulated second write failure
+PASS defaults, close without apply and original backup
+PASS installed settings launcher and Escape
+PASS Platinum launcher menu

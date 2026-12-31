@@ -1,0 +1,43 @@
+#!/bin/bash
+set -eu
+chmod 700 /run/test
+mkdir /tmp/.X11-unix /tmp/.ICE-unix Desktop
+mkdir -p .local/share
+case "$1" in
+  tests/cursors/session.sh) cd /repo; exec bash /repo/tests/cursors/session.sh ;;
+  tests/release/smoke.sh) cd /repo; exec bash /repo/tests/release/smoke.sh ;;
+  tests/regression/*|tests/integration/run.py)
+    extra=()
+    if [[ $1 == tests/integration/run.py ]]; then extra=(--components theme icons desktop panel strip gtk4 qt); fi
+    python /repo/install.py install "${extra[@]}"
+    output=(--monitor screen)
+    if [[ $1 == tests/regression/appearance.py ]]; then output=(); fi
+    python /repo/install.py activate "${output[@]}" --scale "$GDK_SCALE"
+    ;;
+  *)
+    cp -r /repo/payload/. .local/share/
+    ln -s .local/share/themes .themes
+    ln -s .local/share/icons .icons
+    ;;
+esac
+case "$1" in
+  tests/panel/*|tests/appmenu/*|tests/strip/*)
+    preset=.local/share/platinum
+    style=.local/share/themes/Platinum/gtk-3.0/gtk.css
+    cat "$preset/top.css" >> "$style"
+    opts=()
+    case "$1" in
+      tests/strip/baseline.py) ;;
+      tests/strip/*|tests/panel/combined.py) opts=(--strip); cat "$preset/strip.css" >> "$style" ;;
+    esac
+    if [[ ${#opts[@]} -gt 0 && -d "$preset/strip-launchers" ]]; then
+      mkdir -p .config/xfce4/panel
+      cp -r "$preset"/strip-launchers/launcher-* .config/xfce4/panel/
+    fi
+    python "$preset/render.py" .config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml "${opts[@]}"
+    ;;
+esac
+Xvfb :79 -screen 0 "${2:-1280x800}x24" -extension GLX -extension Composite -dpi 96 -nolisten tcp &
+sleep 1
+cd /repo
+exec dbus-run-session -- bash tests/xfce/profile "$1"

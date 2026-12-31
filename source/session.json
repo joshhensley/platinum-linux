@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "files": [
+    {
+      "path": "leave.wav",
+      "category": "sound",
+      "origin": "Project original, tools/events.py",
+      "license": "Project-owned, licensing managed externally",
+      "evidence": "docs/evidence/G20.md",
+      "attribution": "Mac Classic theme project",
+      "use": "Optional session events",
+      "decision": "approved",
+      "sha256": "07c529b6fb353283d74f029e07f0684274d882001dd828a70e774eb83a04e3cd"
+    },
+    {
+      "path": "welcome.svg",
+      "category": "image",
+      "origin": "Project original, Platinum monitor mark",
+      "license": "Project-owned, licensing managed externally",
+      "evidence": "docs/evidence/G20.md",
+      "attribution": "Mac Classic theme project",
+      "use": "Optional session events",
+      "decision": "approved",
+      "sha256": "6619d841bd47687981837d926e9b7cbe97e7869fae8cf77b32fe34662742012d"
+    },
+    {
+      "path": "welcome.wav",
+      "category": "sound",
+      "origin": "Project original, tools/events.py",
+      "license": "Project-owned, licensing managed externally",
+      "evidence": "docs/evidence/G20.md",
+      "attribution": "Mac Classic theme project",
+      "use": "Optional session events",
+      "decision": "approved",
+      "sha256": "146cc1ce34982934aad5194bb616c8f192d60be410eef1b87440ff9544bc02d3"
+    }
+  ]
+}

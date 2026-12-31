@@ -1,0 +1,31 @@
+{
+  "archives": {
+    "Platinum": "f04debfbec0cb0e7ef9a5cffce355550c6cc0b96b134013d6822a1635400269d",
+    "Platinum-Session": "5d1dd781e2fe51a0c1b8e86f61fa9435baaca9137584edf3db5518d9ddf5e4bd"
+  },
+  "evidence": {
+    "debian.txt": "0914f1404c67184db0c2714a4bce12644d84b01471f95ca32f4895ed4489e63c",
+    "double.txt": "58b5c02c4c587a0f20d2b3b918ccff4b6eac4329a777ab2eca28a41508f9418d",
+    "fedora.txt": "bb5c6611e767a09552bd5559a2fe84fd5d906777e97a687bc9532eae380c81f8",
+    "idle/run1/desktop.png": "8216c1e9b4e77e20afcfd38b9fc8cc629f92acbcd6386457b024d797a635e4c7",
+    "idle/run1/profile.txt": "bc6a7475ce5f921d656ee9b1622bc61adcc2e1d6e9fe60976eb44141caf0d47a",
+    "idle/run1/raw.jsonl": "785ee63129118e042f002a88869ff7597d10e885e7d3decb89f5ef1d16573d49",
+    "idle/run1/session.log": "5cb780013c147d0d83ee235a99d7ec0f85cf527be0f08b1ab8491bfc60fa68c0",
+    "idle/run2/desktop.png": "9c0790dd91a2ad8b3faeed2532081fe759b9b185b98ae0f0ed26c83d3c82943d",
+    "idle/run2/profile.txt": "bc6a7475ce5f921d656ee9b1622bc61adcc2e1d6e9fe60976eb44141caf0d47a",
+    "idle/run2/raw.jsonl": "8d74516a382b1d98a2461c82d3ebe2f61b30ac95d12f9a002afa746c740bf482",
+    "idle/run2/session.log": "7f519dd272b31f2621f9825bb2bd9644e284c75c2c05bea974df1134afcdab73",
+    "idle/run3/desktop.png": "41dd022101c329d152879182efea790e30b01551bb820144de1cc381e971eb9d",
+    "idle/run3/profile.txt": "bc6a7475ce5f921d656ee9b1622bc61adcc2e1d6e9fe60976eb44141caf0d47a",
+    "idle/run3/raw.jsonl": "ca29a887a6a7ed4507e0de64685e2806b749ba1d436cd0949f259b3c8a03f61b",
+    "idle/run3/session.log": "c51182ad50a077e8a6b269325eaa1b248e76ad2622f58315922a8dd5536f79ed",
+    "narrow.txt": "1edd75ab2a8a8688956d4ea5ea3d8ee7982ae79d1c3eea86046a4958b59023e7",
+    "refinement.txt": "cebea769354f9b6bda9decd529826b2be3aa0850f26e048512ee13f4ef75c7bb",
+    "smoke.txt": "fe0ee887b0cf5a52ef36ed8f220dbf8522cfc9d38fba06c28d1b025b5799f704",
+    "standard.txt": "e4d01bc8f0a6549ea3acfba2279d3a427548d377ebe745560c1f60e1f95f0313",
+    "typography.txt": "5215cb487061809e267e137b4a693686cffd5fb1994a136d288d7f828920d10e",
+    "ubuntu.txt": "6a3239d61ceee57f1415de2e6ee3dc522cc5df1b2021525bda27971dea34f02f",
+    "upgrade.txt": "564f8eeee9b0970abd4323504118f10bbf6c325dd3bc15ea1f34e02f28b71802"
+  },
+  "version": "1.0.0-rc.7"
+}

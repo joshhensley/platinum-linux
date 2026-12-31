@@ -1,0 +1,64 @@
+Verified signed files for 1.0.0-rc.5
+PASS platinum_1.0.0-rc.5-1_all.deb 1606 matching files and one Settings entry
+PASS platinum-1.0.0-rc.5-1.noarch.rpm 1606 matching files and one Settings entry
+PASS platinum-1.0.0rc5-1-any.pkg.tar.zst 1606 matching files and one Settings entry
+PASS debian reproduced missing RC3 launcher
+PASS debian APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS debian package install, user profile and removal
+PASS ubuntu reproduced missing RC3 launcher
+PASS ubuntu APT local installation without sandbox warning
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS ubuntu package install, user profile and removal
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS fedora package install, user profile and removal
+PASS Platinum in xfce-applications
+PASS Platinum in xfce-settings-manager
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS launched About This Computer from the classic menu
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS AT-SPI button and keyboard activation Include classic menu and Control Strip
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore My Panels
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Classic Desktop…
+PASS AT-SPI button and keyboard activation Switch Layout
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS keyboard classic layout, panel-only undo and full restore
+PASS isolated Arch package install, user profile and removal
+Verified 1.0.0-rc.5 package revision 1

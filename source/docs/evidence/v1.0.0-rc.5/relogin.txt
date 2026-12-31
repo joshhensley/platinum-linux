@@ -1,0 +1,15 @@
+debian
+PASS first login replaced a customized launcher panel
+PASS second login loaded classic panels, wallpaper and folding Control Strip
+PASS third login restored theme, icons, fonts, 39 px panel and personal launcher
+PASS debian package removal after three logins
+ubuntu
+PASS first login replaced a customized launcher panel
+PASS second login loaded classic panels, wallpaper and folding Control Strip
+PASS third login restored theme, icons, fonts, 39 px panel and personal launcher
+PASS ubuntu package removal after three logins
+fedora
+PASS first login replaced a customized launcher panel
+PASS second login loaded classic panels, wallpaper and folding Control Strip
+PASS third login restored theme, icons, fonts, 39 px panel and personal launcher
+PASS fedora package removal after three logins

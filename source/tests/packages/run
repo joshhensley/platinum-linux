@@ -1,0 +1,15 @@
+#!/bin/bash
+set -euo pipefail
+packages=$(realpath "$1")
+checks=$(dirname "$(realpath "$0")")
+mounts=()
+if [[ -n ${RC3_PACKAGES:-} ]]; then mounts+=(-v "$(realpath "$RC3_PACKAGES"):/rc3:ro"); fi
+if [[ -n ${2:-} ]]; then mounts+=(-v "$(realpath "$2"):/upgrade:ro"); fi
+for distro in debian ubuntu fedora; do
+    podman run "${mounts[@]}" --rm --network=none --pull=never --tmpfs /home \
+        --env PLATINUM_VERIFY_THUNAR="${PLATINUM_VERIFY_THUNAR:-0}" \
+        -v "$packages:/packages:ro" -v "$checks:/checks:ro" \
+        -v "$checks/../appmenu:/checks-menus:ro" \
+        -v "$checks/../xfce/input_x11.py:/checks-input/input_x11.py:ro" \
+        "localhost/platinum-test:$distro" bash /checks/container "$distro"
+done

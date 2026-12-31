@@ -1,0 +1,9 @@
+[Xfce Panel]
+Type=X-XFCE-PanelPlugin
+Encoding=UTF-8
+Name=Platinum Window Switcher
+Comment=Show the active application and switch between windows
+Icon=preferences-system-windows
+X-XFCE-Module=platinum-switcher
+X-XFCE-Internal=TRUE
+X-XFCE-API=2.0

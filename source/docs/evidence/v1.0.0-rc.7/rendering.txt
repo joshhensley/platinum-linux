@@ -1,0 +1,6 @@
+PASS Charcoal 12 Classic changed and Smooth restored
+PASS Charcoal 24 Classic unchanged and Smooth restored
+Geneva full hinting comparison 10 unchanged
+PASS Geneva 10px 10 Classic unchanged and Smooth restored
+Geneva full hinting comparison 20 unchanged
+PASS Geneva 10px 20 Classic unchanged and Smooth restored

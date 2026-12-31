@@ -1,0 +1,2 @@
+PASS 1× top panel 20 physical rows and 12px computer symbol
+PASS 2× top panel 40 physical rows and 24px computer symbol

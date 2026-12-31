@@ -1,0 +1,16 @@
+PASS Charcoal 12px Charcoal.ttf tone levels 2
+PASS Charcoal 24px Charcoal.ttf tone levels 250
+PASS Chicago 12px Chicago v0.5.5.ttf tone levels 111
+PASS Chicago 24px Chicago v0.5.5.ttf tone levels 155
+PASS Geneva 10px 10px geneva-10px.ttf tone levels 4
+PASS Geneva 10px 20px geneva-10px.ttf tone levels 7
+PASS Barlow Medium 12px Barlow-Medium.ttf tone levels 234
+PASS Barlow Medium 24px Barlow-Medium.ttf tone levels 249
+PASS Barlow Medium 16px Barlow-Medium.ttf tone levels 245
+PASS Barlow Medium 32px Barlow-Medium.ttf tone levels 256
+PASS Fira Sans Bold 13px FiraSans-Bold.ttf tone levels 241
+PASS Fira Sans Bold 26px FiraSans-Bold.ttf tone levels 252
+PASS Fira Sans Bold 16px FiraSans-Bold.ttf tone levels 246
+PASS Fira Sans Bold 32px FiraSans-Bold.ttf tone levels 256
+PASS Monaco 12px MONACO.TTF tone levels 236
+PASS Monaco 24px MONACO.TTF tone levels 255

@@ -1,0 +1,13 @@
+Components: cursors
+/home/test/.local/share · 85 managed files, 85 to copy
+Installed. No desktop settings changed.
+Activated. Original configuration saved in /home/test/.local/state/platinum-theme/profile.json
+GTK settings in live session: Platinum-Cursors 24
+PASS watch native creation and XFixes check of 8 client-stepped frames + wrap
+PASS left_ptr_watch native creation and XFixes check of 8 client-stepped frames + wrap
+PASS 84 names at 24px, hotspots, ARGB and timing, all primary shapes on server
+PASS simulated missing zoom-in resolves via inherited/system fallback
+Conflict: changed settings copied before restore to /home/test/.local/state/platinum-theme/edits-a6b9a9f73dd34e6ebaf845992ebece75 xfconf/xfce-perchannel-xml/xsettings.xml
+Restored original configuration.
+Uninstalled managed files.
+PASS original Adwaita 32 configuration restored byte-for-byte and cursor files removed

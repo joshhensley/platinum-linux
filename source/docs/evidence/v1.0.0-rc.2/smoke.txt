@@ -1,0 +1,113 @@
+Platinum-1.0.0-rc.2.tar.gz: OK
+Platinum-Session-1.0.0-rc.2.tar.gz: OK
+OK: staged files match the manifest
+OK        Python 3.11+ — 3.14.10
+OK        Xfce — xfce4-session, xfconf-query, xfsettingsd
+OK        Window manager — xfwm4
+OK        Desktop — xfdesktop, thunar
+OK        Panel — xfce4-panel, xfce4-appfinder, xfce4-settings-manager
+OK        GTK 3 and PyGObject — 3.24.52
+OK        SVG loading — Available
+OK        Application Switcher — Wnck 3.0
+OK        Appearance — PyCairo
+OK        Geneva 10px — Bundled font
+OK        Charcoal — Bundled font
+OK        Chicago — Bundled font
+OK        Monaco — Bundled font
+OK        Barlow — Bundled font
+OK        Fira Sans — Bundled font
+OK        Session — x11 • target Xfce on X11
+OK        Profile changes — No active Xfce session detected
+OK        Writable location — /home/test/.local/share
+OK        Writable location — /home/test/.config/xfce4
+OK        Writable location — /home/test/.local/state/platinum-theme
+Platinum-0.7.0.tar.gz: OK
+Components: desktop, icons, panel, strip, theme
+/home/test/.local/share · 1113 managed files, 1113 to copy
+Installed. No desktop settings changed.
+Activated. Original configuration saved in /home/test/.local/state/platinum-theme/profile.json
+Restored original configuration.
+Installed: 0.7.0 · Available: 1.0.0-rc.2
+Components: desktop, icons, panel, strip, theme
+Verified 1113 managed files. Profile inactive.
+19 files to add, replace or remove. Saved appearance profiles are retained.
+/home/test/.local/share/backgrounds/Platinum/Cheetah Puma.jpg
+/home/test/.local/share/backgrounds/Platinum/Mac OS Background.jpg
+/home/test/.local/share/backgrounds/Platinum/Quantum Foam.jpg
+/home/test/.local/share/fonts/Platinum/Barlow/Barlow-Medium.ttf
+/home/test/.local/share/fonts/Platinum/Barlow/OFL.txt
+/home/test/.local/share/fonts/Platinum/Charcoal/Charcoal.ttf
+/home/test/.local/share/fonts/Platinum/Chicago/Chicago v0.5.5.ttf
+/home/test/.local/share/fonts/Platinum/FiraSans/FiraSans-Bold.ttf
+/home/test/.local/share/fonts/Platinum/FiraSans/OFL.txt
+/home/test/.local/share/fonts/Platinum/Geneva10px/geneva-10px.ttf
+/home/test/.local/share/fonts/Platinum/Geneva10px/license.txt
+/home/test/.local/share/fonts/Platinum/Geneva10px/readme.txt
+/home/test/.local/share/fonts/Platinum/Monaco/MONACO.TTF
+/home/test/.local/share/platinum/appearance.py
+/home/test/.local/share/platinum/system.py
+/home/test/.local/share/platinum/top.xml
+/home/test/.local/share/platinum/version
+/home/test/.local/share/platinum/wallpaper.py
+/home/test/.local/share/themes/Platinum/gtk-3.0/chrome.css
+Installed: 0.7.0 · Available: 1.0.0-rc.2
+Components: desktop, icons, panel, strip, theme
+Verified 1113 managed files. Profile inactive.
+19 files to add, replace or remove. Saved appearance profiles are retained.
+Upgraded to 1.0.0-rc.2. Activate the desktop separately.
+Installed: 1.0.0-rc.2 · Available: 1.0.0-rc.2
+Components: desktop, icons, panel, strip, theme
+Verified 1127 managed files. Profile inactive.
+Uninstalled managed files.
+PASS previous 0.7.0 installation, restore, upgrade and removal
+Components: desktop, icons, panel, strip, theme
+/home/test/.local/share · 1127 managed files, 1127 to copy
+Activation is separate. Settings: /home/test/.config/xfce4, backups: /home/test/.local/state/platinum-theme
+Components: cursors, desktop, gtk4, icons, panel, qt, strip, theme
+/home/test/.local/share · 1215 managed files, 1215 to copy
+Installed. No desktop settings changed.
+Activated. Original configuration saved in /home/test/.local/state/platinum-theme/profile.json
+_XSERVTransmkdir: Owner of /tmp/.X11-unix should be set to root
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='org.xfce.Xfconf' requested by ':1.0' (uid=1001 pid=41 comm="xfce4-session")
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'org.xfce.Xfconf'
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='org.gtk.vfs.Daemon' requested by ':1.3' (uid=1001 pid=62 comm="xfwm4")
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'org.gtk.vfs.Daemon'
+fuse: device /dev/fuse not found. Kernel module not loaded?
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='ca.desrt.dconf' requested by ':1.5' (uid=1001 pid=80 comm="xfsettingsd")
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'ca.desrt.dconf'
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='org.gtk.vfs.Metadata' requested by ':1.8' (uid=1001 pid=95 comm="xfce4-panel")
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'org.gtk.vfs.Metadata'
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='org.gtk.vfs.UDisks2VolumeMonitor' requested by ':1.10' (uid=1001 pid=109 comm="xfdesktop")
+
+(process:151): GVFS-UDisks2-WARNING **: 03:53:39.785: Failed to connect to UDisks: Could not connect: No such file or directory
+
+(process:151): GVFS-RemoteVolumeMonitorDaemon-WARNING **: 03:53:39.786: monitor says it's not supported
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'org.gtk.vfs.UDisks2VolumeMonitor'
+
+(process:151): GVFS-RemoteVolumeMonitorDaemon-WARNING **: 03:53:39.787: monitor says it's not supported
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Activating service name='org.gtk.vfs.MTPVolumeMonitor' requested by ':1.10' (uid=1001 pid=109 comm="xfdesktop")
+dbus-daemon[39]: [session uid=1001 pid=39 pidfd=5] Successfully activated service 'org.gtk.vfs.MTPVolumeMonitor'
+PASS post-login artwork appeared and closed
+PASS active desktop blocked restoration without losing its backup
+xsettings /Net/ThemeName 'Platinum-Lagoon'
+xsettings /Net/IconThemeName 'Platinum'
+xfwm4 /general/theme 'Platinum'
+xsettings /Gtk/CursorThemeName 'Platinum-Cursors'
+xsettings /Gtk/CursorThemeSize '24'
+xfce4-desktop /backdrop/screen0/monitorscreen/workspace0/last-image '/home/test/.local/share/backgrounds/Platinum/Graph.png'
+xfce4-panel /panels/panel-1/plugin-ids 'Value is an array with 5 items:\n\n1\n2\n3\n4\n5'
+xfce4-panel /panels/panel-2/plugin-ids 'Value is an array with 7 items:\n\n25\n20\n21\n22\n23\n24\n26'
+
+(process:151): GVFS-RemoteVolumeMonitorDaemon-WARNING **: 03:53:49.266: monitor says it's not supported
+/repo/tests/release/live.py:66: DeprecationWarning: Gdk.Screen.get_active_window is deprecated
+  active = screen.get_active_window()
+PASS live Xfce and GTK settings, installed folder icon, panels and Thunar launcher
+A connection to the bus can't be made
+
+(xfconfd:48): xfconfd-WARNING **: 03:53:51.530: Name org.xfce.Xfconf lost on the message dbus, exiting.
+A connection to the bus can't be made
+Conflict: changed settings copied before restore to /home/test/.local/state/platinum-theme/edits-a48e8c093323474d93d49d5f454d023a xfconf/xfce-perchannel-xml/thunar.xml, xfconf/xfce-perchannel-xml/xfce4-desktop.xml, xfconf/xfce-perchannel-xml/xfce4-panel.xml, xfconf/xfce-perchannel-xml/xfwm4.xml, xfconf/xfce-perchannel-xml/xsettings.xml
+Restored original configuration.
+Uninstalled managed files.
+PASS byte-identical settings restoration and removal of 1215 managed files
+PASS extracted release preview, install, activation, Xfce login, launcher, Thunar, restore and uninstall

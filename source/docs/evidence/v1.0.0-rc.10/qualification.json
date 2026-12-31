@@ -1,0 +1,38 @@
+{
+  "archives": {
+    "Platinum": "5f5b7996d20e878b20c22bb771a0c34103c07aa0d75f7e6c8008ad2e97d72967",
+    "Platinum-Session": "ed122666a4f3565cd4df9a59b58d90dea746da7bd0be162b5b5c8fe3ea698045"
+  },
+  "evidence": {
+    "debian.txt": "0914f1404c67184db0c2714a4bce12644d84b01471f95ca32f4895ed4489e63c",
+    "documents.txt": "eaf9522ca36d240b3b79f797c60a139d5842687b8d28805356427175dd966dec",
+    "double.txt": "58b5c02c4c587a0f20d2b3b918ccff4b6eac4329a777ab2eca28a41508f9418d",
+    "fedora.txt": "bb5c6611e767a09552bd5559a2fe84fd5d906777e97a687bc9532eae380c81f8",
+    "icons.txt": "bc378692281a1f00654c9c19a7a890555b89230faf4bdb8160b508e03e7c8be3",
+    "idle/run1/desktop.png": "c3c6d984dca26160a8fda264aa2d447a699071b4ca5e23831818944bf0601654",
+    "idle/run1/profile.txt": "951f8967f074e7ef8bc8edfbb14a0c3a04520388535220c3625d0291d305052f",
+    "idle/run1/raw.jsonl": "b63a4869c75fa097b489a606973128651138964ebbfb29c72b94aff86d650987",
+    "idle/run1/session.log": "87feffdef42d944240d78f106870258a1fe2f92070f3abc3fba6f8b250947957",
+    "idle/run2/desktop.png": "f71deec3468fa201452685c34355d98ae9b3eb456699d4169773fce99b16f983",
+    "idle/run2/profile.txt": "951f8967f074e7ef8bc8edfbb14a0c3a04520388535220c3625d0291d305052f",
+    "idle/run2/raw.jsonl": "06ae8bfd7376aac225d2685bc0b142556b0f4a55a1ae49e4a1bcfd34a69e2c28",
+    "idle/run2/session.log": "fb38a41d7e7cef4c4fbc86e04ee3fa60daae60f524015676e0dd68136e824c9e",
+    "idle/run3/desktop.png": "d3cbfd90d9d5ecc47b993e032b94e6a73ff86c5fe6184d38c0f9e05c07247f4f",
+    "idle/run3/profile.txt": "951f8967f074e7ef8bc8edfbb14a0c3a04520388535220c3625d0291d305052f",
+    "idle/run3/raw.jsonl": "30ebadd4ea9a80e12b98a9f186719c6e4a1263215cade8f947430a3cf91c4af2",
+    "idle/run3/session.log": "4ddf332bf59dc23c40ee63ec298c3c32fca6c63a45d815a0c2930a665d6c2d4d",
+    "narrow.txt": "1edd75ab2a8a8688956d4ea5ea3d8ee7982ae79d1c3eea86046a4958b59023e7",
+    "panel/2x.txt": "d2186fc7a3ebf5b580028dd9d10003330ebc93daf61597bb19c6a993b3868a02",
+    "refinement.txt": "1d0d5d5060e9164da9a031aa940db0572a48bdadaaa8b3adf06501ef6a477424",
+    "smoke.txt": "58913e7addf41f36c24e6540b6d6c604c965712587225ea6a6a920e74523d947",
+    "standard.txt": "e4d01bc8f0a6549ea3acfba2279d3a427548d377ebe745560c1f60e1f95f0313",
+    "thunar-arch.txt": "ea37494171255379880db3293406847b0c4b3ec1000f1eb80978b58b77b56fb4",
+    "thunar-debian.txt": "d88f616b1b3b9d83a7d16576561238586b5dbf988a8b466b675f195b9fa266aa",
+    "thunar-fedora.txt": "e1aabf266b39fcfbf5abc773685f468b68395091899bd2096cfc392c5040486e",
+    "thunar-ubuntu.txt": "7606801bdd621ea4abc0888ca0a950f9944af3728de0c7aea42d7bc50d53986e",
+    "typography.txt": "5215cb487061809e267e137b4a693686cffd5fb1994a136d288d7f828920d10e",
+    "ubuntu.txt": "6a3239d61ceee57f1415de2e6ee3dc522cc5df1b2021525bda27971dea34f02f",
+    "upgrade.txt": "5466995e0e88ee06f0a5ed492ddbcf1909f5f5e5f5729a7b46fec958217bceea"
+  },
+  "version": "1.0.0-rc.10"
+}

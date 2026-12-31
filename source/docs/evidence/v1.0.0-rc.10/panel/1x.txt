@@ -1,0 +1,11 @@
+PASS native slot bounds and continuous panel background after restart
+PASS keyboard selection in the native right-side window switcher
+PASS active Platinum menu helper commands before and after native panel restart
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover

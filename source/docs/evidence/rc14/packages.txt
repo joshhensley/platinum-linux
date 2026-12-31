@@ -1,0 +1,32 @@
+PASS active RC13 to RC14 with live customized panel, retained Plum accent, original receipt and complete restore
+PASS debian RC13 to RC14 upgrade and nine wallpaper links
+PASS debian removal
+PASS platinum_1.0.0-rc.14-1_amd64.deb 15130 matching files and one Settings entry
+PASS platinum-1.0.0-rc.14-1.x86_64.rpm 15130 matching files and one Settings entry
+PASS platinum-1.0.0rc14-1-x86_64.pkg.tar.zst 15130 matching files and one Settings entry
+PASS ubuntu RC13 to RC14 upgrade and nine wallpaper links
+PASS ubuntu removal
+PASS fedora RC13 to RC14 upgrade and nine wallpaper links
+PASS fedora removal
+debian
+PASS Platinum via Settings
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS recovery dialog after interruption with no running panel
+PASS keyboard classic layout, panel-only undo and full restore
+ubuntu
+PASS Platinum via Settings
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS recovery dialog after interruption with no running panel
+PASS keyboard classic layout, panel-only undo and full restore
+fedora
+PASS Platinum via Settings
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS recovery dialog after interruption with no running panel
+PASS keyboard classic layout, panel-only undo and full restore
+arch
+PASS Arch native upgrade
+PASS Platinum via Settings
+PASS native toolbar, document and Xfce icon lookups at both scales, 25 launcher names
+PASS recovery dialog after interruption with no running panel
+PASS keyboard classic layout, panel-only undo and full restore
+PASS isolated Arch package install, user profile and removal

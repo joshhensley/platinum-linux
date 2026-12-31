@@ -1,0 +1,21 @@
+Isolated Xfce sessions using RC13 native payloads with the fixed menu mirror and rebuilt Thunarx module.
+Every session ran tests/appmenu/thunar-panel.py with a real clock resize and ongoing second updates.
+PASS debian 1× thunar 4.20.2 (Xfce 4.20) · 10 checks
+PASS debian 2× thunar 4.20.2 (Xfce 4.20) · 10 checks
+PASS ubuntu 1× thunar 4.18.8 (Xfce 4.18) · 10 checks
+PASS ubuntu 2× thunar 4.18.8 (Xfce 4.18) · 10 checks
+PASS fedora 1× thunar 4.20.9 (Xfce 4.20) · 10 checks
+PASS fedora 2× thunar 4.20.9 (Xfce 4.20) · 10 checks
+PASS arch 1× thunar 4.20.10 (Xfce 4.20) · 10 checks
+PASS arch 2× thunar 4.20.10 (Xfce 4.20) · 10 checks
+
+PASS Thunar Go remains open across a live panel clock resize
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar focus change dismisses commands from the previous window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover

@@ -1,0 +1,16 @@
+PASS Control Panels
+PASS Control Panels
+PASS Platinum Appearance
+PASS Control Panels
+PASS Keyboard
+PASS Control Panels Escape, mnemonic and Tab activation
+PASS About This Computer
+PASS End Session
+PASS default cancel
+PASS Application Switcher
+PASS Documents
+PASS restored minimized document
+PASS Application Switcher
+PASS Keyboard
+PASS Application Switcher
+PASS End Session

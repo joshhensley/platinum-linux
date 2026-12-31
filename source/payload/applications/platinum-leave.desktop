@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=End Session…
+Icon=system-log-out
+Categories=System;
+Terminal=false
+Exec=sh -c "exec python3 \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/system.py\\" leave"

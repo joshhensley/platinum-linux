@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Network
+Comment=Manage connections
+Icon=network-wired
+Exec=sh -c "exec sh \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/strip-control.sh\\" network"
+Terminal=false

@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+# The sessions share only the read-only package root and checkout.
+set -euo pipefail
+cd "$(dirname "$0")/../.."
+root=${1:?expected prepared Xfce root}
+out=${2:-docs/evidence/g14}
+mkdir -p "$out"
+pids=()
+logs=$(mktemp -d)
+for config in "standard 1280x800 1" "narrow 800x600 1" "double 1920x1200 2"; do
+    read -r case_name size scale <<< "$config"
+    tests/xfce/preview "$root" "$out/$case_name" tests/regression/test.py "$size" "$scale" >"$logs/$case_name" 2>&1 &
+    pids+=("$!")
+done
+status=0
+for pid in "${pids[@]}"; do
+    wait "$pid" || status=1
+done
+for log in "$logs"/*; do
+    echo "${log##*/}"
+    tail -n 15 "$log"
+done
+echo "Full launch logs saved under $logs"
+((status == 0)) || exit "$status"
+python tests/regression/compare.py "$out"

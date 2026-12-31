@@ -1,0 +1,12 @@
+1 File 19 9 advance 20
+1 Developer 56 12 advance 57
+1 Infinite HD 59 9 advance 60
+1 ADB Parser 56 8 advance 56
+1 Open 30 11 advance 30
+1 OK 17 8 advance 17
+2 File 38 18 advance 40
+2 Developer 112 24 advance 114
+2 Infinite HD 116 20 advance 118
+2 ADB Parser 110 16 advance 110
+2 Open 58 24 advance 60
+2 OK 34 18 advance 36

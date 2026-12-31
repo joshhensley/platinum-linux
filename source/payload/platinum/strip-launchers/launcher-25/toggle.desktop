@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Fold or unfold Control Strip
+Comment=Toggle the lower-left strip
+Icon=pan-start-symbolic
+Exec=sh -c "exec python3 \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/strip-toggle.py\\""
+Terminal=false

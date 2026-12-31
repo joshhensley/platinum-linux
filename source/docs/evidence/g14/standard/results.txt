@@ -1,0 +1,13 @@
+Logical geometry 1280 800 scale 1
+Six critical GTK icons resolved and decoded
+Panel plugins 1–5, 20–24 and top bar verified
+Infinite HD (120, 66, 600, 288) title physical pixels 22
+Developer (426, 231, 600, 288) title physical pixels 22
+Selection dark / light 1104 87
+Selection dark / light 1022 98
+Selection dark / light 1130 61
+PASS shade and restore
+Rename _NET_WM_NAME(UTF8_STRING) = "Rename \"Quarterly overview — Montréal résumés and production drawings, revision 014.txt\"" (390, 337, 500, 126)
+PASS complete long filename, keyboard navigation and alert default
+Panel plugins 1–5, 20–24 and top bar verified
+PASS panel restart, strip reveal and collapse

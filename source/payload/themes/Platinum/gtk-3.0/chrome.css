@@ -1,0 +1,147 @@
+/* Local menu bars remain available when the panel has no application menu. */
+menubar, menu {
+  color: @pt_ink;
+  font-weight: bold;
+  background-color: @pt_surface;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_shadow;
+}
+menubar { border-bottom: 1px solid @pt_ink; }
+menubar > menuitem { min-height: 19px; padding: 0 8px 0 6px; }
+menubar > menuitem:dir(rtl) { padding: 0 6px 0 8px; }
+menu { padding: 1px; border: 1px solid @pt_ink; }
+/* GTK reserves an indicator gutter in addition to the popup padding. */
+menu menuitem { min-height: 16px; padding: 0 6px 0 3px; }
+menu menuitem:dir(rtl) { padding: 0 3px 0 6px; }
+menuitem:disabled, menuitem:disabled label { color: @pt_ridge; }
+menuitem:hover, menuitem:hover > label, menuitem:hover > arrow {
+  color: @pt_paper;
+  background-color: @pt_select;
+}
+menu > menuitem:hover { box-shadow: inset 1px 1px @pt_focus; }
+menu > menuitem:hover:dir(rtl) { box-shadow: inset -1px 1px @pt_focus; }
+@define-color pt_menu_edge #000088;
+menubar > menuitem:hover { box-shadow: inset 0 1px @pt_focus, inset 0 -1px @pt_menu_edge; }
+menuitem accelerator { margin-left: 18px; font-weight: normal; }
+menuitem arrow { min-width: 10px; min-height: 10px; margin-left: 8px; }
+menu separator { min-height: 1px; background-color: @pt_shadow; border-bottom: 1px solid @pt_paper; margin: 2px 0; }
+dialog .dialog-action-area { padding: 6px; }
+dialog .dialog-action-area button { margin: 4px; }
+window.csd decoration {
+  border: 1px solid @pt_ink;
+  border-radius: 0;
+  box-shadow: 1px 1px @pt_ink;
+}
+headerbar {
+  color: @pt_ink;
+  border-bottom: 1px solid @pt_ink;
+  background-color: @pt_frame;
+  background-image: repeating-linear-gradient(to bottom, @pt_paper, @pt_paper 1px, @pt_ridge 1px, @pt_ridge 2px);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: calc(100% - 8px) 12px;
+  box-shadow: inset 0 1px @pt_paper, inset 0 -1px @pt_shadow;
+  padding: 2px 4px;
+  min-height: 18px;
+}
+headerbar .title, headerbar .subtitle { background-color: @pt_frame; padding: 0 5px; }
+headerbar .title { font-weight: bold; }
+headerbar .subtitle { font-size: 8pt; }
+headerbar button.titlebutton {
+  min-width: 16px;
+  min-height: 16px;
+  padding: 0;
+  border-radius: 0;
+  background-color: @pt_frame;
+  border: 1px solid @pt_outline;
+  box-shadow: inset 1px 1px @pt_paper, inset -1px -1px @pt_shadow;
+}
+headerbar button.titlebutton:active { background-color: @pt_track; }
+headerbar:backdrop, headerbar:backdrop .title, headerbar:backdrop .subtitle, headerbar button.titlebutton:backdrop {
+  background-image: none;
+  background-color: @pt_surface;
+  color: @pt_ridge;
+}
+menuitem arrow {
+  -gtk-icon-source: -gtk-recolor(url("submenu-symbolic.svg"));
+  box-shadow: none;
+}
+menuitem arrow:dir(rtl) { -gtk-icon-transform: rotate(180deg); }
+/* Desktop captions need to stay legible above the pattern even without focus. */
+XfdesktopIconView.view, XfdesktopIconView .view,
+XfdesktopIconView.view:backdrop, XfdesktopIconView .view:backdrop {
+  color: @pt_ink;
+  background-color: @pt_paper;
+  text-shadow: none;
+}
+XfdesktopIconView.view:selected, XfdesktopIconView .view:selected {
+  color: @pt_paper;
+  background-color: @pt_select;
+}
+/* Thunar draws the rounded selection itself using the named background. */
+@define-color theme_unfocused_selected_bg_color @pt_glint;
+@define-color theme_unfocused_selected_fg_color @pt_ink;
+@define-color theme_unfocused_bg_color @pt_surface;
+.standard-view .view.cell:selected {
+  background-image: linear-gradient(@pt_select,@pt_select);
+  color: @pt_paper;
+}
+/* Thunar fades the entire selection at rest. Retain a dark caption field. */
+.standard-view .view.cell:selected:backdrop {
+  background-image: linear-gradient(#000044,#000044);
+  color: @pt_paper;
+}
+
+/* Keep short menu rows, allowing tall glyphs and icons to expand them. */
+menubar, menu, headerbar .title, button.default {
+  font-family: "Charcoal", "Fira Sans", sans-serif;
+  font-weight: normal;
+  font-size: 1.2em;
+}
+/* A popup inherits the enlarged menu bar size. Avoid multiplying it again. */
+menubar menu, menu menu { font-size: 1em; }
+menu menuitem { min-height: 16px; }
+menu menuitem image { min-height: 0; margin: 0; padding: 0; }
+menu separator { background-color: #888; }
+dialog .dialog-action-area button.text-button { min-width: 41px; padding: 0 4px; }
+dialog button.default { min-width: 41px; padding: 0 4px; }
+messagedialog > box {
+  background-image: repeating-linear-gradient(to bottom, #fff, #fff 1px, @pt_ridge 1px, @pt_ridge 2px);
+  background-size: 100% 10px;
+  background-position: center top;
+  background-repeat: no-repeat;
+  padding-top: 12px;
+}
+.thunar toolbar { padding: 0 2px; border-bottom: 1px solid @pt_shadow; }
+.thunar toolbar button { padding: 0 2px; min-height: 18px; }
+.thunar statusbar { background-color: @pt_frame; box-shadow: inset 0 1px @pt_paper; padding: 2px 5px; }
+.thunar .standard-view { border: 1px solid @pt_outline; }
+dialog buttonbox { -GtkButtonBox-child-min-width: 59; }
+menu separator.horizontal { background-image: none; min-height: 1px; }
+/* Only applications that identify an error get the red stop treatment. */
+messagedialog.error > box {
+  background-image: repeating-linear-gradient(to bottom, #fff, #fff 1px, @pt_alert 1px, @pt_alert 2px);
+  background-size: 100% 12px;
+  background-position: center top;
+  padding-top: 14px;
+}
+.thunar .view.cell:selected:not(:focus),
+.thunar .view.cell:selected:backdrop {
+  background-image: linear-gradient(#000044,#000044);
+  background-color: #000044;
+  color: @pt_paper;
+}
+
+/* Keep captions compact and give the keyboard cursor a distinct edge. */
+XfdesktopIconView {
+  -XfdesktopIconView-cell-spacing: 4;
+  -XfdesktopIconView-cell-padding: 4;
+  -XfdesktopIconView-label-radius: 0;
+}
+XfdesktopIconView.view:selected:focus {
+  box-shadow: inset 0 0 0 1px @pt_ink;
+}
+.platinum-panels button:focus, .platinum-switcher row:focus {
+  outline: 2px solid @pt_ink;
+  outline-offset: -3px;
+}
+.platinum-switcher row:selected:focus { outline-color: @pt_paper; }

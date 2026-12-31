@@ -1,0 +1,65 @@
+#!/bin/bash
+# Run only in the disposable Debian or Ubuntu test image.
+set -euo pipefail
+test -f /run/.containerenv
+if [[ $(id -u) == 0 ]]; then
+    dpkg -i /old/*.deb
+    mkdir -p /home/test
+    chown nobody /home/test
+    runuser -u nobody -- env HOME=/home/test XDG_CURRENT_DESKTOP=XFCE XDG_SESSION_TYPE=x11 DISPLAY=:79 NO_AT_BRIDGE=1 dbus-run-session -- bash /checks/active-upgrade &
+    session=$!
+    for i in {1..100}; do
+        test ! -e /home/test/ready || break
+        kill -0 "$session"
+        sleep .2
+    done
+    test -f /home/test/ready
+    dpkg -i /new/*.deb
+    touch /tmp/upgraded
+    wait "$session"
+    dpkg -r platinum
+    exit
+fi
+cd "$HOME"
+Xvfb :79 -screen 0 1024x768x24 -extension GLX -extension Composite -nolisten tcp &
+server=$!
+sleep 1
+xfwm4 --compositor=off &
+wm=$!
+xfsettingsd --no-daemon &
+settings=$!
+trap 'kill "$settings" "$wm" "$server" || true' EXIT
+sleep 1
+xfconf-query -c xsettings -p /Net/ThemeName -n -t string -s Adwaita
+xfconf-query -c xfce4-panel -p /configver -n -t int -s 2
+xfconf-query -c xfce4-panel -p /panels -n -a -t int -s 1
+xfconf-query -c xfce4-panel -p /panels/panel-1/position -n -t string -s 'p=8;x=0;y=0'
+xfconf-query -c xfce4-panel -p /panels/panel-1/size -n -t uint -s 39
+xfce4-panel &
+sleep 1
+platinum apply
+xfconf-query -c xsettings -p /Net/ThemeName -s Platinum-Plum
+cp .local/state/platinum-theme/native.json receipt
+touch ready
+for i in {1..120}; do test ! -e /tmp/upgraded || break; sleep .2; done
+test -e /tmp/upgraded
+test "$(platinum status)" = Active
+python3 -B - <<'PY'
+import sys
+from pathlib import Path
+sys.path.insert(0,'/usr/share/platinum')
+import native
+from native import appearance, panels
+assert native.core.VERSION == '1.0.0-rc.14'
+assert appearance.current(appearance.THEME) == 'Platinum-Plum'
+native.update('classic')
+assert panels.running() and panels.current(native.call)['/panels'].unpack()==[1,2]
+assert native.SAVE.read_bytes() == Path('receipt').read_bytes()
+assert appearance.current(appearance.THEME) == 'Platinum-Plum'
+native.update('restore')
+assert panels.running() and panels.current(native.call)['/panels/panel-1/size'].unpack()==39
+assert appearance.current(appearance.THEME) == 'Adwaita'
+print('PASS active RC13 to RC14 with live customized panel, retained Plum accent, original receipt and complete restore')
+panels.switch(False)
+PY
+kill -0 "$settings"

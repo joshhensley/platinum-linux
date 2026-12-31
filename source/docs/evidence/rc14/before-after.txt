@@ -1,0 +1,56 @@
+RC13 original · Fedora, real clock displaying seconds · measured monotonic ms
+thunar 4.20.9 (Xfce 4.20)
+TRACE 338666436 build Two - Thunar (30, 0, 895, 19)
+TRACE 338666898 show _Go
+TRACE 338667307 schedule xfce4-panel None
+TRACE 338667432 refresh 0
+TRACE 338667433 hide _Go
+TRACE 338667439 build Two - Thunar (30, 0, 895, 19)
+AssertionError: Expected Open Parent. Visible labels: ['', '', 'File', 'Edit', 'View', 'Go', 'Bookmarks', 'Help', 'Window']. Previous click: ('Go', (163, 9))
+RC13 original · Debian, clock resize with Go selected
+thunar 4.20.2 (Xfce 4.20)
+    resize_during_selection()
+    assert any(name in ('Open Parent', 'Open Parent Folder') for name, _ in exposed(bridge.pid))
+AssertionError
+RC13 original · Debian, unchanged headings over 4096 issued command tokens
+    edit, = call('List', headings['Edit'])
+gi.repository.GLib.GError: g-io-error-quark: GDBus.Error:org.gtk.GDBus.UnmappedGError.Quark._g_2dio_2derror_2dquark.Code0: The command or its focused Thunar window is unavailable (0)
+Rebuilt Thunarx provider · same token test
+PASS more than 4096 command tokens without losing headings or retaining stale actions
+PASS provider is opt-in and rejects unrelated callers, wrong windows and expired commands
+Fixed mirror and provider · debian · clock resize, seconds ticking, two windows and panel restart
+thunar 4.20.2 (Xfce 4.20)
+PASS Thunar Go remains open across a live panel clock resize
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar focus change dismisses commands from the previous window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover
+Fixed mirror and provider · ubuntu · clock resize, seconds ticking, two windows and panel restart
+thunar 4.18.8 (Xfce 4.18)
+PASS Thunar Go remains open across a live panel clock resize
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar focus change dismisses commands from the previous window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover
+Fixed mirror and provider · fedora · clock resize, seconds ticking, two windows and panel restart
+thunar 4.20.9 (Xfce 4.20)
+PASS Thunar Go remains open across a live panel clock resize
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar focus change dismisses commands from the previous window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover

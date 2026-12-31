@@ -1,0 +1,94 @@
+RGB matches by position (. equal, X different), mismatch runs start at @offset
+Inactive top         16/16  ................
+  overlap/frame+1 vs overlap (153,44) down
+Active title         22/22  ......................
+  overlap/frame+17 vs overlap (150,209) down
+Close                18/20  ..................XX
+  overlap/close+0 vs overlap (100,213) right
+  @18 #cccccc -> #ffffff
+Zoom and shade       35/37  XX...................................
+  overlap/right+0 vs overlap (676,213) right
+  @0 #cccccc -> #ffffff
+Shaded lower edge     7/ 7  .......
+  shade/shaded+0 vs shaded (150,225) down
+Top panel            18/20  .................X.X
+  overlap/bar+0 vs overlap (330,0) down
+  @17 #dddddd -> #999999
+  @19 #000000 -> #9b9b9b
+Local menu bar       20/20  ....................
+  overlap/bar+0 vs menu (160,231) down
+File and first row   35/38  ..................X.................XX
+  open/highlight+0 vs menu (109,231) down
+  @18 #000088 -> #333399
+  @36 #dddddd -> #333399
+Separator             1/ 2  X.
+  open/separator+3 vs menu (160,295) down
+  @0 #888888 -> #999999
+Alert title           9/22  ..XX.X.X.X.X.X.XXXXXX.
+  setup/alert+3 vs dialog (321,243) down
+  @2 #ffcccc -> #cccccc
+  @5 #ff6666 -> #777777
+  @7 #ff6666 -> #777777
+  @9 #ff6666 -> #777777
+  @11 #ff6666 -> #777777
+  @13 #ff6666 -> #777777
+  @15 #ff6666 -> #777777
+  @16 #ffcccc -> #cccccc
+  @20 #ff9999 -> #999999
+Default ring         22/26  ....XX...............X..X.
+  setup/button+4 vs dialog (441,359) down
+  @4 #dddddd -> #ffffff
+  @5 #ffffff -> #dddddd
+  @21 #777777 -> #aaaaaa
+  @24 #777777 -> #dddddd
+Strip left            1/24  XX.XXXXXXXXXXXXXXXXXXXXX
+  main/strip+3 vs strip (2,576) down
+  @0 #000000 -> #8f8f8f
+  @1 #c0c0c0 -> #ffffff
+  @3 #ffffff -> #dddddd
+  @21 #c0c0c0 -> #dddddd
+  @22 #000000 -> #999999
+Collapsed left        0/24  XXXXXXXXXXXXXXXXXXXXXXXX
+  collapsed/strip+3 vs hidden (2,576) down
+  @0 #000000 -> #9999cc
+  @1 #cccccc -> #9999cc
+  @2 #cccccc -> #9090c3
+  @3 #cccccc -> #9999cc
+  @6 #cccccc -> #a2a2d5
+  @7 #cccccc -> #9999cc
+  @10 #cccccc -> #9090c3
+  @11 #cccccc -> #9999cc
+  @14 #cccccc -> #a2a2d5
+  @15 #cccccc -> #9999cc
+  @18 #cccccc -> #9090c3
+  @19 #cccccc -> #9999cc
+  @21 #cccccc -> #000000
+  @22 #000000 -> #cccccc
+Collapsed tab         0/18  XXXXXXXXXXXXXXXXXX
+  collapsed/tip+0 vs hidden (0,588) right
+  @0 #000000 -> #9090c3
+  @1 #000000 -> #9999cc
+  @2 #cccccc -> #9999cc
+  @3 #ffffff -> #9999cc
+  @4 #ffffff -> #a2a2d5
+  @5 #cccccc -> #9999cc
+  @8 #cccccc -> #9090c3
+  @9 #cccccc -> #9999cc
+  @11 #000000 -> #9999cc
+  @12 #ffffff -> #a2a2d5
+  @13 #ffffff -> #9999cc
+  @14 #000000 -> #9999cc
+  @15 #cccccc -> #9999cc
+  @16 #888888 -> #9090c3
+  @17 #000000 -> #9999cc
+
+Additional Xfce dimensions in px
+First selected row 21
+OK ring width 83
+Hidden edge 3
+
+Guest solid vs Xfce solid and Xfce half coverage (width × height in px)
+Developer       64×11 vs 52×11 and 56×11
+Infinite HD     63×9 vs 54×9 and 59×10
+File            20×9 vs 17×9 and 18×10
+OK              15×9 vs 7×7 and 16×9

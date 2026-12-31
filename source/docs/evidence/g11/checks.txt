@@ -1,0 +1,16 @@
+Hidden (0, 825, 128, 24)
+Visible (0, 776, 128, 24)
+_NET_WM_NAME(UTF8_STRING) = "Control Strip"
+Visible (0, 776, 128, 24)
+_NET_WM_NAME(UTF8_STRING) = "Control Strip"
+Visible (0, 776, 128, 24)
+Hidden (0, 825, 128, 24)
+Visible (0, 776, 128, 24)
+_NET_WM_NAME(UTF8_STRING) = "Display"
+Hidden (0, 825, 128, 24)
+Maximized bottom 800 of 800
+Visible (0, 776, 128, 24)
+Panel restart passed
+Hidden (0, 825, 128, 24)
+Visible (0, 776, 128, 24)
+Session logout and start passed

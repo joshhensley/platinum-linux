@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Platinum
+GenericName=Desktop Theme
+Keywords=Mac;Macintosh;Appearance;Theme;Wallpaper;Icons;Fonts;Customize;Panels;Control Strip;Restore;
+Comment=Apply the Mac OS 9 theme, customize it or restore your Xfce desktop
+Icon=platinum
+Exec=platinum
+OnlyShowIn=XFCE;
+Categories=GTK;Settings;DesktopSettings;X-XFCE-SettingsDialog;X-XFCE-PersonalSettings;
+Terminal=false

@@ -1,0 +1,20 @@
+PASS platinum-setup_1.0.0-rc.3-1_all.deb 1631 matching core files and two launchers
+PASS platinum-setup-1.0.0-rc.3-1.noarch.rpm 1631 matching core files and two launchers
+PASS platinum-setup-1.0.0rc3-1-any.pkg.tar.zst 1631 matching core files and two launchers
+Installed: 1.0.0-rc.3 · Available: 1.0.0-rc.3
+Verified 1127 managed files. Profile inactive.
+PASS Platinum Appearance via Settings
+PASS debian package install, user profile and removal
+Installed: 1.0.0-rc.3 · Available: 1.0.0-rc.3
+Verified 1127 managed files. Profile inactive.
+PASS Platinum Appearance via Settings
+PASS ubuntu package install, user profile and removal
+Installed: 1.0.0-rc.3 · Available: 1.0.0-rc.3
+Verified 1127 managed files. Profile inactive.
+PASS Platinum Appearance via Settings
+PASS fedora package install, user profile and removal
+Installed: 1.0.0-rc.3 · Available: 1.0.0-rc.3
+Verified 1127 managed files. Profile inactive.
+PASS Platinum Appearance via Settings
+PASS isolated Arch package install, user profile and removal
+Verified 1.0.0-rc.3 package revision 1

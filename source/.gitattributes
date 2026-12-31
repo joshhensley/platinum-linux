@@ -1,0 +1,5 @@
+# Preserve exact bytes for artwork and theme tokens.
+/design/platinum.json -text
+/docs/art/platinum.svg -text
+/payload/platinum/mark.svg -text
+/session/welcome.svg -text

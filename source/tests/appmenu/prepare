@@ -1,0 +1,25 @@
+#!/bin/bash
+# Copy the G03 root to a fresh location and layer in matching Debian x86_64 binaries.
+set -euo pipefail
+cd "$(dirname "$0")"
+base=$(realpath "$1")
+work=$(realpath -m "$2")
+mkdir -p "$work"
+root="$work/root"
+mkdir "$root"
+cp -a "$base/." "$root"
+while read -r hash name; do
+    case "$name" in
+        appmenu-registrar*) repo=a/appmenu-registrar ;;
+        xfce*|vala*) repo=v/vala-panel-appmenu ;;
+        *) repo=a/appmenu-gtk-module ;;
+    esac
+    deb="$work/$name"
+    [[ -f "$deb" ]] || curl -fsSL "https://deb.debian.org/debian/pool/main/$repo/$name" -o "$deb"
+    echo "$hash  $deb" | sha256sum -c -
+    bsdtar -xOf "$deb" 'data.tar.*' | bsdtar -xf - -C "$root" ./usr
+done < debian.sha256
+cp -a "$root/usr/lib/x86_64-linux-gnu/." "$root/usr/lib/"
+cp -an /usr/share/glib-2.0/schemas/. "$root/usr/share/glib-2.0/schemas/"
+glib-compile-schemas "$root/usr/share/glib-2.0/schemas" --targetdir="$root/usr/share/glib-2.0/schemas"
+c++ -fPIC -std=c++20 qt.cpp -o "$root/usr/bin/qt-probe" $(pkg-config --cflags --libs Qt6Widgets)

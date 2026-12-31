@@ -1,0 +1,9 @@
+640px · one 20px top bar, one instance per plugin
+Active _NET_WM_NAME(UTF8_STRING) = "repo - Thunar"
+Active _NET_WM_NAME(UTF8_STRING) = "Settings"
+Active _NET_WM_NAME(UTF8_STRING) = "repo - Thunar"
+Active _NET_WM_NAME(UTF8_STRING) = "repo - Thunar"
+Restored minimized Thunar from window menu
+640px · one 20px top bar, one instance per plugin
+Active _NET_WM_NAME(UTF8_STRING) = "Settings"
+PASS settings accessible and tray re-embedded after restart

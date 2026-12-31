@@ -1,0 +1,82 @@
+install --components gtk4 default
+Components: gtk4
+/tmp/gtk4-test/data · 1 managed files, 1 to copy
+Installed. No desktop settings changed.
+gtk parse default
+GTK 4 24 2
+PASS 0 CSS diagnostics
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+gtk gtk-before.png default
+GTK 4 24 2
+Pss:               83840 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+gtk gtk-on.png Platinum4
+GTK 4 24 2
+Pss:               83497 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+gtk gtk-after.png default
+GTK 4 24 2
+Pss:               84568 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+gtk styled PASS restored
+adw adw-before.png default
+GTK 4 24 2
+Adw 1 10 0
+Pss:               87581 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+adw adw-on.png Platinum4
+GTK 4 24 2
+Adw 1 10 0
+Pss:               86467 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+adw adw-after.png default
+GTK 4 24 2
+Adw 1 10 0
+Pss:               87491 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+adw styled PASS restored
+uninstall default
+Uninstalled managed files.
+gtk missing.png Platinum4
+GTK 4 24 2
+Pss:               84289 kB
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+MESA-EGL: warning: DRI3 error: Could not get DRI3 device
+MESA-EGL: warning: Ensure your X server supports DRI3 to get accelerated rendering
+/repo/tests/gtk4/test.py:65: DeprecationWarning: GdkX11.X11Surface.get_xid is deprecated
+  xid = GdkX11.X11Surface.get_xid(win.get_surface())
+PASS missing theme fallback, no global stylesheet

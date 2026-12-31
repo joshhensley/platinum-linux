@@ -1,0 +1,30 @@
+/* Keep standard platform icons, shortcut handling and native control sizing. */
+QDialog, QMainWindow, QMessageBox, QMenuBar, QToolBar, QStatusBar {
+  background-color: #ddd; color: black;
+}
+QLabel, QCheckBox, QRadioButton, QGroupBox { color: black; }
+QPushButton {
+  color: black; background-color: #ddd; font-weight: bold;
+  border: 2px outset #aaa; border-radius: 4px; padding: 2px 10px; min-height: 16px;
+}
+QPushButton:default { border: 2px solid black; }
+QPushButton:pressed { border-style: inset; background-color: #aaa; }
+QLineEdit, QAbstractItemView, QTextEdit, QPlainTextEdit {
+  color: black; background-color: white; alternate-background-color: #eee;
+  border: 2px inset #999; selection-background-color: #333399; selection-color: white;
+}
+QLineEdit { padding: 2px; }
+QPushButton:focus, QLineEdit:focus, QAbstractItemView:focus { border: 2px solid #333399; }
+QMenu { color: black; background-color: #ddd; border: 1px solid black; }
+QMenu::item:selected, QMenuBar::item:selected, QAbstractItemView::item:selected {
+  background-color: #333399; color: white;
+}
+QMenu::separator { height: 1px; background: #888; margin: 2px; }
+QPushButton:disabled, QLabel:disabled, QCheckBox:disabled, QMenu::item:disabled { color: #666; }
+QProgressBar { border: 1px solid #555; background-color: #aaa; text-align: center; }
+QProgressBar::chunk { background-color: #9999ff; }
+QComboBox, QToolButton {
+  background-color: #ddd; color: black; border: 1px outset #aaa; padding: 2px;
+}
+QToolButton:pressed, QToolButton:checked { background-color: #bbb; border-style: inset; }
+QToolButton:disabled { color: #666; }

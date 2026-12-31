@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+set -euo pipefail
+root=$(realpath "$1")
+out=$(realpath "$2")
+cd "$(dirname "$0")"
+for i in 1 2 3; do
+    dir="$out/run$i"
+    mkdir "$dir"
+    timeout 180 ./login "$root" "$dir" >"$dir/session.log" 2>&1
+    printf 'Collector exited with status 0\n' >>"$dir/session.log"
+    magick "$dir/desktop.xwd" -strip "$dir/desktop.png"
+    printf '%s complete\n' "$dir"
+done

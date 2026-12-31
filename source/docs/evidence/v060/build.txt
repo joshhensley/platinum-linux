@@ -1,0 +1,18 @@
+OK: staged files match the manifest
+OK: staged files match the manifest
+Verified 896 files in Platinum-0.6.0.tar.gz
+5e5e16cf0b37e593651a6a25737b6992cee9f5e5f06cbbeb3ac3eb8040a1510a  Platinum-0.6.0.tar.gz
+Verified 3 files in Platinum-Session-0.6.0.tar.gz
+f8d5870a4422fbbf324d6906279a7e2b85f55c75df128b94f99f9379c44f2a88  Platinum-Session-0.6.0.tar.gz
+OK: staged files match the manifest
+OK: staged files match the manifest
+Verified 896 files in Platinum-0.6.0.tar.gz
+5e5e16cf0b37e593651a6a25737b6992cee9f5e5f06cbbeb3ac3eb8040a1510a  Platinum-0.6.0.tar.gz
+Verified 3 files in Platinum-Session-0.6.0.tar.gz
+f8d5870a4422fbbf324d6906279a7e2b85f55c75df128b94f99f9379c44f2a88  Platinum-Session-0.6.0.tar.gz
+PASS extracted manifest, unique entries, approved release contents and documentation links
+PASS extracted default, cursor-only and GTK 4-only file sets and removal
+PASS optional media separated from core and verified against bundled manifest
+PASS byte-identical clean rebuild of both packages
+PASS stale and incomplete release notes rejected
+PASS incorrect sidecar, changed archive, modified and unlisted files rejected

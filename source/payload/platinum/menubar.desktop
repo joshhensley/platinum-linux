@@ -1,0 +1,5 @@
+[Desktop Entry]
+Type=Application
+Name=Platinum Menu Bar
+OnlyShowIn=XFCE;
+Exec=sh -c "exec python3 -B -Es \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/menubar.py\\""

@@ -1,0 +1,11 @@
+OK: staged files match the manifest
+Verified 760 files (745 payload files)
+fd1372c16c9c41418071de568ae7e5b02021a3df812c0edc0ea644d66f91b5c9  Platinum-0.3.0.tar.gz
+OK: staged files match the manifest
+Verified 760 files (745 payload files)
+fd1372c16c9c41418071de568ae7e5b02021a3df812c0edc0ea644d66f91b5c9  Platinum-0.3.0.tar.gz
+PASS extracted manifest, unique entries, approved release contents and documentation links
+PASS extracted default, cursor-only and GTK 4-only file sets and removal
+PASS byte-identical clean rebuild
+PASS stale and incomplete release notes rejected
+PASS incorrect sidecar, changed archive, modified and unlisted files rejected

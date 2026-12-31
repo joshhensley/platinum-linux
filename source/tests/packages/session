@@ -1,0 +1,68 @@
+#!/bin/bash
+set -euo pipefail
+query() { xfconf-query -c xsettings -p /Net/ThemeName "$@"; }
+query -n -t string -s Before
+xfsettingsd --no-daemon &
+settings_pid=$!
+trap 'kill "$settings_pid" 2>/dev/null || true' EXIT
+sleep 0.5
+xfconf-query -c xfce4-panel -p /panels/panel-1/size -n -t uint -s 43
+xfconf-query -c thunar -p /last-view -n -t string -s ThunarDetailsView
+test "$(platinum status)" = Inactive
+if test -e /usr/lib/girepository-1.0/Garcon-1.0.typelib; then python3 /checks/menu.py; fi
+python3 /checks/window.py
+python3 -B /checks/wallpapers.py
+platinum apply
+test "$(query)" = Platinum
+test "$(platinum status)" = Active
+query -s Platinum-Fern
+platinum apply
+test "$(query)" = Platinum-Fern
+test ! -e "$HOME/.local/share/themes/Platinum"
+python3 -B - <<'PY'
+import sys
+sys.path.insert(0, '/usr/share/platinum')
+import appearance
+settings = appearance.Gtk.Settings.get_default()
+assert settings.props.gtk_theme_name == "Platinum-Fern", settings.props.gtk_theme_name
+assert settings.props.gtk_icon_theme_name == "Platinum"
+assert settings.props.gtk_font_name.startswith("Geneva 10px")
+print("PASS live GTK theme, icons and font via xfsettingsd")
+from pathlib import Path
+theme = appearance.Gtk.IconTheme.get_default()
+launchers = {line[5:] for path in Path('/usr/share/applications').glob('*.desktop')
+             for line in path.read_text(errors='replace').splitlines()
+             if line.startswith(('Icon=org.xfce.', 'Icon=xfsm-logout'))}
+for name in sorted(launchers | {'folder-documents','org.xfce.settings.appearance',
+                                'org.xfce.panel','org.xfce.thunar','application-pdf','edit-copy'}):
+    for scale in (1, 2):
+        item = theme.lookup_icon_for_scale(name, 24, scale, 0)
+        assert item and '/icons/Platinum/' in item.get_filename(), name
+        assert item.load_icon().get_width() == 24*scale, name
+print('PASS native toolbar, document and Xfce icon lookups at both scales,', len(launchers), 'launcher names')
+window = appearance.Appearance()
+window.show_all()
+appearance.change({appearance.THEME:'Platinum-Plum'})
+window.destroy()
+PY
+test "$(query)" = Platinum-Plum
+platinum restore
+test "$(query)" = Before
+test "$(platinum status)" = Inactive
+kill -0 "$settings_pid"
+xfconf-query -c xfwm4 -p /general/button_layout -n -t string -s 'O|SHMC'
+timeout 30 python3 -B /checks/preferences.py
+test "$(xfconf-query -c xfce4-panel -p /panels/panel-1/size)" = 43
+test "$(xfconf-query -c thunar -p /last-view)" = ThunarDetailsView
+
+test "$(xfconf-query -c xfwm4 -p /general/button_layout)" = 'O|SHMC'
+sleep 0.25
+kill -0 "$settings_pid"
+python3 -B - <<'PY'
+import gi
+gi.require_version('Gtk','3.0')
+from gi.repository import Gtk
+assert Gtk.Settings.get_default().props.gtk_theme_name == 'Before'
+print('PASS live settings service and original GTK theme after restore')
+PY
+timeout 120 python3 -B /checks/layout.py

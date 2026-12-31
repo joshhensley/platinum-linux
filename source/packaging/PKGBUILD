@@ -1,0 +1,12 @@
+pkgname=platinum
+pkgver=@VERSION@
+pkgrel=@REV@
+pkgdesc='Mac OS 9 desktop theme for Xfce on X11'
+arch=('@ARCH@')
+url='https://github.com/joshhensley/platinum-linux'
+license=('LicenseRef-Platinum')
+depends=('python>=3.11' 'python-gobject' 'python-cairo' 'gtk3' 'librsvg' 'libwnck3' 'thunar' 'libxfce4util' 'at-spi2-core' 'xfconf' 'xfce4-panel' 'libxext')
+options=('!strip' '!debug' '!purge' '!zipman')
+package() {
+    cp -R "$startdir/tree/usr" "$pkgdir/"
+}

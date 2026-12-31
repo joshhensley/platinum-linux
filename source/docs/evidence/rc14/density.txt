@@ -1,0 +1,43 @@
+1× aligned samples
+Active title          22/22
+Inactive title        16/16
+Close                 20/20
+Zoom and shade        37/37
+Menu bar              20/20
+File and first row    38/38
+Selection edge         8/8
+Separator              9/9
+Default ring          26/26
+Left bevel             8/8
+Right bevel            9/9
+Track                 16/16
+Thumb and shadow      31/31
+Ink threshold at half coverage. Measured vs reference width × height and top.
+Developer            64×11 y6 vs 64×11 y6
+Infinite HD          62×9 y6 vs 63×9 y6
+File                 21×9 y27 vs 20×9 y27
+Open                 30×11 y61 vs 30×11 y61
+Print                29×9 y77 vs 29×9 y77
+OK                   15×9 y122 vs 15×9 y122
+2× aligned samples
+Active title          88/88
+Inactive title        64/64
+Close                 80/80
+Zoom and shade       148/148
+Menu bar              80/80
+File and first row   152/152
+Selection edge        32/32
+Separator             36/36
+Default ring         104/104
+Left bevel            32/32
+Right bevel           36/36
+Track                 64/64
+Thumb and shadow     124/124
+Ink threshold at half coverage. Measured vs reference width × height and top.
+Developer            123×22 y12 vs 128×22 y12
+Infinite HD          121×18 y12 vs 126×18 y12
+File                 42×18 y54 vs 40×18 y54
+Open                 61×22 y122 vs 60×22 y122
+Print                58×18 y154 vs 58×18 y154
+OK                   31×18 y244 vs 30×18 y244
+PASS all RGB probes and bounded text metrics at 1× and 2×

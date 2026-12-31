@@ -1,0 +1,61 @@
+#!/bin/bash
+# Three separate X servers and session buses share a single disposable user profile.
+set -euo pipefail
+test -f /run/.containerenv
+if [[ $(id -u) == 0 ]]; then
+    case "$1" in
+        debian|ubuntu) dpkg -i /packages/*.deb ;;
+        fedora) rpm -i /packages/*.rpm ;;
+        *) exit 2 ;;
+    esac
+    mkdir -p /home/test
+    chown nobody /home/test
+    runuser -u nobody -- bash /checks/relogin
+    case "$1" in
+        debian|ubuntu) dpkg -r platinum ;;
+        fedora) rpm -e platinum ;;
+    esac
+    echo "PASS $1 package removal after three logins"
+    exit
+fi
+export HOME=/home/test LANG=C.UTF-8 XDG_CURRENT_DESKTOP=XFCE XDG_SESSION_TYPE=x11 NO_AT_BRIDGE=1
+cd "$HOME"
+mkdir -p .config/xfce4/xfconf/xfce-perchannel-xml .config/xfce4/panel/launcher-25
+printf '[Desktop Entry]\nType=Application\nName=Personal\nExec=true\n' > .config/xfce4/panel/launcher-25/personal.desktop
+cp .config/xfce4/panel/launcher-25/personal.desktop saved.desktop
+cat >.config/xfce4/xfconf/xfce-perchannel-xml/xfce4-panel.xml <<'XML'
+<channel name="xfce4-panel" version="1.0">
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array"><value type="int" value="1"/>
+    <property name="panel-1" type="empty">
+      <property name="position" type="string" value="p=8;x=0;y=0"/>
+      <property name="size" type="uint" value="39"/>
+      <property name="plugin-ids" type="array"><value type="int" value="25"/></property>
+    </property>
+  </property>
+  <property name="plugins" type="empty">
+    <property name="plugin-25" type="string" value="launcher">
+      <property name="items" type="array"><value type="string" value="personal.desktop"/></property>
+    </property>
+  </property>
+</channel>
+XML
+for step in 1 2 3; do
+    export DISPLAY=":8$step" XDG_RUNTIME_DIR="/tmp/run-$step"
+    mkdir -m700 "$XDG_RUNTIME_DIR"
+    Xvfb "$DISPLAY" -screen 0 1024x768x24 -nolisten tcp -extension Composite -dpi 96 &
+    server=$!
+    sleep 1
+    dbus-run-session -- bash -eu -c '
+        xfce4-session >"session-$1.log" 2>&1 &
+        session=$!
+        sleep 6
+        kill -0 "$session"
+        python3 -B /checks/relogin.py "$1"
+        xfce4-session-logout --logout --fast
+        wait "$session"
+    ' bash "$step" || { tail -30 "session-$step.log"; exit 1; }
+    kill "$server"
+    wait "$server" || true
+    sleep 1
+done

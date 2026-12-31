@@ -1,0 +1,9 @@
+OK: staged files match the manifest
+Verified 481 files (471 payload files)
+df946930ea6f0ced8cec59ffe9794ba6472964813a2178c3a376182aa9629d00  Platinum-0.1.0-rc.1.tar.gz
+OK: staged files match the manifest
+Verified 481 files (471 payload files)
+df946930ea6f0ced8cec59ffe9794ba6472964813a2178c3a376182aa9629d00  Platinum-0.1.0-rc.1.tar.gz
+PASS extracted manifest, unique entries, core-only archive and README links
+PASS byte-identical clean rebuild
+PASS incorrect sidecar, changed archive, modified and unlisted files rejected

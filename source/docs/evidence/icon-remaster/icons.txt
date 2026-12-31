@@ -1,0 +1,22 @@
+PASS 2×–4× artwork: 1017 upstream originals, 9795 exact integer enlargements
+PASS matching forward and back bounds at all sizes and densities
+PASS 28 native 48px masters, 157 names, partial alpha confined to shadow bounds
+PASS empty file resolves to the Platinum document at all four densities
+16x16 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/16x16/legacy/dialog-information.png
+16x16@2 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+16x16@3 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+16x16@4 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/24x24/legacy/dialog-information.png
+24x24@2 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24@3 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+24x24@4 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/32x32/legacy/dialog-information.png
+32x32@2 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32@3 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+32x32@4 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@2 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@3 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+48x48@4 901 native lookups, fallback: /usr/share/icons/AdwaitaLegacy/48x48/legacy/dialog-information.png
+PASS 14416 GTK decodes at requested physical dimensions
+Rejected missing file, dangling link, circular link and unlisted directory

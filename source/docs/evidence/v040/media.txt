@@ -1,0 +1,4 @@
+PASS silent default, tamper and conflict rejection, artwork only and opt-out
+PASS welcome 320 ms peak -13.31 dBFS RMS -28.69 dBFS
+PASS leave 210 ms peak -13.45 dBFS RMS -28.85 dBFS
+PASS separate sound opt-in, event dispatch and rollback

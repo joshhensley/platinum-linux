@@ -1,0 +1,123 @@
+/* Optional light theme for a single GTK 4 process. Keep GTK's own icons,
+   animations, accessibility outlines and widgets outside this subset. */
+@import url("resource:///org/gtk/libgtk/theme/Default/Default-light.css");
+
+window.background, dialog.background, toolbar, .toolbar, actionbar {
+  background: #ddd;
+  color: #000;
+}
+
+headerbar {
+  background: repeating-linear-gradient(to bottom, white 0, white 1px, #999 1px, #999 2px, #ddd 2px, #ddd 3px);
+  box-shadow: inset 0 1px white;
+  border-bottom: 1px solid #777;
+  color: black;
+  min-height: 24px;
+  padding: 2px 5px;
+}
+headerbar:backdrop { background: #ddd; color: #555; }
+headerbar windowhandle > box > widget,
+headerbar windowtitle, headerbar .title, headerbar .subtitle {
+  background: #ddd;
+  padding: 0 5px;
+}
+
+button:not(.flat):not(.destructive-action), headerbar button {
+  background: #ddd;
+  color: black;
+  border: 1px solid black;
+  border-radius: 4px;
+  box-shadow: inset 1px 1px white, inset -1px -1px #777, inset -2px -2px #aaa;
+  text-shadow: none;
+  min-height: 20px;
+  padding: 1px 8px;
+  font-weight: bold;
+}
+headerbar windowcontrols button:not(.flat):not(.destructive-action), headerbar button.image-button {
+  min-width: 16px;
+  min-height: 16px;
+  padding: 1px;
+  border-radius: 0;
+}
+button:not(.flat):not(.destructive-action):hover, headerbar button:hover { background: #eee; }
+button:not(.flat):not(.destructive-action).suggested-action {
+  box-shadow: inset 1px 1px white, inset -1px -1px #777, 0 0 0 1px #ddd, 0 0 0 3px black;
+}
+button:not(.flat):not(.destructive-action):active,
+button:not(.flat):not(.destructive-action):checked, headerbar button:active {
+  background: #555;
+  color: white;
+  box-shadow: inset 1px 1px black;
+}
+button:not(.flat):not(.destructive-action):disabled, headerbar button:disabled {
+  background: #ddd;
+  border-color: #999;
+  color: #777;
+  box-shadow: none;
+}
+
+entry:not(:disabled), spinbutton:not(:disabled), textview > text {
+  background: white;
+  color: black;
+  caret-color: black;
+}
+entry, spinbutton {
+  min-height: 22px;
+  border: 1px solid black;
+  border-radius: 0;
+  box-shadow: -1px -1px #999, 1px 1px white;
+}
+entry:focus-within, spinbutton:focus-within {
+  outline: 2px solid #6666cc;
+  outline-offset: 0;
+}
+selection, list > row:selected, listview > row:selected, popover.menu modelbutton:hover {
+  background: #333399;
+  color: white;
+}
+popover > contents {
+  background: #ddd;
+  color: black;
+  border: 1px solid black;
+  border-radius: 0;
+  box-shadow: 2px 2px black, inset 1px 1px white;
+}
+progressbar trough, scale trough {
+  background: #aaa;
+  border: 1px solid #555;
+  border-radius: 0;
+  box-shadow: inset 1px 1px #777;
+}
+progressbar > trough > progress, scale highlight, check:checked, radio:checked {
+  background: #333399;
+  color: white;
+  border-color: #333399;
+}
+progressbar progress { border-radius: 0; }
+progressbar.horizontal > trough, progressbar.horizontal > trough > progress { min-height: 10px; }
+
+/* Keep the chooser's navigation controls and list readable in a light dialog. */
+filechooser, filechooser .sidebar, dialog .dialog-action-area, notebook > header {
+  background-color: #ddd;
+  color: black;
+}
+filechooser .view, filechooser list, columnview > list {
+  background-color: white;
+  color: black;
+}
+filechooser row:selected, filechooser .view:selected, columnview row:selected {
+  background-color: #333399;
+  color: white;
+}
+button:focus-visible, modelbutton:focus-visible, checkbutton:focus-visible {
+  outline: 2px solid #333399;
+  outline-offset: -3px;
+}
+button:disabled:not(.destructive-action), label:disabled {
+  color: #666;
+  opacity: 1;
+}
+notebook > header > tabs > tab:checked {
+  background-color: #eee;
+  box-shadow: inset 0 2px #333399;
+}

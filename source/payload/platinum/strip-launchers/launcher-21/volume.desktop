@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Volume
+Comment=Open the audio mixer
+Icon=audio-volume-high
+Exec=sh -c "exec sh \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/strip-control.sh\\" volume"
+Terminal=false

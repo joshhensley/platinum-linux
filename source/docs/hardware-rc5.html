@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Platinum RC5 · Xfce desktop check</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui;color:#151515;background:#626687;margin:0}
+main{max-width:48rem;margin:2rem auto;background:#eee;border:2px solid;padding:0 1.5rem 1.5rem;box-shadow:4px 4px #151515}
+header{display:flex;align-items:center;gap:.75rem;font-weight:bold;background:#ccc;padding:.4rem;margin:0 -1.5rem 1rem;border-bottom:1px solid}
+header:before,header:after{content:"";flex:1;height:14px;background:repeating-linear-gradient(#555 0 1px,#fff 1px 2px,#ccc 2px 3px)}
+h1{font-size:1.5rem}h2{font-size:1.15rem;border-bottom:1px solid #777;padding-bottom:.3rem}
+label{display:block;margin:.7rem 0}input,textarea,select,button{font:inherit;color:inherit;padding:.35em;border:1px solid}
+input,textarea{display:block;width:100%}button,select{background:#ddd;box-shadow:inset 2px 2px white,2px 2px #222}
+button{border-radius:.4rem;padding:.4rem .9rem;margin-right:.8rem;cursor:pointer}
+.row{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+:focus-visible{outline:3px solid #274da8;outline-offset:2px}
+@media print{body,main{background:white;margin:0;padding:0;border:none;box-shadow:none;font-size:10pt}button,footer{display:none}label{break-inside:avoid}header{margin:0}}
+</style>
+<main><header>Platinum · 1.0 RC5</header>
+<h1>Try Platinum on Xfce</h1>
+<p>Use a spare account on a physical Xfce desktop running X11. Save your work. Take a picture of your current desktop for comparison. Leave out personal files, account names and serial numbers.</p>
+<p><strong>Before restarting or closing this page, save your report.</strong> Open it in a text editor to finish later. This page sends nothing online.</p>
+<form id="report">
+<h2>1 · Your machine</h2>
+<p>Use About Xfce and your system information app. Enter “unknown” where needed. Use a separate report for each machine.</p>
+<label>Distribution, Xfce version, kernel and session type<input name="System"></label>
+<label>Graphics card, driver and Mesa or vendor version<input name="Graphics"></label>
+<label>Displays, resolutions, scaling and dock model<input name="Displays"></label>
+<label>Original wallpaper, panels, window buttons, theme and compositor<input name="Before"></label>
+<h2>2 · Install and apply</h2>
+<ol><li>Open <strong>platinum_1.0.0-rc.5-1_all.deb</strong> with your software installer. Choose <strong>Install</strong>. If you already installed this exact package, open Platinum directly.</li>
+<li>Search for <strong>Platinum</strong> in Applications. If needed, try Settings Manager → Personal. Record where you found it.</li>
+<li>Check <strong>Include classic menu and Control Strip</strong> and click <strong>Apply Platinum</strong>, then <strong>Done</strong>. If your theme is already active, choose <strong>Classic Desktop…</strong> and <strong>Switch Layout</strong> instead.</li></ol>
+<p>Expect striped title bars, the Mac OS Background picture, a menu at the top left and a folding strip at the lower left. Check the first menu item opens About This Computer. Fold and reopen the strip.</p>
+<label>Package version, installation experience and any confusing steps<textarea name="Installation"></textarea></label>
+<h2>3 · Check the desktop</h2>
+<p>Mark only what you tried. For each issue record what happened, the display and whether it recovered. Save the report before a cold login. Check the wallpaper immediately after signing in.</p>
+<div id="checks"></div>
+<noscript>Record the following in your notes. Check the wallpaper after cold login, panel placement, clipping at 1× and 2×, compositor on and off, suspend and resume, monitor reconnect, docking, mixed density and restoration. Use your browser’s print option to save your answers.</noscript>
+<p>Use Window Manager Tweaks → Compositor and Appearance → Settings for scaling where available. X11 shares one toolkit scale across screens. Try 2× only on a suitable display. Return your display and compositor settings to their starting values.</p>
+<h2>4 · Restore and report</h2>
+<p>Reopen Platinum and choose <strong>Restore My Panels</strong>. Check your launchers return and the theme remains. Then choose <strong>Restore Previous Settings</strong>. Compare with your original desktop before removing the package. If restoration fails, keep the package installed and record the message.</p>
+<label>What changed, what came back and any remaining problems<textarea rows="5" name="Observations"></textarea></label>
+<footer><button type="button" id="save">Save report</button><button type="button" id="print">Print</button>
+<p>Share the saved text file in this chat. You can edit it before sharing.</p></footer>
+</form></main>
+<script>
+const checks = ['Wallpaper visible after cold login','Panel locations and visible controls','Classic menu opens About This Computer','Control Strip folds and reopens','Personal panels and launchers come back','1× with compositor on','1× with compositor off','2× with compositor on','2× with compositor off','Text and window buttons without clipping','Keyboard focus and accented filenames','Suspend and resume','Second display and primary screen switch','Disconnect and reconnect','Dock and undock','Mixed-density screens','Original desktop restored'];
+for (const name of checks) {
+  const label=document.createElement('label'), select=document.createElement('select');
+  label.className='row'; label.append(name); select.name=name;
+  for(const value of ['Untested','Pass','Issue','Unavailable']) select.add(new Option(value,value));
+  label.append(select); document.querySelector('#checks').append(label);
+}
+document.querySelector('#print').onclick=()=>window.print();
+document.querySelector('#save').onclick=()=>{
+  const lines=['Platinum 1.0.0-rc.5 · native package revision 1 · physical X11'];
+  for(const [key,value] of new FormData(document.querySelector('#report'))) lines.push(key+' — '+(value.trim()||'Unreported'));
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([lines.join('\n')+'\n'],{type:'text/plain;charset=utf-8'}));
+  link.download='Platinum-RC5-report.txt';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),3000);
+};
+</script></html>

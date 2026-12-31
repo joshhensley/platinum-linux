@@ -4,7 +4,7 @@
 
 Bring the look of **Mac OS 9** to Linux, from the striped title bars and classic icons to the folding Control Strip.
 
-[**Install**](#install-platinum) · [Activate](#activate-platinum) · [Restore](#restore-your-desktop) · [Screenshots](#screenshots) · [Help](HELP.md)
+[**Install**](#install-platinum) · [Activate](#activate-platinum) · [Restore](#restore-your-desktop) · [Screenshots](#screenshots) · [Help](HELP.md) · [Source and build instructions](#development)
 
 ## Install Platinum
 
@@ -43,3 +43,14 @@ To put Thunar’s menus in the classic menu bar, open **Platinum → Customize�
 RC14 is the final planned candidate before 1.0. [Help test it on your Xfce desktop](TESTING.md).
 
 Made by [not joshing.](https://notjoshing.com/) · [Credits](TOUR.md#credits) · [Report a problem](https://github.com/joshhensley/platinum-linux/issues)
+
+## Development
+
+The [development tree](source/README.md) contains the theme, installer, asset generators, packaging tools and tests. Start with GNU Make, Python 3.11 or later and Pycairo.
+
+```sh
+cd source
+make check
+```
+
+See the [build guide](source/docs/build.md) for additional test dependencies and [notices](source/NOTICES.md) for credits and licensing terms. Release downloads, signatures and historical archives stay on the [releases page](https://github.com/joshhensley/platinum-linux/releases). For historical upgrade tests set `PLATINUM_FIXTURES` to the directory holding the original archives. The expected checksums are in `source/dist/`. Maintainer signing instructions refer to the original release workspace.

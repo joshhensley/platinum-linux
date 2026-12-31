@@ -1,0 +1,2224 @@
+[
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 955
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6264
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19109
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2617
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3041
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6327
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28017
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 955
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6264
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19109
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2617
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3041
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6327
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28017
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 955
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6264
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19109
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2617
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3041
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6327
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28017
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12216
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6263
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19108
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28054
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12216
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6262
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19107
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28064
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12216
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6262
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19107
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28064
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6262
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19107
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3043
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28054
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6262
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19107
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3043
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28022
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12216
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6263
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19108
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2619
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28008
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12217
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6264
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19109
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2618
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28024
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  },
+  {
+    "14:716160": {
+      "name": "dbus-daemon",
+      "ticks": 6,
+      "pss": 761
+    },
+    "21:716160": {
+      "name": "xfconfd",
+      "ticks": 6,
+      "pss": 956
+    },
+    "87:716166": {
+      "name": "xfce4-session",
+      "ticks": 40,
+      "pss": 12216
+    },
+    "95:716169": {
+      "name": "xfwm4",
+      "ticks": 46,
+      "pss": 16091
+    },
+    "101:716171": {
+      "name": "gvfsd",
+      "ticks": 0,
+      "pss": 2691
+    },
+    "108:716216": {
+      "name": "xfsettingsd",
+      "ticks": 5,
+      "pss": 7978
+    },
+    "115:716222": {
+      "name": "dconf-service",
+      "ticks": 0,
+      "pss": 678
+    },
+    "125:716224": {
+      "name": "Thunar",
+      "ticks": 2,
+      "pss": 6264
+    },
+    "133:716227": {
+      "name": "xfdesktop",
+      "ticks": 20,
+      "pss": 19109
+    },
+    "153:716233": {
+      "name": "gvfsd-metadata",
+      "ticks": 1,
+      "pss": 774
+    },
+    "165:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 105
+    },
+    "166:716236": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 99
+    },
+    "167:716236": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1656
+    },
+    "228:716238": {
+      "name": "gvfs-udisks2-vo",
+      "ticks": 0,
+      "pss": 2618
+    },
+    "246:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 108
+    },
+    "249:716239": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "250:716239": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1677
+    },
+    "263:716240": {
+      "name": "gvfs-mtp-volume",
+      "ticks": 0,
+      "pss": 795
+    },
+    "284:716241": {
+      "name": "gvfsd-trash",
+      "ticks": 1,
+      "pss": 3042
+    },
+    "303:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 109
+    },
+    "304:716245": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "305:716245": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1763
+    },
+    "358:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 111
+    },
+    "359:716250": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "360:716250": {
+      "name": "glycin-svg",
+      "ticks": 5,
+      "pss": 14336
+    },
+    "423:716583": {
+      "name": "xfce4-panel",
+      "ticks": 9,
+      "pss": 11903
+    },
+    "426:716585": {
+      "name": "at-spi-bus-laun",
+      "ticks": 0,
+      "pss": 1001
+    },
+    "432:716585": {
+      "name": "dbus-daemon",
+      "ticks": 0,
+      "pss": 505
+    },
+    "438:716586": {
+      "name": "at-spi2-registr",
+      "ticks": 0,
+      "pss": 921
+    },
+    "450:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 110
+    },
+    "451:716594": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "452:716595": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1688
+    },
+    "457:716595": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "458:716596": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 100
+    },
+    "459:716596": {
+      "name": "glycin-svg",
+      "ticks": 0,
+      "pss": 4275
+    },
+    "515:716597": {
+      "name": "wrapper-2.0",
+      "ticks": 3,
+      "pss": 6328
+    },
+    "537:717898": {
+      "name": "python",
+      "ticks": 15,
+      "pss": 28019
+    },
+    "550:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 107
+    },
+    "551:717912": {
+      "name": "bwrap",
+      "ticks": 0,
+      "pss": 101
+    },
+    "552:717913": {
+      "name": "glycin-image-rs",
+      "ticks": 0,
+      "pss": 1612
+    }
+  }
+]

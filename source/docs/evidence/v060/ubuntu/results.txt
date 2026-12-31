@@ -1,0 +1,40 @@
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+Python 3.12.3
+xfce4-panel 4.18.4 (Xfce 4.18)
+OK        Python 3.11+ — 3.12.3
+OK        Xfce — xfce4-session, xfconf-query, xfsettingsd
+OK        Window manager — xfwm4
+OK        Desktop — xfdesktop, thunar
+OK        Panel — xfce4-panel, xfce4-appfinder, xfce4-settings-manager
+OK        GTK 3 and PyGObject — 3.24.41
+OK        SVG loading — Available
+OK        Application Switcher — Wnck 3.0
+OK        Appearance — PyCairo
+Optional  Overpass — DejaVu Sans
+OK        Session — x11 • target Xfce on X11
+OK        Profile changes — No active Xfce session detected
+OK        Writable location — /home/test/.local/share
+OK        Writable location — /home/test/.config/xfce4
+OK        Writable location — /home/test/.local/state/platinum-theme
+OK   Python 3.11+   •   3.12.3
+OK   Xfce   •   xfce4-session, xfconf-query, xfsettingsd
+OK   Window manager   •   xfwm4
+OK   Desktop   •   xfdesktop, thunar
+OK   Panel   •   xfce4-panel, xfce4-appfinder, xfce4-settings-manager
+OK   GTK 3 and PyGObject   •   3.24.41
+OK   SVG loading   •   Available
+OK   Application Switcher   •   Wnck 3.0
+OK   Appearance   •   PyCairo
+Optional   Overpass   •   DejaVu Sans
+OK   Session   •   x11 • target Xfce on X11
+OK   Profile changes   •   No active Xfce session detected
+OK   Writable location   •   /home/test/.local/share
+OK   Writable location   •   /home/test/.config/xfce4
+OK   Writable location   •   /home/test/.local/state/platinum-theme
+PASS GUI preview, dependency selection, cancellation, install, activate, restore and removal
+Components: desktop, icons, panel, strip, theme
+/home/test/.local/share · 795 managed files, 795 to copy
+PASS live Xfce processes, 20 px panel, GTK and icon themes, active restore guard
+Restored original configuration.
+Uninstalled managed files.
+PASS Xfce sign-in, restore and uninstall

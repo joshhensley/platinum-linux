@@ -1,0 +1,11 @@
+{
+  "colors": {
+    "ink":"#000000", "paper":"#FFFFFF", "surface":"#DDDDDD", "frame":"#CCCCCC",
+    "ridge":"#777777", "shadow":"#999999", "track":"#AAAAAA", "outline":"#555555",
+    "select":"#333399", "focus":"#6666CC", "thumb":"#9999FF", "glint":"#CCCCFF",
+    "desktop":"#9999CC", "alert":"#FF6666"
+  },
+  "bevel": {"raised":["paper","surface","track","ridge"],"sunken":["ridge","track","surface","paper"]},
+  "pixels": {"gap":4,"inset":2,"title":22,"menuBar":20,"menuRow":16,"scroll":16,"control":12},
+  "fonts": {"heading":"Overpass Bold 10.5","body":"Overpass 9.5","label":"Overpass 8.5","mono":"Liberation Mono 10"}
+}

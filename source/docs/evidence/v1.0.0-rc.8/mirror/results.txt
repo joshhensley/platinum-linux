@@ -1,0 +1,18 @@
+1× menu process idle PSS snapshot 25877 KiB
+PASS 20 physical panel rows and first File ink at x=38
+PASS Finder menu creates a new desktop folder
+PASS focused GTK File command invoked from panel
+PASS dynamic Thunar menus stay local and Window switcher restores GTK focus
+PASS local File menu still operational after panel exit
+PASS panel restart and explicit disable
+PASS appearance startup file and live enable/disable
+PASS automatic shutdown on ownership change
+2× menu process idle PSS snapshot 25928 KiB
+PASS 40 physical panel rows and first File ink at x=76
+PASS Finder menu creates a new desktop folder
+PASS focused GTK File command invoked from panel
+PASS dynamic Thunar menus stay local and Window switcher restores GTK focus
+PASS local File menu still operational after panel exit
+PASS panel restart and explicit disable
+PASS appearance startup file and live enable/disable
+PASS automatic shutdown on ownership change

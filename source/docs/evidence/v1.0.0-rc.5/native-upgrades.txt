@@ -1,0 +1,57 @@
+PASS debian APT local installation without sandbox warning
+PASS debian native upgrade
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS debian package install, user profile and removal
+PASS ubuntu APT local installation without sandbox warning
+PASS ubuntu native upgrade
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS ubuntu package install, user profile and removal
+PASS fedora native upgrade
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS fedora package install, user profile and removal
+PASS Arch native upgrade
+PASS Platinum in xfce-applications
+PASS Platinum in xfce-settings-manager
+PASS Platinum via Settings
+PASS live GTK theme, icons and font via xfsettingsd
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS launched About This Computer from the classic menu
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS rollback after interrupted panel write
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS AT-SPI button and keyboard activation Include classic menu and Control Strip
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore My Panels
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Classic Desktop…
+PASS AT-SPI button and keyboard activation Switch Layout
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS keyboard classic layout, panel-only undo and full restore
+PASS isolated Arch package install, user profile and removal

@@ -1,0 +1,10 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")"
+case "$1" in
+  debian) base=docker.io/library/debian:13-slim ;;
+  ubuntu) base=docker.io/library/ubuntu:24.04 ;;
+  fedora) exec podman build -f Containerfile.fedora -t localhost/platinum-test:fedora . ;;
+  *) exit 2 ;;
+esac
+exec podman build -f Containerfile.apt --build-arg BASE="$base" -t "localhost/platinum-test:$1" .

@@ -1,0 +1,6 @@
+PASS 10824 high-density icons from 271 drawings, physical detail at 2×–4×
+PASS matching forward and back bounds at all sizes and densities
+PASS 28 native 48px masters, 157 names, partial alpha confined to shadow bounds
+PASS original file action palette, distinct silhouettes and Undo/Redo reflection
+PASS empty file resolves to the Platinum document at all four densities
+PASS 14432 GTK decodes at requested physical dimensions

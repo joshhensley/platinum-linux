@@ -1,0 +1,7 @@
+OK: staged files match the manifest
+Verified 560 files (547 payload files)
+cd549e85b779c8aa88251daf9f3c45541899494780df2e82000a41cb69fd792b  Platinum-0.1.0-rc.2.tar.gz
+PASS extracted manifest, unique entries, approved release contents and documentation links
+PASS extracted default, cursor-only and GTK 4-only file sets and removal
+PASS byte-identical clean rebuild
+PASS incorrect sidecar, changed archive, modified and unlisted files rejected

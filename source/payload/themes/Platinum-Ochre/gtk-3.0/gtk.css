@@ -1,0 +1,6 @@
+@import url("../../Platinum/gtk-3.0/gtk.css");
+@define-color pt_select #854600;
+@define-color pt_focus #A66216;
+@define-color pt_thumb #E8AD52;
+@define-color pt_glint #FFE0AC;
+@define-color pt_menu_edge shade(@pt_select, 0.66);

@@ -1,0 +1,63 @@
+
+[overlap]
+parent (22, 54) right 9999cc×2 555555×1 dddddd×4
+bar (330, 0) down ffffff×1 dddddd×17 999999×1 000000×1 9999cc×1
+frame (97, 51) down 9999cc×1 555555×1 dddddd×15 000000×1 ffffff×1 cccccc×2 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 cccccc×4 999999×1 000000×1 ffffff×1 dddddd×18 aaaaaa×1 000000×1 ffffff×1
+close (40, 72) right 000000×1 ffffff×1 cccccc×2 888888×12 cccccc×4
+right (390, 72) right cccccc×3 888888×12 cccccc×4 888888×12 cccccc×3 999999×1 000000×2 9999cc×1
+scroll (412, 111) down ccccff×1 9999ff×2 ccccff×1 333399×1 ccccff×1 333399×1 ccccff×1 333399×1 ccccff×1 333399×1 9999ff×3 6666cc×1 000000×1 777777×1 888888×1 aaaaaa×13
+track (404, 157) right ffffff×1 000000×1 777777×1 888888×1 aaaaaa×10 bbbbbb×1 cccccc×1 000000×1 ffffff×1 cccccc×2 999999×1 000000×2 9999cc×1
+File 000000 (44, 5) 20 9
+Developer 000000 (211, 74) 64 11
+ADB Parser 000000 (72, 149) 56 8
+Infinite HD 777777 (196, 58) 63 9
+
+[old2]
+parent (22, 54) right 9999cc×2 555555×1 dddddd×4
+bar (330, 0) down ffffff×1 dddddd×17 999999×1 000000×1 9999cc×1
+frame (97, 51) down 9999cc×1 555555×1 dddddd×15 000000×1 ffffff×1 cccccc×2 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 cccccc×4 999999×1 000000×1 ffffff×1 dddddd×18 aaaaaa×1 000000×1 ffffff×1
+close (40, 72) right 000000×1 ffffff×1 cccccc×2 888888×12 cccccc×4
+right (390, 72) right cccccc×3 888888×12 cccccc×4 888888×12 cccccc×3 999999×1 000000×2 9999cc×1
+scroll (412, 111) down ffffff×1 dddddd×4 000000×4 dddddd×4 bbbbbb×1 000000×1 ccccff×1 9999ff×2 ccccff×1 333399×1 ccccff×1 333399×1 ccccff×1 333399×1 ccccff×1 333399×1 9999ff×3 6666cc×1 000000×1
+track (404, 157) right ffffff×1 000000×1 777777×1 888888×1 aaaaaa×10 bbbbbb×1 cccccc×1 000000×1 ffffff×1 cccccc×2 999999×1 000000×2 9999cc×1
+File 000000 (44, 5) 20 9
+Developer 000000 (211, 74) 64 11
+ADB Parser 000000 (72, 149) 56 8
+Infinite HD 777777 (196, 58) 63 9
+
+[open]
+left (34, 23) right 9999cc×3 000000×1 6666cc×1 333399×6
+highlight (42, 0) down 6666cc×1 333399×17 000088×1 000000×1 6666cc×1 333399×15 dddddd×2
+separator (145, 99) down dddddd×3 888888×1 ffffff×1 dddddd×4
+right (205, 42) right dddddd×5 999999×1 000000×1 222222×1 9999cc×4
+bottom (195, 306) down dddddd×3 999999×1 000000×1 222222×1 ccccff×3
+Open 000000 (59, 39) 30 11
+Print 777777 (59, 55) 29 9
+
+[setup]
+alert (149, 63) down dddddd×3 000000×1 ffffff×1 ffcccc×2 ffffff×1 ff6666×1 ffffff×1 ff6666×1 ffffff×1 ff6666×1 ffffff×1 ff6666×1 ffffff×1 ff6666×1 ffffff×1 ff6666×1 ffcccc×4 ff9999×1 000000×1 ff9999×1 ffffff×1 dddddd×98 999999×1 ff6666×1 000000×2 ffffff×3
+button (442, 151) down dddddd×4 000000×1 dddddd×1 aaaaaa×1 000000×1 dddddd×1 ffffff×1 dddddd×14 aaaaaa×1 777777×1 000000×1 aaaaaa×1 777777×1 000000×1 dddddd×5
+left (428, 165) right dddddd×4 000000×1 dddddd×1 aaaaaa×1 000000×1 dddddd×1 ffffff×1 dddddd×2
+right (488, 165) right dddddd×3 aaaaaa×1 777777×1 000000×1 aaaaaa×1 777777×1 000000×1 dddddd×7 999999×1 ff6666×1 000000×2 ccffcc×1
+OK 000000 (457, 163) 15 9
+message 000000 (211, 100) 283 11
+message 000000 (212, 116) 242 11
+message 000000 (212, 132) 266 11
+
+[unshade]
+restored frame (97, 51) down 9999cc×1 555555×1 dddddd×15 000000×1 ffffff×1 cccccc×2 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 ffffff×1 777777×1 cccccc×4 999999×1 000000×1 ffffff×1 dddddd×18 aaaaaa×1 000000×1 ffffff×1
+
+[shade]
+shaded (110, 84) down cccccc×4 999999×1 000000×2 eeeeee×3 555555×1 ffffff×1
+
+[main]
+strip (2, 453) down 9999cc×3 000000×1 c0c0c0×1 ffffff×19 c0c0c0×1 000000×2
+tip (160, 468) right c0c0c0×2 ffffff×1 000000×2 cccccc×1 ffffff×2 cccccc×6 000000×1 ffffff×2 000000×1 cccccc×1 888888×1 000000×1 ccccff×3
+
+[collapsed]
+strip (2, 453) down 9999cc×3 000000×1 cccccc×21 000000×2
+tip (0, 468) right 000000×2 cccccc×1 ffffff×2 cccccc×6 000000×1 ffffff×2 000000×1 cccccc×1 888888×1 000000×1 9999cc×3
+
+[restored]
+strip (2, 453) down 9999cc×3 000000×1 c0c0c0×1 ffffff×19 c0c0c0×1 000000×2
+tip (160, 468) right c0c0c0×2 ffffff×1 000000×2 cccccc×1 ffffff×2 cccccc×6 000000×1 ffffff×2 000000×1 cccccc×1 888888×1 000000×1 ccccff×3

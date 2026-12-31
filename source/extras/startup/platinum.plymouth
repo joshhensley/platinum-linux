@@ -1,0 +1,51 @@
+[Plymouth Theme]
+Name=Platinum
+Description=Classic Platinum startup artwork
+ModuleName=two-step
+
+[two-step]
+ImageDir=/usr/share/plymouth/themes/platinum
+Font=Sans 13
+TitleFont=Sans Bold 21
+DialogHorizontalAlignment=.5
+DialogVerticalAlignment=.52
+TitleHorizontalAlignment=.5
+TitleVerticalAlignment=.38
+HorizontalAlignment=.5
+VerticalAlignment=.76
+WatermarkHorizontalAlignment=.5
+WatermarkVerticalAlignment=.29
+BackgroundStartColor=0x4e506e
+BackgroundEndColor=0x4e506e
+ProgressBarBackgroundColor=0x2a2c45
+ProgressBarForegroundColor=0xdbdbf3
+Transition=none
+MessageBelowAnimation=true
+
+[boot-up]
+UseEndAnimation=false
+UseProgressBar=true
+
+[shutdown]
+UseEndAnimation=false
+
+[reboot]
+UseEndAnimation=false
+
+[updates]
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Installing Updates
+SubTitle=Keep your computer powered on
+
+[system-upgrade]
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Upgrading System
+SubTitle=Keep your computer powered on
+
+[firmware-upgrade]
+UseProgressBar=true
+ProgressBarShowPercentComplete=true
+Title=Upgrading Firmware
+SubTitle=Keep your computer powered on

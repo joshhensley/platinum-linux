@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Platinum Appearance
+Comment=Choose a desktop pattern and highlight color
+Icon=preferences-desktop-theme
+Categories=Settings;DesktopSettings;
+Terminal=false
+Exec=sh -c "exec python3 \\"\\${XDG_DATA_HOME:-\\$HOME/.local/share}/platinum/appearance.py\\""

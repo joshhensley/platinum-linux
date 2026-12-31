@@ -1,0 +1,5 @@
+PASS LightDM displayed the Platinum backdrop
+PASS invalid fixture password left the graphical greeter active
+PASS graphical credentials reached an Xfce session
+PASS stock greeter authenticated and started Xfce after rollback
+PASS rollback restored original greeter bytes and removed the Platinum backdrop

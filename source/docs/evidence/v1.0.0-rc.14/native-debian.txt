@@ -1,0 +1,44 @@
+PASS debian RC13 to RC14 upgrade and nine wallpaper links
+PASS debian removal
+PASS active RC13 to RC14 with live customized panel, retained Plum accent, original receipt and complete restore
+PASS Thunar Go remains open across a live panel clock resize
+PASS continuous native panel surface with Thunar menu open
+PASS Thunar Go opens the parent folder in the same window
+PASS Thunar View toggles hidden files
+PASS Thunar Edit selects and copies the current folder contents
+PASS Thunar File creates a second folder window
+PASS Thunar focus change dismisses commands from the previous window
+PASS Thunar Window menu restores the other folder window
+PASS continuous native panel surface after restart
+PASS Thunar local commands survive panel outage and mirrored commands recover
+PASS Platinum via Settings
+PASS nine picker images, default Mac OS Background and restored slideshow and workspace
+PASS live GTK theme, icons and font via xfsettingsd
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS appearance-only activation without a panel and recovery after an interrupted restore
+PASS Classic / Smooth selection and removal on restore
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS launched About This Computer from the classic menu
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS native classic menu symbol replacement
+PASS optional menu helper start, login entry and panel restore cleanup
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS AT-SPI button and keyboard activation Include classic menu and Control Strip
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore My Panels
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Classic Desktop…
+PASS AT-SPI button and keyboard activation Switch Layout
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS keyboard classic layout, panel-only undo and full restore

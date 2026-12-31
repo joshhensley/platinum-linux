@@ -1,0 +1,5 @@
+PASS native slot bounds and continuous panel background after restart
+PASS keyboard selection in the native right-side window switcher
+PASS Show Desktop and Show Windows round trip
+PASS retry a duplicate desktop folder name in the same dialog
+PASS active Platinum menu helper commands before and after native panel restart

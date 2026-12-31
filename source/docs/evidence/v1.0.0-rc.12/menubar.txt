@@ -1,0 +1,3 @@
+PASS classic layout and live optional desktop menus
+PASS actual portable login launcher
+PASS disable removes login launcher and running helper

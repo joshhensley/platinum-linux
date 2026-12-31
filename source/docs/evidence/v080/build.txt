@@ -1,0 +1,21 @@
+OK: staged files match the manifest
+OK: staged files match the manifest
+Verified 1237 files in Platinum-0.8.0.tar.gz
+8e22572b21af21f78f544b647b3e503d8b67169adccf0a2d625b763f75ac0017  Platinum-0.8.0.tar.gz
+Verified 3 files in Platinum-Session-0.8.0.tar.gz
+86ca47a388cff8489b21f4d683c6c743243211dbd7c9f8fc564cb9bc872bf4f1  Platinum-Session-0.8.0.tar.gz
+Verified Platinum-0.8.0.json
+OK: staged files match the manifest
+OK: staged files match the manifest
+Verified 1237 files in Platinum-0.8.0.tar.gz
+8e22572b21af21f78f544b647b3e503d8b67169adccf0a2d625b763f75ac0017  Platinum-0.8.0.tar.gz
+Verified 3 files in Platinum-Session-0.8.0.tar.gz
+86ca47a388cff8489b21f4d683c6c743243211dbd7c9f8fc564cb9bc872bf4f1  Platinum-Session-0.8.0.tar.gz
+Verified Platinum-0.8.0.json
+PASS portable Setup launcher from outside the package
+PASS extracted manifest, unique entries, approved release contents and documentation links
+PASS extracted default, cursor-only, Qt-only and GTK 4-only file sets and removal
+PASS optional media separated from core and verified against bundled manifest
+PASS byte-identical clean rebuild of both packages and rejection of altered inventory
+PASS stale and incomplete release notes rejected
+PASS incorrect sidecar, changed archive, modified and unlisted files rejected

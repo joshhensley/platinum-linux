@@ -1,0 +1,14 @@
+@define-color pt_ink #000000;
+@define-color pt_paper #FFFFFF;
+@define-color pt_surface #DDDDDD;
+@define-color pt_frame #CCCCCC;
+@define-color pt_ridge #777777;
+@define-color pt_shadow #999999;
+@define-color pt_track #AAAAAA;
+@define-color pt_outline #555555;
+@define-color pt_select #333399;
+@define-color pt_focus #6666CC;
+@define-color pt_thumb #9999FF;
+@define-color pt_glint #CCCCFF;
+@define-color pt_desktop #9999CC;
+@define-color pt_alert #FF6666;

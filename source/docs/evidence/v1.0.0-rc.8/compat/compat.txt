@@ -1,0 +1,10 @@
+terminal Xfce4-terminal Terminal mirror ['Tabs', 'Window']
+xournal Com.github.xournalpp.xournalpp Unsaved Document - Xournal++ mirror ['File', 'Edit', 'View', 'Navigation', 'Journal', 'Tools', 'Plugin', 'Help', 'Window']
+PASS Xournal++ mirror invoked Open file
+header Gtk.py Header bar probe mirror ['Gtk.py']
+qt qt-probe Qt menu probe mirror ['qt-probe']
+qt-accessible qt-probe Qt menu probe mirror ['qt-probe']
+chromium Chromium about:blank - Chromium mirror ['Chromium']
+firefox firefox Mozilla Firefox mirror ['firefox']
+writer libreoffice-writer Untitled 1 — LibreOffice Writer mirror ['File', 'Edit', 'View', 'Insert', 'Format', 'Styles', 'Table', 'Form', 'Tools', 'Window', 'Help', 'Switch']
+PASS focus and switcher across panel restart, clean shutdown

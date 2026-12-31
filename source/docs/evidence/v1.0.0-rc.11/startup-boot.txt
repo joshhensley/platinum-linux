@@ -1,0 +1,3 @@
+PASS packaged artwork is present in the active kernel initramfs
+PASS VM reboot showed Platinum artwork through Plymouth
+PASS rollback restored the prior Plymouth selection and booted without Platinum assets

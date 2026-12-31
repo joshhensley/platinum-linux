@@ -1,0 +1,29 @@
+<!DOCTYPE Menu PUBLIC "-//freedesktop//DTD Menu 1.0//EN" "http://www.freedesktop.org/standards/menu-spec/1.0/menu.dtd">
+<Menu>
+  <Name>Platinum</Name>
+  <DefaultAppDirs/>
+  <Include>
+    <Filename>platinum-about.desktop</Filename>
+    <Filename>thunar.desktop</Filename>
+    <Filename>xfce4-appfinder.desktop</Filename>
+    <Filename>platinum-panels.desktop</Filename>
+    <Filename>xfce-settings-manager.desktop</Filename>
+    <Filename>platinum-switch.desktop</Filename>
+    <Filename>platinum-appearance.desktop</Filename>
+    <Filename>platinum-leave.desktop</Filename>
+  </Include>
+  <Layout>
+    <Filename>platinum-about.desktop</Filename>
+    <Separator/>
+    <Filename>thunar.desktop</Filename>
+    <Filename>xfce4-appfinder.desktop</Filename>
+    <Separator/>
+    <Filename>platinum-panels.desktop</Filename>
+    <Filename>xfce-settings-manager.desktop</Filename>
+    <Separator/>
+    <Filename>platinum-switch.desktop</Filename>
+    <Filename>platinum-appearance.desktop</Filename>
+    <Separator/>
+    <Filename>platinum-leave.desktop</Filename>
+  </Layout>
+</Menu>

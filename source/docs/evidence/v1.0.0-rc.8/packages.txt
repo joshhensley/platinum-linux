@@ -1,0 +1,90 @@
+Verified signed files for 1.0.0-rc.8
+PASS platinum_1.0.0-rc.8-1_all.deb 7883 matching files and one Settings entry
+PASS platinum-1.0.0-rc.8-1.noarch.rpm 7883 matching files and one Settings entry
+PASS platinum-1.0.0rc8-1-any.pkg.tar.zst 7883 matching files and one Settings entry
+debian-final-upgrade.log
+PASS debian RC7 to RC8 upgrade and nine wallpaper links
+PASS debian removal
+fedora-final-upgrade.log
+PASS fedora RC7 to RC8 upgrade and nine wallpaper links
+PASS fedora removal
+ubuntu-final-upgrade.log
+PASS ubuntu RC7 to RC8 upgrade and nine wallpaper links
+PASS ubuntu removal
+arch-final-gui.log
+PASS Arch native upgrade
+PASS Platinum in xfce-applications
+PASS Platinum in xfce-settings-manager
+PASS Platinum via Settings
+PASS nine picker images, default Mac OS Background and restored slideshow and workspace
+PASS live GTK theme, icons and font via xfsettingsd
+PASS native toolbar, document and Xfce icon lookups at both scales, 25 launcher names
+PASS Classic / Smooth selection and removal on restore
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS launched About This Computer from the classic menu
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS native classic menu symbol replacement
+PASS optional menu helper start, login entry and panel restore cleanup
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+PASS AT-SPI button and keyboard activation Cancel
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS original theme restored through packaged launcher
+PASS AT-SPI button and keyboard activation Include classic menu and Control Strip
+PASS AT-SPI button and keyboard activation Apply Platinum
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Restore My Panels
+PASS AT-SPI button and keyboard activation Done
+PASS AT-SPI button and keyboard activation Classic Desktop…
+PASS AT-SPI button and keyboard activation Switch Layout
+PASS AT-SPI button and keyboard activation Restore Previous Settings
+PASS AT-SPI button and keyboard activation Done
+PASS keyboard classic layout, panel-only undo and full restore
+PASS isolated Arch package install, user profile and removal
+debian-final-gui.log
+PASS Platinum via Settings
+PASS nine picker images, default Mac OS Background and restored slideshow and workspace
+PASS live GTK theme, icons and font via xfsettingsd
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS Classic / Smooth selection and removal on restore
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS native classic menu symbol replacement
+PASS optional menu helper start, login entry and panel restore cleanup
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+fedora-final-gui.log
+PASS Platinum via Settings
+PASS nine picker images, default Mac OS Background and restored slideshow and workspace
+PASS live GTK theme, icons and font via xfsettingsd
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS Classic / Smooth selection and removal on restore
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS native classic menu symbol replacement
+PASS optional menu helper start, login entry and panel restore cleanup
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore
+ubuntu-final-gui.log
+PASS Platinum via Settings
+PASS nine picker images, default Mac OS Background and restored slideshow and workspace
+PASS live GTK theme, icons and font via xfsettingsd
+PASS native toolbar, document and Xfce icon lookups at both scales, 22 launcher names
+PASS Classic / Smooth selection and removal on restore
+PASS GTK apply, accent, restore and injected write failure
+PASS live settings service and original GTK theme after restore
+PASS packaged classic menu, live panel and Control Strip fold/unfold
+PASS native classic menu symbol replacement
+PASS optional menu helper start, login entry and panel restore cleanup
+PASS rollback after interrupted panel write
+PASS recovery dialog after interruption with no running panel
+PASS original launchers, panel dimensions, accent retention and full restore

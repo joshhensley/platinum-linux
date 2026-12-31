@@ -1,0 +1,11 @@
+Chromium 159.0.8154.58 Omarchy
+before KiB {'xfce4-panel': 10385, 'libsystray.so': 5826} total 16211
+after KiB {'xfce4-panel': 10183, 'libappmenu-xfce.so': 9242, 'libsystray.so': 5722, 'appmenu-registr': 592} total 25739
+panel group delta KiB 9528
+gtk_action 0x1600006 _NET_WM_NAME(UTF8_STRING) = "GTK menu probe" WM_CLASS(STRING) = "gtk.py", "Gtk.py"
+header_action 0x1800006 _NET_WM_NAME(UTF8_STRING) = "Header bar probe" WM_CLASS(STRING) = "gtk.py", "Gtk.py"
+qt_action 0x1a00007 _NET_WM_NAME(UTF8_STRING) = "Qt menu probe" WM_CLASS(STRING) = "qt-probe", "qt-probe"
+browser 0x2000002 _NET_WM_NAME(UTF8_STRING) = "about:blank - Chromium" WM_CLASS(STRING) = "chromium (/tmp/chrome)", "Chromium"
+switch 0x1a00007 _NET_WM_NAME(UTF8_STRING) = "Qt menu probe" WM_CLASS(STRING) = "qt-probe", "qt-probe"
+lost_qt 0x1a00007 _NET_WM_NAME(UTF8_STRING) = "Qt menu probe" WM_CLASS(STRING) = "qt-probe", "qt-probe"
+lost_gtk 0x1600006 _NET_WM_NAME(UTF8_STRING) = "GTK menu probe" WM_CLASS(STRING) = "gtk.py", "Gtk.py"

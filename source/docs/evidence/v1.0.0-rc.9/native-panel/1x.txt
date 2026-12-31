@@ -1,0 +1,5 @@
+Panel PSS snapshot stock 11057 KiB, native plugins 10842 KiB
+PASS native panel slot command and detach/reattach
+PASS reconnect and command after native panel restart
+PASS keyboard selection in the native right-side window switcher
+PASS active Platinum menu helper commands before and after native panel restart

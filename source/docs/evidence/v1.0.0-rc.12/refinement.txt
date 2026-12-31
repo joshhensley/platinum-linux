@@ -1,0 +1,9 @@
+PASS Active title 22/22
+PASS Inactive top 16/16
+PASS Close 20/20
+PASS Zoom and shade 37/37
+PASS Shaded lower edge 7/7
+PASS Top panel 20/20
+PASS Local menu bar 20/20
+PASS File and first row 38/38
+PASS Separator 2/2

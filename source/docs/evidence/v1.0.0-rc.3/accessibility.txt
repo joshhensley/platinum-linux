@@ -1,0 +1,10 @@
+ATK Highlight 'Highlight'
+ATK Wallpaper 'Wallpaper'
+ATK Display 'Display'
+ATK Scale 'Scale'
+ATK Session pack 'Session pack'
+PASS Setup and Recovery keyboard status and active-session restore guard
+PASS Appearance keyboard large text, Apply and Escape
+PASS AT-SPI setup.py ['Dependency checks', 'Display', 'Highlight', 'Recover', 'Restore', 'Scale', 'Session pack', 'Setup status', 'Wallpaper']
+PASS AT-SPI appearance.py ['Appearance profile', 'Apply', 'Save As…', 'Typography preset']
+PASS AT-SPI Save As, editable Profile name and Cancel

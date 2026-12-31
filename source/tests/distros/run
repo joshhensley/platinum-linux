@@ -1,0 +1,9 @@
+#!/bin/bash
+set -eu
+cd "$(dirname "$0")/../.."
+case "$1" in debian|ubuntu|fedora) ;; *) exit 2;; esac
+out=$(realpath -m "$2")
+mkdir -p "$out"
+timeout 110 podman run --rm --network none --userns=keep-id --cap-drop all --security-opt no-new-privileges \
+ --tmpfs /home:rw,mode=1777 -v "$PWD:/repo:ro" -v "$out:/out:rw" -w /repo \
+ "localhost/platinum-test:$1" bash tests/distros/session

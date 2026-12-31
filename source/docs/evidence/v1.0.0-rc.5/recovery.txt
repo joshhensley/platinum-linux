@@ -1,0 +1,4 @@
+PASS XDG fallback, interrupted install, recovery conflict, repair and edit preservation
+PASS active guard, read-only status and preview, edits, conflict, final-write rollback and idempotence
+PASS wallpaper opt-out, autostart conflict, three explicit choices and saved profiles
+PASS component selection retained for four partial installations

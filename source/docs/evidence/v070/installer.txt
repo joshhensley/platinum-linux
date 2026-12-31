@@ -1,0 +1,15 @@
+PASS missing desktop and GTK, optional font, Wayland notice, no writes
+PASS preview, invalid dependency and partial copy rollback
+PASS idempotent copy and activation failure after multiple config writes
+PASS named pattern and accent, invalid values and absent monitor
+PASS 2x, named monitor, partial restore and partial uninstall rollback
+PASS active guards, restore and uninstall, byte and mode comparison
+PASS icons-only installation and rollback
+PASS isolated Qt install and removal without desktop activation
+PASS optional GTK 4 isolation, cursor-only activation at both scales and restoration
+PASS existing assets and symlinks refused
+PASS changed settings archived, modified icon preserved, unrelated data intact
+PASS silent default, tamper and conflict rejection, artwork only and opt-out
+PASS welcome 320 ms peak -13.31 dBFS RMS -28.69 dBFS
+PASS leave 210 ms peak -13.45 dBFS RMS -28.85 dBFS
+PASS separate sound opt-in, event dispatch and rollback

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="424" height="212" viewBox="0 0 424 212">
+ <title>Welcome to Platinum</title>
+ <defs>
+  <pattern id="lines" width="4" height="4" patternUnits="userSpaceOnUse">
+   <path fill="#fff" d="M0 0h4v2H0z"/><path fill="#888" d="M0 2h4v2H0z"/>
+  </pattern>
+ </defs>
+ <g shape-rendering="crispEdges">
+  <path d="M0 0h424v212H0z"/>
+  <path fill="#888" d="M2 2h420v208H2z"/>
+  <path fill="#ddd" d="M2 2h418v206H2z"/>
+  <path fill="url(#lines)" d="M9 8h404v12H9z"/>
+  <path fill="#777" d="M8 26h406v175H8z"/>
+  <path fill="#fff" d="M10 28h404v173H10z"/>
+  <g transform="translate(20 57) scale(7)">
+   <path d="M2 1h12v11h-2v3H4v-3H2z"/>
+   <path fill="#ccf" d="M3 2h10v9H3z"/>
+   <path fill="#fff" d="M3 2h10v1H4v7H3z"/>
+   <path fill="#333399" d="M5 4h6v5H5z"/>
+   <path fill="#9ff" d="M6 5h4v1H6z"/>
+   <path fill="#fc6" d="M6 6h4v1H6z"/>
+   <path fill="#f78" d="M6 7h4v1H6z"/>
+   <path fill="#999" d="M5 12h6v2H5z"/>
+   <path fill="#fff" d="M5 12h6v1H5z"/>
+  </g>
+ </g>
+ <g font-family="DejaVu Sans,sans-serif" fill="#111">
+  <text x="143" y="83" font-size="18">Welcome to</text>
+  <text x="140" y="131" font-family="DejaVu Serif,serif" font-size="51" letter-spacing="-2">Platinum</text>
+  <text x="144" y="158" font-size="14" letter-spacing="3" fill="#333399">FOR XFCE</text>
+ </g>
+</svg>
