@@ -2,9 +2,17 @@
 
 [Back to Platinum](README.md) · [Help](HELP.md)
 
+## Menu symbols
+
+If you kept your panels during activation, open **Platinum** and choose **Classic Desktop…**. Then open **Customize… → Menu**, pick a symbol and click **Apply**.
+
+![The Platinum computer, black and rainbow Apple symbols and eight Linux logos in black and color](menu.png)
+
+All eight Linux logos use scalable artwork. The Apple symbols keep their original pixels at 1× and use detailed artwork at 2×. After changing display scale, select the same Apple symbol again and click **Apply** to refresh it. Choose **Platinum computer** to bring back the original icon.
+
 ## Thunar in the menu bar
 
-Choose **Classic Desktop…** if you kept your panels during activation. Open **Platinum → Customize… → Menu** and enable **Show application menus in the top bar**. Click **Apply**, then switch between two Thunar windows. File, Edit, View and Go follow the active window.
+Open **Platinum → Customize… → Menu** and enable **Show application menus in the top bar**. Click **Apply**, then switch between two Thunar windows. File, Edit, View and Go follow the active window.
 
 ![Thunar’s File menu in the Platinum menu bar](thunar-menu.png)
 
@@ -18,7 +26,7 @@ Under **Customize…**, choose your highlight color and wallpaper, or try **Clas
 
 ![The Platinum Appearance window showing color and background choices](appearance.png)
 
-Pick a [menu symbol](menu.png) to replace the computer at the top left. Use the switcher at the other end of the bar to show the desktop, then **Show Windows** to bring your work back.
+Open the switcher at the top right and choose **Show Desktop**. Choose **Show Windows** to bring your work back.
 
 ## Credits
 

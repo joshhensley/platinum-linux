@@ -8,13 +8,13 @@ Bring the look of **Mac OS 9** to Linux, from the striped title bars and classic
 
 ## Install Platinum
 
-For **Xfce on X11** · x86-64 · [1.0 release candidate 12](https://github.com/joshhensley/platinum-linux/releases/tag/v1.0.0-rc.12)
+For **Xfce on X11** · x86-64 · [1.0 release candidate 13](https://github.com/joshhensley/platinum-linux/releases/tag/v1.0.0-rc.13)
 
 | Distribution | Download |
 | --- | --- |
-| Debian, Ubuntu, Xubuntu | [DEB](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.12/platinum_1.0.0-rc.12-1_amd64.deb) |
-| Fedora | [RPM](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.12/platinum-1.0.0-rc.12-1.x86_64.rpm) |
-| Arch Linux | [Arch package](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.12/platinum-1.0.0rc12-1-x86_64.pkg.tar.zst) |
+| Debian, Ubuntu, Xubuntu | [DEB](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum_1.0.0-rc.13-1_amd64.deb) |
+| Fedora | [RPM](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum-1.0.0-rc.13-1.x86_64.rpm) |
+| Arch Linux | [Arch package](https://github.com/joshhensley/platinum-linux/releases/download/v1.0.0-rc.13/platinum-1.0.0rc13-1-x86_64.pkg.tar.zst) |
 
 Open the download in your software installer and choose **Install**. On Ubuntu, right-click the DEB and choose **Open With → App Center**. [Arch and other install options](HELP.md#installation)
 
@@ -24,7 +24,7 @@ Open the download in your software installer and choose **Install**. On Ubuntu, 
 2. To add the classic layout, check **Include classic menu and Control Strip**. Leave it unchecked to keep your panels.
 3. Click **Apply Platinum**, then **Done**.
 
-Reopen **Platinum** and choose **Customize…** to change wallpapers, fonts and menu symbols.
+Reopen **Platinum** and choose **Customize…** to change wallpapers, fonts and [menu symbols](TOUR.md#menu-symbols).
 
 ## Restore your desktop
 
