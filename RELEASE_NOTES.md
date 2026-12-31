@@ -1,19 +1,24 @@
-# Platinum for Xfce · 1.0.0-rc.11
+# Platinum for Xfce · 1.0.0-rc.12
 
-27 December 2026
+30 December 2026 · Release candidate
 
 ## Changes
 
-**Optional startup artwork.** Add a matching patterned LightDM login and a Platinum welcome card during Plymouth boot. The two extras can be enabled and restored separately. The desktop installer leaves system login and boot settings alone.
+- **A clearer first run.** Open Platinum in Xfce Settings Manager. Keep your panels or try the classic menu and Control Strip. If the panel layout can’t be switched, Platinum explains why and still lets you apply the theme.
+- **Customize just what you want.** Apply lights up when something changes. Picking a highlight color leaves your wallpaper alone, even if you changed it in Xfce.
+- **Fewer dead ends.** Retry a folder name without starting over. The switcher offers Show Windows after Show Desktop, and Control Panels opens the same window from either menu.
+- **Easier recovery.** Platinum recognizes an interrupted restore. Portable Setup takes you to the next step and explains when to sign out.
 
 ## Upgrading
 
-Install the update and reopen Platinum after signing in. Your existing appearance and panel settings stay in place. Startup instructions are in /usr/share/doc/platinum/startup for native packages and extras/startup in the portable archive.
+Install the new package over your current version, then sign out and back in to reload the panel and Thunar. Your saved settings stay in place. To go back to your original desktop, open Platinum and choose **Restore Previous Settings** before uninstalling.
+
+Portable users should follow the upgrade steps in the extracted README. Use one edition per account.
 
 ## Known limitations
 
-Platinum targets Xfce on X11. The startup extras require LightDM GTK Greeter or a Plymouth setup with the spinner theme and update-initramfs. Confirm the VM verification and prerequisites before enabling either feature. Restore an extra before removing its files.
+The native packages target x86-64 and Xfce on X11. Top-bar application menus work best with Thunar. Some applications keep their own menus. The optional login and boot screens are unchanged and remain off by default.
 
 ## Verification
 
-Signed checksums accompany both editions. See [Download verification](VERIFY.md).
+See [Verify a download](VERIFY.md) for checksums and SSH signatures.

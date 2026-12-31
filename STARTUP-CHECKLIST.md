@@ -1,16 +1,39 @@
-# RC11 startup checklist
+# Login and boot screens
 
-1. **Baseline.** Install the RC11 native package and reboot once with both extras off. Note the current login and boot screens. Test login only if you already use LightDM GTK Greeter. Test boot only if Plymouth already appears at startup and your system uses the spinner theme assets and `update-initramfs`. Use a spare or recoverable system for the boot test. Encrypted boot is still untested.
-2. **Login.** Open a terminal and run the following, then reboot. Look for the patterned Platinum background and sign in to Xfce.
-   ```sh
-   cd /usr/share/doc/platinum/startup
-   sudo python3 setup.py apply login
-   ```
-3. **Boot.** Roll back the login artwork first and confirm the original greeter returns. Then run the following and reboot. Look for the **Welcome to Platinum** card and confirm you still reach the greeter.
-   ```sh
-   cd /usr/share/doc/platinum/startup
-   sudo python3 setup.py apply boot
-   ```
-4. **Rollback.** From the same directory, run `sudo python3 setup.py restore login` or `sudo python3 setup.py restore boot` after testing each extra. Reboot after each restore and compare with your baseline. Confirm you can still sign in. Keep Platinum installed until rollback passes.
+Both are optional and off by default. Each changes the whole computer. Install the native Platinum package first and **restore any screens you enable before uninstalling it**. Restoring the Xfce desktop changes only your account.
 
-Record your distro, which extra you tested, and whether the themed screen and the original screen both appeared. If anything differs from the baseline after rollback, include what appeared instead.
+Before you begin, reboot once to see your usual screens. Try one change at a time on a machine you can recover. Encrypted boot and physical display hardware still need testing.
+
+## Login screen
+
+![Platinum LightDM sign-in screen](login.png)
+
+Use this only if you already sign in through **LightDM GTK Greeter**. Your accounts, passwords and session choices stay in place.
+
+```sh
+sudo python3 /usr/share/doc/platinum/startup/setup.py apply login
+```
+
+Reboot, look for the patterned background and sign in to Xfce. To bring back your original greeter, run the following and reboot again.
+
+```sh
+sudo python3 /usr/share/doc/platinum/startup/setup.py restore login
+```
+
+## Boot screen
+
+![Welcome to Platinum splash](boot.png)
+
+Requires **Plymouth** already enabled, the spinner theme assets and `update-initramfs`. This step rebuilds the initial boot image. Wait for it to finish before restarting.
+
+```sh
+sudo python3 /usr/share/doc/platinum/startup/setup.py apply boot
+```
+
+Reboot and look for **Welcome to Platinum** before the login screen. To restore your previous splash, run the following and reboot when it finishes.
+
+```sh
+sudo python3 /usr/share/doc/platinum/startup/setup.py restore boot
+```
+
+After each restore, check that the original screen returns and you can sign in. If Platinum reports a file changed since setup, keep the package installed and review the reported path before continuing.
